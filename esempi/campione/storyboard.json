@@ -1,0 +1,397 @@
+{
+ "format": "16:9",
+ "gap": 0.05,
+ "tail": 0.8,
+ "crossfade": 0.4,
+ "geoms": {
+  "italy": {
+   "country": "Italy"
+  },
+  "switzerland": {
+   "country": "Switzerland"
+  },
+  "ticino": {
+   "file": "ticino.geojson"
+  },
+  "lombardia": {
+   "region": [
+    "Lombardia"
+   ]
+  },
+  "campione": {
+   "file": "campione.geojson"
+  },
+  "europe": {
+   "file": "europe_parts.geojson",
+   "parts": true
+  }
+ },
+ "scenes": [
+  {
+   "text": "Guarda questo puntino sul Lago di Lugano: è Italia, ma tutto intorno è Svizzera.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.5,
+     46.0,
+     4.6
+    ],
+    [
+     0.1,
+     8.97,
+     45.97,
+     10.6,
+     2.3
+    ]
+   ],
+   "dots": [
+    {
+     "at": 1.0,
+     "lonlat": [
+      8.97,
+      45.97
+     ]
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.3,
+     "lonlat": [
+      8.97,
+      45.97
+     ],
+     "r": 50,
+     "pulse": true
+    }
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 2.0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "switzerland",
+     "color": "red",
+     "at": 3.4,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.2,
+     "text": "ITALIA",
+     "lonlat": [
+      9.35,
+      45.75
+     ],
+     "size": 54
+    },
+    {
+     "at": 3.6,
+     "text": "SVIZZERA",
+     "lonlat": [
+      8.75,
+      46.15
+     ],
+     "size": 54
+    }
+   ]
+  },
+  {
+   "text": "Si chiama Campione d'Italia: circa milleottocento abitanti, affacciati sul lago.",
+   "style": "photo",
+   "photo": "foto/01.jpg",
+   "motion": "in",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "tag": "Campione d'Italia",
+   "credit": "Foto: Maurizio Moro5153 / Wikimedia Commons, CC BY-SA 4.0",
+   "chapter": null
+  },
+  {
+   "text": "E per arrivarci dall'Italia devi per forza passare dalla Svizzera.",
+   "style": "street",
+   "camera": [
+    [
+     0,
+     9.03,
+     45.885,
+     12.0,
+     0.9
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "Como",
+     "lonlat": [
+      9.085,
+      45.81
+     ],
+     "dy": 60,
+     "size": 44
+    },
+    {
+     "at": 0.4,
+     "text": "Campione d'Italia",
+     "lonlat": [
+      8.97,
+      45.97
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 1.6,
+     "text": "SVIZZERA",
+     "tag": true,
+     "bg": "red",
+     "lonlat": [
+      8.92,
+      45.9
+     ],
+     "size": 40
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.3,
+     "emoji": "📍",
+     "lonlat": [
+      9.085,
+      45.81
+     ],
+     "size": 80
+    },
+    {
+     "at": 0.8,
+     "emoji": "🚗",
+     "follow": "r1",
+     "size": 70
+    }
+   ],
+   "routes": [
+    {
+     "id": "r1",
+     "at": 0.8,
+     "dur": 2.6,
+     "sound": "car",
+     "pts": [
+      [
+       9.085,
+       45.81
+      ],
+      [
+       9.03,
+       45.835
+      ],
+      [
+       8.985,
+       45.87
+      ],
+      [
+       8.975,
+       45.93
+      ],
+      [
+       8.962,
+       45.951
+      ],
+      [
+       8.97,
+       45.968
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nel Cinquecento gli svizzeri si prendono tutta la zona intorno... ma Campione appartiene ai monaci di Milano, e resta con Milano.",
+   "style": "vintage",
+   "vintage_land": [
+    "europe"
+   ],
+   "camera": [
+    [
+     0,
+     9.0,
+     46.0,
+     8.4,
+     0.6
+    ],
+    [
+     3.6,
+     9.05,
+     45.75,
+     8.6,
+     1.4
+    ]
+   ],
+   "year": {
+    "at": 0.15,
+    "text": "1500",
+    "y": 170,
+    "size": 130
+   },
+   "fills": [
+    {
+     "geom": "ticino",
+     "color": "terra",
+     "at": 1.2,
+     "alpha": 0.9
+    },
+    {
+     "geom": "lombardia",
+     "color": "orange",
+     "at": 4.6,
+     "alpha": 0.75
+    }
+   ],
+   "dots": [
+    {
+     "at": 3.0,
+     "lonlat": [
+      8.97,
+      45.97
+     ],
+     "color": "blue"
+    },
+    {
+     "at": 5.2,
+     "lonlat": [
+      9.19,
+      45.464
+     ],
+     "color": "blue"
+    }
+   ],
+   "rings": [
+    {
+     "at": 3.0,
+     "lonlat": [
+      8.97,
+      45.97
+     ],
+     "r": 40,
+     "color": "blue",
+     "lw": 5
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.4,
+     "text": "Ticino",
+     "lonlat": [
+      8.8,
+      46.33
+     ],
+     "size": 48,
+     "color": [
+      90,
+      40,
+      25
+     ],
+     "shadow": false,
+     "serif": true
+    },
+    {
+     "at": 3.1,
+     "text": "Campione",
+     "lonlat": [
+      8.97,
+      45.97
+     ],
+     "dx": 110,
+     "dy": -30,
+     "size": 38,
+     "color": [
+      30,
+      50,
+      110
+     ],
+     "shadow": false,
+     "serif": true
+    },
+    {
+     "at": 5.3,
+     "text": "Milano",
+     "lonlat": [
+      9.19,
+      45.464
+     ],
+     "dy": -45,
+     "size": 44,
+     "color": [
+      30,
+      50,
+      110
+     ],
+     "shadow": false,
+     "serif": true
+    }
+   ]
+  },
+  {
+   "text": "E il cuore del paese è un casinò gigantesco.",
+   "style": "photo",
+   "photo": "foto/09.jpg",
+   "motion": "out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Casinò di Campione",
+   "credit": "Foto: Gabri1990 / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "text": "Ancora oggi, qui si paga anche in franchi svizzeri.",
+   "style": "photo",
+   "photo": "foto/07.jpg",
+   "motion": "right",
+   "tag": "Lungolago di Campione",
+   "credit": "Foto: Chris j wood / Wikimedia Commons, CC BY-SA 3.0",
+   "labels": [
+    {
+     "at": 1.4,
+     "text": "CHF",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1180,
+      380
+     ],
+     "size": 50
+    }
+   ],
+   "icons": [
+    {
+     "at": 1.1,
+     "emoji": "🪙",
+     "xy": [
+      1000,
+      420
+     ],
+     "size": 200,
+     "bob": true
+    }
+   ],
+   "sfx": [
+    [
+     1.2,
+     "coin",
+     -6
+    ],
+    [
+     1.5,
+     "coin",
+     -8
+    ]
+   ]
+  }
+ ]
+}

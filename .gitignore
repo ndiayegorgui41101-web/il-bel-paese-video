@@ -1,0 +1,12 @@
+.cache/
+lavoro/
+data/countries.geojson
+data/lakes.geojson
+data/lakes_eu.geojson
+data/admin1.geojson
+data/regioni.geojson
+data/province.geojson
+data/comuni.geojson
+__pycache__/
+*_mix.wav
+prev_*.png

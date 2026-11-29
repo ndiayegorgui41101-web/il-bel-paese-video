@@ -1,0 +1,347 @@
+{
+ "nota": "Memoria del sistema. storico_canale lo aggiorna statistiche.py; il resto il giro giornaliero.",
+ "storico_canale": [
+  {
+   "titolo": "45.000 anni di storia italiana in 33 minuti",
+   "link": "https://www.youtube.com/watch?v=FovF7EQlsJs",
+   "views": 0,
+   "durata": 1995
+  },
+  {
+   "titolo": "20 città italiane che erano comandate dalla mafia",
+   "link": "https://www.youtube.com/watch?v=nVUBeb9R8to",
+   "views": 60,
+   "durata": 1242
+  },
+  {
+   "titolo": "Dalla più povera alla più ricca: l’Italia del boom economico",
+   "link": "https://www.youtube.com/watch?v=4v97KErx_nM",
+   "views": 34,
+   "durata": 718
+  },
+  {
+   "titolo": "I 15 comuni più ricchi d’Italia (il primo è un paesino)",
+   "link": "https://www.youtube.com/watch?v=3GYvrd51y4g",
+   "views": 166,
+   "durata": 688
+  },
+  {
+   "titolo": "Le 15 Province Più Ricche D'Italia",
+   "link": "https://www.youtube.com/watch?v=H4Yl7lhlIDI",
+   "views": 766,
+   "durata": 964
+  },
+  {
+   "titolo": "I 10 Fiumi Più Lunghi d'Italia",
+   "link": "https://www.youtube.com/watch?v=xM_-AijO37A",
+   "views": 133,
+   "durata": 647
+  },
+  {
+   "titolo": "I 15 Paesi Che Amano di Più Visitare L'Italia",
+   "link": "https://www.youtube.com/watch?v=ALE6ONJ9cUk",
+   "views": 156,
+   "durata": 991
+  },
+  {
+   "titolo": "I 15 Paesi che Amano di Più il Cibo Italiano",
+   "link": "https://www.youtube.com/watch?v=ixqj-FUQJUM",
+   "views": 237,
+   "durata": 1021
+  },
+  {
+   "titolo": "La Sicilia nasconde qualcosa di cui nessuno parla",
+   "link": "https://www.youtube.com/watch?v=H9wcufemOIg",
+   "views": 115,
+   "durata": 768
+  },
+  {
+   "titolo": "Tutte le regioni del Sud spiegate in 10 minuti",
+   "link": "https://www.youtube.com/watch?v=P8IA1_5rYcY",
+   "views": 69,
+   "durata": 651
+  },
+  {
+   "titolo": "Perché è Diventato Impossibile Vivere in Italia",
+   "link": "https://www.youtube.com/watch?v=ZnritJdDpvk",
+   "views": 76,
+   "durata": 1699
+  },
+  {
+   "titolo": "30 Fatti Incredibili Che Rendono L'Italia Straordinaria 🇮🇹",
+   "link": "https://www.youtube.com/watch?v=-dqrwRrD46A",
+   "views": 466,
+   "durata": 1059
+  },
+  {
+   "titolo": "I 25 Paesi Più Belli al Mondo - Classifica Siti Unesco",
+   "link": "https://www.youtube.com/watch?v=ZOR9yuukGqw",
+   "views": 281,
+   "durata": 2661
+  },
+  {
+   "titolo": "I 15 Paesi con più Italiani al Mondo 🇮🇹",
+   "link": "https://www.youtube.com/watch?v=qmy5GUDjONA",
+   "views": 166,
+   "durata": 679
+  },
+  {
+   "titolo": "Le 20 Città Italiane Spiegate in 14 Minuti",
+   "link": "https://www.youtube.com/watch?v=CryjQTBRdjA",
+   "views": 118,
+   "durata": 860
+  },
+  {
+   "titolo": "I 10 Paesi Che Amano Di Più l'Italia",
+   "link": "https://www.youtube.com/watch?v=U011fJfm6HU",
+   "views": 44000,
+   "durata": 729
+  },
+  {
+   "titolo": "I 7 Borghi più belli d'Italia",
+   "link": "https://www.youtube.com/watch?v=2NYMPp6aI5M",
+   "views": 174,
+   "durata": 849
+  },
+  {
+   "titolo": "Qual è il Paese migliore d'Europa? La classifica completa",
+   "link": "https://www.youtube.com/watch?v=FQE0t9NOjuM",
+   "views": 650,
+   "durata": 1688
+  },
+  {
+   "titolo": "Le 10 Destinazioni Più Economiche d’Europa - Classifica",
+   "link": "https://www.youtube.com/watch?v=d_zfY_uVvb0",
+   "views": 357,
+   "durata": 988
+  },
+  {
+   "titolo": "Le 10 Città Più Sottovalutate D'europa",
+   "link": "https://www.youtube.com/watch?v=NKpPqvrH6a4",
+   "views": 404,
+   "durata": 756
+  },
+  {
+   "titolo": "I 10 migliori Paesi dove vivere e lavorare",
+   "link": "https://www.youtube.com/watch?v=iIv9Y1BzX34",
+   "views": 498,
+   "durata": 2331
+  },
+  {
+   "titolo": "I 15 Paesi Più Belli D'europa - classifica Unesco",
+   "link": "https://www.youtube.com/watch?v=2anfkdiPDi8",
+   "views": 74000,
+   "durata": 1792
+  },
+  {
+   "titolo": "Classifica Dei Paesi Europei - Dalla Più Povera Alla Più Ricca",
+   "link": "https://www.youtube.com/watch?v=u5wrDQVaoKU",
+   "views": 69000,
+   "durata": 1695
+  },
+  {
+   "titolo": "I 7 Paesi con Più Italiani al Mondo",
+   "link": "https://www.youtube.com/watch?v=eEmAK_S0yLU",
+   "views": 163000,
+   "durata": 694
+  },
+  {
+   "titolo": "Le 10 Città Più Belle d’Europa",
+   "link": "https://www.youtube.com/watch?v=7gXQeRISbTI",
+   "views": 27000,
+   "durata": 706
+  },
+  {
+   "titolo": "I  Paesi Più Ricchi di riserve d'oro - Classifica",
+   "link": "https://www.youtube.com/watch?v=ylT_AQDzlY0",
+   "views": 2200,
+   "durata": 3296
+  },
+  {
+   "titolo": "I 10 Passaporti Più Potenti al Mondo - Classifica Ufficiali",
+   "link": "https://www.youtube.com/watch?v=vVT1U6WJzhM",
+   "views": 3500,
+   "durata": 744
+  },
+  {
+   "titolo": "I 25 Paesi Più Ricchi al Mondo - Classifica",
+   "link": "https://www.youtube.com/watch?v=Ucwq2mPtdMY",
+   "views": 45000,
+   "durata": 2100
+  },
+  {
+   "titolo": "I 7 Paesi che Producono più Ricchezza in Europa? Classifica GDP",
+   "link": "https://www.youtube.com/watch?v=Vfqhx4MLJoY",
+   "views": 2700,
+   "durata": 856
+  },
+  {
+   "titolo": "Quali Regioni Generano Più Ricchezza Per Abitante in Europa",
+   "link": "https://www.youtube.com/watch?v=CvsQwJ4BJvQ",
+   "views": 1100,
+   "durata": 734
+  },
+  {
+   "titolo": "I 10 Paesi Più Ricchi d’Europa - Classifica",
+   "link": "https://www.youtube.com/watch?v=xfVo5rqIJ48",
+   "views": 60000,
+   "durata": 687
+  },
+  {
+   "titolo": "Quali Regioni Attirano più Turisti Stranieri?🇮🇹",
+   "link": "https://www.youtube.com/watch?v=HRfqYsb3NEg",
+   "views": 17000,
+   "durata": 774
+  },
+  {
+   "titolo": "Quali Regioni Generano più Ricchezza in Europa? Classifica Ufficiale",
+   "link": "https://www.youtube.com/watch?v=LM2sfqAk1hM",
+   "views": 27000,
+   "durata": 520
+  },
+  {
+   "titolo": "PIL pro capite Delle Regioni Italiane - Classifica Completa",
+   "link": "https://www.youtube.com/watch?v=4PzSik8yl4Q",
+   "views": 2000,
+   "durata": 848
+  },
+  {
+   "titolo": "Classifica: Regioni più Belle da Visitare Quest'Estate",
+   "link": "https://www.youtube.com/watch?v=Sxvs57HXY_I",
+   "views": 581,
+   "durata": 848
+  },
+  {
+   "titolo": "Classifica: Le 10 Città Più Belle da Visitare🇮🇹",
+   "link": "https://www.youtube.com/watch?v=MLS2LdrDaDc",
+   "views": 8800,
+   "durata": 959
+  },
+  {
+   "titolo": "Le 5 Migliori Regioni in cui Vivere Con la Pensione Minima",
+   "link": "https://www.youtube.com/watch?v=A_3v1HsBlJM",
+   "views": 322,
+   "durata": 917
+  },
+  {
+   "titolo": "Le 5 Regioni Con la Migliore Cucina in Italia (Classifica Ufficiale)",
+   "link": "https://www.youtube.com/watch?v=12F9jv6nM6w",
+   "views": 2900,
+   "durata": 419
+  },
+  {
+   "titolo": "10 Castelli Medievali Italiani Ancora Abitati",
+   "link": "https://www.youtube.com/watch?v=a3p-B1Us0LU",
+   "views": 313,
+   "durata": 1264
+  },
+  {
+   "titolo": "I luoghi Più Visitati D'italia",
+   "link": "https://www.youtube.com/watch?v=AZzoHfmrLlY",
+   "views": 1800,
+   "durata": 795
+  },
+  {
+   "titolo": "Luoghi Che Sembrano Usciti Da Un Film Horror in Italia",
+   "link": "https://www.youtube.com/watch?v=gVrReBwXabk",
+   "views": 192,
+   "durata": 742
+  },
+  {
+   "titolo": "Qui con la Pensione Minima Vivi da Riccone",
+   "link": "https://www.youtube.com/watch?v=JIKWiJlawhs",
+   "views": 4800,
+   "durata": 757
+  },
+  {
+   "titolo": "Le 10 Province Più Ricche - Classifica Ufficiale",
+   "link": "https://www.youtube.com/watch?v=H48G8omvTC4",
+   "views": 8100,
+   "durata": 767
+  },
+  {
+   "titolo": "Quali Regioni Attraggono Più Turisti?",
+   "link": "https://www.youtube.com/watch?v=lw6zhydH4SY",
+   "views": 34000,
+   "durata": 1150
+  },
+  {
+   "titolo": "Dalla Più Povera alla Più Ricca - Classifica Regioni d'Italia",
+   "link": "https://www.youtube.com/watch?v=aOhYi-DnP3g",
+   "views": 18000,
+   "durata": 974
+  },
+  {
+   "titolo": "Dall'Ultima Alla Prima- Classifica completa",
+   "link": "https://www.youtube.com/watch?v=I51TGIOdSJw",
+   "views": 8200,
+   "durata": 1193
+  },
+  {
+   "titolo": "Vivere nel 1980 Era Davvero Meglio? Il Confronto con il 2026",
+   "link": "https://www.youtube.com/watch?v=BEBmIcg0BjY",
+   "views": 266,
+   "durata": 810
+  },
+  {
+   "titolo": "6 Città Con Gli Affitti Più Bassi d'Italia(Perché Nessuno Vuole Viverci)",
+   "link": "https://www.youtube.com/watch?v=iS5GrcIpPwM",
+   "views": 8700,
+   "durata": 805
+  },
+  {
+   "titolo": "Qui la Pensione Basta Per Comprare Casa Vista Mare",
+   "link": "https://www.youtube.com/watch?v=JuacqN0-AT4",
+   "views": 3800,
+   "durata": 802
+  },
+  {
+   "titolo": "Bastano 600€ al mese per vivere in questi borghi di mare in Italia...",
+   "link": "https://www.youtube.com/watch?v=EwbETbr3_Wo",
+   "views": 6200,
+   "durata": 689
+  },
+  {
+   "titolo": "5 Città di Mare Italiane Rimaste Fermi agli Anni ’60",
+   "link": "https://www.youtube.com/watch?v=UX-fbiHYvOc",
+   "views": 18000,
+   "durata": 710
+  },
+  {
+   "titolo": "Le 5 Località di Mare più Economiche d'Italia per le Vacanze 2026",
+   "link": "https://www.youtube.com/watch?v=AA5OjEZgT4A",
+   "views": 9300,
+   "durata": 702
+  },
+  {
+   "titolo": "Ho Trovati le Città Più Isolati d’Italia (Dove la Gente Vive Ancora)",
+   "link": "https://www.youtube.com/watch?v=CzELsQu_kNk",
+   "views": 428,
+   "durata": 662
+  },
+  {
+   "titolo": "Le 7 Città di MARE più Economiche d’Italia Dove la Vita Costa ancora Poco",
+   "link": "https://www.youtube.com/watch?v=1AMdSPhjREk",
+   "views": 2600,
+   "durata": 680
+  },
+  {
+   "titolo": "10 Paradisi Segreti Dove una Casa Costa Meno di un Garage a Milano",
+   "link": "https://www.youtube.com/watch?v=cgZPZwomeTc",
+   "views": 2500,
+   "durata": 862
+  },
+  {
+   "titolo": "Dove Vivere in Italia? L'Analisi Definitiva su Costi, Stipendi e Qualità della Vita",
+   "link": "https://www.youtube.com/watch?v=Zsot_msIrdM",
+   "views": 363,
+   "durata": 486
+  }
+ ],
+ "video_pubblicati": [],
+ "idee_usate": [],
+ "esperimenti": [],
+ "cosa_funziona": {
+  "pesi_formati": {}
+ }
+}

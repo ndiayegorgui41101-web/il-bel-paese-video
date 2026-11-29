@@ -1,0 +1,19 @@
+# Il Bel Paese — regole apprese (video lunghi automatici)
+
+Questo file è il "cervello" che migliora da solo. Il giro giornaliero lo legge PRIMA di fare qualsiasi cosa e lo aggiorna quando i dati lo giustificano.
+Ogni regola ha: data, prova (quali video e numeri), stato (ipotesi / confermata). Una regola diventa "confermata" solo con almeno 3 video a favore, oppure se la dice Khadim.
+Non si toccano mai le regole fisse di CLAUDE.md (fatti verificati, niente numeri inventati, voce e brand).
+
+## Regole di partenza (29/11/2026, da Khadim e dallo storico del canale)
+- [confermata - Khadim] Stile mappe come il video Vsub di Campione: satellite per il presente (Italia blu, Paese vicino rosso), stradale per i primi piani, mappa antica crema con l'anno in grande per la storia; in mezzo momenti con foto vere (flash bianco, zoom lento, cartellino col nome).
+- [confermata - Khadim] Video lungo 16:9, uno al giorno, voce Tiziana (v4, 0.95).
+- [confermata - Khadim] Pubblico 55+ che guarda sulla TV: ritmo calmo, voce enciclopedica, un sorriso garbato ogni tanto, mai sarcasmo; intro breve (circa 40 s) che incuriosisce senza svelare la classifica; chiusura breve dopo l'ultima rivelazione.
+- [confermata - Khadim] Niente numeri indice (tipo "238 con media 100"): posizioni relative a parole. Numeri e anni scritti in lettere nel testo per la voce.
+- [confermata - Khadim] Gli iscritti amano l'Italia: anche sui temi esteri il titolo coinvolge l'Italia o gli italiani.
+- [ipotesi - storico 29/11] Nello storico del canale i video più visti sono classifiche di ricchezza (province, comuni) e "fatti sull'Italia": da verificare con i nostri dati.
+
+## Esperimenti in corso
+(un esperimento per video: una sola variabile cambiata rispetto alla scelta di base; esito a 7 giorni rispetto alla mediana dei nostri video dello stesso formato)
+
+## Registro dei miglioramenti al codice
+- 29/11/2026: prima versione (geo_video.py: satellite/stradale/antica/foto, capitoli, effetti sonori sintetizzati, musica leggera; voce.py per scena; foto_commons.py; idee.py; statistiche.py).
