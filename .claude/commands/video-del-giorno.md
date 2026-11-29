@@ -29,10 +29,18 @@ PASSO 4 — VOCE E MONTAGGIO
 python3 sistema/voce.py lavoro/AAAA-MM-GG/storyboard.json lavoro/AAAA-MM-GG/audio, poi python3 sistema/geo_video.py lavoro/AAAA-MM-GG/storyboard.json lavoro/AAAA-MM-GG/AAAA-MM-GG_lungo.mp4 --audio lavoro/AAAA-MM-GG/audio (in background, timeout lungo, controlla il log). Controlla almeno 8 fotogrammi, durata 8–12 minuti, -14 LUFS, file sotto 380 MB.
 MIGLIORA IL CODICE: difetti che si ripetono o modi per fare video più chiari/belli → correggi gli script, prova, annota nel "Registro dei miglioramenti al codice". Mai indebolire le regole fisse.
 
-PASSO 5 — TITOLO, DESCRIZIONE, TAG
+PASSO 5 — TITOLO, DESCRIZIONE, TAG, MINIATURE
 Skill titolo-per-video se disponibile. 3 titoli con leve diverse (40–70 caratteri, coinvolgono l'Italia o gli italiani, niente parole vietate); scegli il migliore. Descrizione senza spoiler: 2–3 frasi con la parola chiave, capitoli (00:00 prima riga, almeno 3, ognuno di almeno 10 s, dai tempi delle scene con "chapter"), fonti, poi il file _crediti.txt (crediti SOLO in descrizione), 5–8 hashtag. Tag sotto 500 caratteri. Mai la flat tax per pensionati stranieri.
+MINIATURE: python3 sistema/miniatura.py lavoro/AAAA-MM-GG/AAAA-MM-GG_lungo.mp4 lavoro/AAAA-MM-GG/miniature --testo "<2-3 parole>" --sopra "<parola piccola>" --t <sec mappa satellitare> --t <sec mappa con colori> --foto <foto più bella, file originale senza cartellino>. Testo diverso dal titolo (solo la parola chiave può ripetersi). Guarda le 3 miniature con Read prima di consegnarle; A = la più forte secondo le regole apprese.
 
 PASSO 6 — CONSEGNA
 a) Aggiorna archivio.json (video_pubblicati: data, formato, argomento, titolo scelto e scartati, leva, esperimento, durata) e regole_apprese.md; commit (Co-Authored-By: Claude) e push su main. Mai commit di video, audio o lavoro/.
-b) Consegna l'mp4 (SendUserFile se disponibile; altrimenti indica il percorso del file) e un messaggio con: cosa ha imparato il sistema; argomento e ispirazione (link, views, quante volte la media); esperimento; titolo consigliato e i 2 scartati; descrizione pronta; tag; fonti; crediti Gen AI Pro rimasti.
+b) CARTELLA DI CONSEGNA (regola di Khadim): consegna/AAAA-MM-GG_<argomento-breve>/ con dentro
+   - video.mp4
+   - miniatura_A.jpg, miniatura_B.jpg, miniatura_C.jpg
+   - titoli.txt (i 3 titoli: il primo è quello consigliato, poi i 2 alternativi, ognuno con la sua leva)
+   - descrizione.txt (pronta da incollare: testo, capitoli, fonti, crediti di _crediti.txt, hashtag)
+   - tag.txt (separati da virgola, sotto 500 caratteri)
+   Comprimi la cartella in AAAA-MM-GG_<argomento-breve>.zip senza ricompressione (zip -0 -r) e mandala con SendUserFile (sotto 400 MB; se serve abbassa maxrate e rimonta). Mai la cartella su GitHub (consegna/ è in .gitignore).
+   Poi un messaggio con: cosa ha imparato il sistema; argomento e ispirazione (link, views, quante volte la media); esperimento; titolo consigliato e i 2 scartati; descrizione pronta; tag; fonti; crediti Gen AI Pro rimasti.
 c) Le correzioni di Khadim: rifai solo le parti toccate e scrivile in regole_apprese.md come regole confermate (commit e push).

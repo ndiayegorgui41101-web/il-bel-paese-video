@@ -10,6 +10,7 @@ Non si toccano mai le regole fisse di CLAUDE.md (fatti verificati, niente numeri
 - [confermata - Khadim] Pubblico 55+ che guarda sulla TV: ritmo calmo, voce enciclopedica, un sorriso garbato ogni tanto, mai sarcasmo; intro breve (circa 40 s) che incuriosisce senza svelare la classifica; chiusura breve dopo l'ultima rivelazione.
 - [confermata - Khadim] Niente numeri indice (tipo "238 con media 100"): posizioni relative a parole. Numeri e anni scritti in lettere nel testo per la voce.
 - [confermata - Khadim] Gli iscritti amano l'Italia: anche sui temi esteri il titolo coinvolge l'Italia o gli italiani.
+- [confermata - Khadim 29/11] Consegna in una cartella per video: video.mp4, 3 miniature (A/B/C), titoli.txt (3 titoli, il primo consigliato), descrizione.txt, tag.txt. Khadim pubblica da solo.
 - [ipotesi - storico 29/11] Nello storico del canale i video più visti sono classifiche di ricchezza (province, comuni) e "fatti sull'Italia": da verificare con i nostri dati.
 
 ## Esperimenti in corso
@@ -17,3 +18,4 @@ Non si toccano mai le regole fisse di CLAUDE.md (fatti verificati, niente numeri
 
 ## Registro dei miglioramenti al codice
 - 29/11/2026: prima versione (geo_video.py: satellite/stradale/antica/foto, capitoli, effetti sonori sintetizzati, musica leggera; voce.py per scena; foto_commons.py; idee.py; statistiche.py).
+- 29/11/2026: setup.sh scarica i font Poppins e Crimson Text (prima il motore si fermava); nuovo miniatura.py (3 miniature 1280x720 da fotogrammi del video e da una foto originale); consegna in cartella zip.

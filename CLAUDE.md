@@ -1,6 +1,6 @@
 # Il Bel Paese — video lunghi automatici
 
-Sistema che ogni giorno trova un argomento, scrive copione, titolo e descrizione, monta un video lungo 16:9 (mappe in stile Vsub + foto vere, voce Tiziana) e lo manda a Khadim in chat con SendUserFile. **Khadim pubblica i video da solo: il sistema non pubblica mai.** I video NON vanno su GitHub (solo codice e memoria). Si migliora da solo con i numeri dei nostri video.
+Sistema che ogni giorno trova un argomento, scrive copione, titolo e descrizione, monta un video lungo 16:9 (mappe in stile Vsub + foto vere, voce Tiziana) e lo manda a Khadim in chat con SendUserFile, in una cartella (zip) con video, 3 miniature, 3 titoli, descrizione e tag. **Khadim pubblica i video da solo: il sistema non pubblica mai.** I video NON vanno su GitHub (solo codice e memoria). Si migliora da solo con i numeri dei nostri video.
 
 Parla con Khadim in italiano, breve e chiaro. Regola di Khadim: usa Python ogni volta che è possibile, senza perdere qualità.
 
@@ -29,7 +29,7 @@ Colori: blue, red, terra, orange, tan, yellow, green.
 
 Regole di montaggio: camera sempre in movimento; una foto vera ogni 3–5 scene (di più nelle parti "Info sul luogo"); capitolo a ogni nuova posizione della classifica; effetti sonori automatici su ogni etichetta/icona/movimento (circa 45–55 al minuto, come GeoGlobeTales); niente sottotitoli; etichette corte; bottom dello schermo libero. Zoom tipici: Europa 4.6, Italia 5.8, regione 7–8, provincia 8.5–9.5, città 11–13.
 
-Strumenti: `foto_commons.py "query" cartella N` (foto + crediti + griglia.jpg numerata), `voce.py storyboard cartella_audio`, `idee.py --archivio sistema/archivio.json`, `statistiche.py sistema/archivio.json`, `setup.sh` (dipendenze e dati, da lanciare per primo).
+Strumenti: `foto_commons.py "query" cartella N` (foto + crediti + griglia.jpg numerata), `voce.py storyboard cartella_audio`, `idee.py --archivio sistema/archivio.json`, `statistiche.py sistema/archivio.json`, `miniatura.py video.mp4 cartella --testo "2-3 parole" [--sopra X] [--t sec] [--foto originale.jpg]` (3 miniature 1280x720 A/B/C), `setup.sh` (dipendenze e dati, da lanciare per primo).
 
 ## La memoria
 - `sistema/archivio.json`: storico_canale (tutti i video del canale), video_pubblicati (i video preparati dal sistema: Khadim li pubblica; statistiche.py li ritrova per titolo, con views 1g/3g/7g/30g, formato, leva del titolo, esperimento), idee_usate, esperimenti, cosa_funziona.pesi_formati.

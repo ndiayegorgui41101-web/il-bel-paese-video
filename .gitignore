@@ -12,3 +12,5 @@ data/comuni.geojson
 __pycache__/
 *_mix.wav
 prev_*.png
+consegna/
+*.zip
