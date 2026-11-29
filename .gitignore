@@ -1,5 +1,7 @@
 .cache/
 lavoro/
+video/
+*.mp4
 data/countries.geojson
 data/lakes.geojson
 data/lakes_eu.geojson
