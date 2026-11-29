@@ -1,0 +1,250 @@
+{
+ "INTRO": [
+  [
+   "berlaymont",
+   "01",
+   "Commissione europea, Bruxelles",
+   0.5,
+   0.5
+  ],
+  [
+   "berlaymont",
+   "02",
+   "Commissione europea, Bruxelles",
+   0.5,
+   0.5
+  ]
+ ],
+ "Svezia": [
+  [
+   "stoccolma",
+   "03",
+   "Stoccolma",
+   0.5,
+   0.5
+  ],
+  [
+   "stoccolma",
+   "01",
+   "Stoccolma",
+   0.5,
+   0.5
+  ]
+ ],
+ "Danimarca": [
+  [
+   "copenaghen",
+   "02",
+   "Copenaghen",
+   0.5,
+   0.5
+  ],
+  [
+   "copenaghen",
+   "03",
+   "Copenaghen",
+   0.5,
+   0.5
+  ]
+ ],
+ "Belgio": [
+  [
+   "grandplace",
+   "03",
+   "Bruxelles, Grand-Place",
+   0.5,
+   0.45
+  ],
+  [
+   "grandplace",
+   "04",
+   "Bruxelles, Grand-Place",
+   0.5,
+   0.5
+  ]
+ ],
+ "Paesi Bassi": [
+  [
+   "amsterdam",
+   "03",
+   "Amsterdam",
+   0.5,
+   0.5
+  ],
+  [
+   "rotterdam",
+   "04",
+   "Rotterdam",
+   0.5,
+   0.5
+  ],
+  [
+   "amsterdam",
+   "01",
+   "Amsterdam",
+   0.5,
+   0.5
+  ]
+ ],
+ "Spagna": [
+  [
+   "madrid",
+   "03",
+   "Madrid, Plaza Mayor",
+   0.5,
+   0.5
+  ],
+  [
+   "barcellona",
+   "01",
+   "Barcellona, Sagrada Família",
+   0.5,
+   0.5
+  ],
+  [
+   "madrid",
+   "02",
+   "Madrid, Plaza Mayor",
+   0.5,
+   0.5
+  ]
+ ],
+ "Romania": [
+  [
+   "ateneo",
+   "01",
+   "Bucarest, Ateneo Romeno",
+   0.5,
+   0.5
+  ],
+  [
+   "bucarest",
+   "04",
+   "Bucarest",
+   0.5,
+   0.5
+  ],
+  [
+   "ateneo",
+   "03",
+   "Bucarest, Ateneo Romeno",
+   0.5,
+   0.5
+  ]
+ ],
+ "Polonia": [
+  [
+   "varsavia",
+   "02",
+   "Varsavia",
+   0.5,
+   0.5
+  ],
+  [
+   "cracovia",
+   "03",
+   "Cracovia",
+   0.5,
+   0.5
+  ],
+  [
+   "varsavia",
+   "01",
+   "Varsavia",
+   0.5,
+   0.5
+  ]
+ ],
+ "Francia": [
+  [
+   "parigi",
+   "02",
+   "Parigi",
+   0.5,
+   0.5
+  ],
+  [
+   "lione",
+   "04",
+   "Lione",
+   0.5,
+   0.5
+  ],
+  [
+   "parigi",
+   "01",
+   "Parigi",
+   0.5,
+   0.5
+  ],
+  [
+   "lione",
+   "01",
+   "Lione",
+   0.5,
+   0.5
+  ]
+ ],
+ "Italia": [
+  [
+   "roma",
+   "01",
+   "Roma, Colosseo",
+   0.5,
+   0.5
+  ],
+  [
+   "milano",
+   "01",
+   "Milano",
+   0.5,
+   0.5
+  ],
+  [
+   "napoli",
+   "01",
+   "Napoli",
+   0.5,
+   0.5
+  ],
+  [
+   "roma",
+   "02",
+   "Roma",
+   0.5,
+   0.5
+  ]
+ ],
+ "Germania": [
+  [
+   "berlino",
+   "02",
+   "Berlino, Porta di Brandeburgo",
+   0.5,
+   0.5
+  ],
+  [
+   "amburgo",
+   "01",
+   "Amburgo",
+   0.5,
+   0.5
+  ],
+  [
+   "berlino",
+   "03",
+   "Berlino",
+   0.5,
+   0.5
+  ]
+ ],
+ "E IN PERCENTUALE? + CHIUSURA": [
+  [
+   "schonbrunn",
+   "02",
+   "Vienna, Schönbrunn",
+   0.5,
+   0.55
+  ]
+ ]
+}

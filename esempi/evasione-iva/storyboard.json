@@ -1,0 +1,3069 @@
+{
+ "format": "16:9",
+ "crf": 21,
+ "maxrate": "4500k",
+ "gap": 0.05,
+ "tail": 1.2,
+ "crossfade": 0.4,
+ "fonti": "Commissione europea, VAT gap in Europe - Report 2025 (dati 2019-2023, stima 2024)",
+ "geoms": {
+  "italy": {
+   "country": "Italy"
+  },
+  "europe": {
+   "file": "europe_parts.geojson",
+   "parts": true
+  },
+  "svezia": {
+   "country": "Sweden"
+  },
+  "danimarca": {
+   "country": "Denmark"
+  },
+  "belgio": {
+   "country": "Belgium"
+  },
+  "paesi_bassi": {
+   "country": "Netherlands"
+  },
+  "spagna": {
+   "country": "Spain"
+  },
+  "romania": {
+   "country": "Romania"
+  },
+  "polonia": {
+   "country": "Poland"
+  },
+  "francia": {
+   "country": "France"
+  },
+  "italia": {
+   "country": "Italy"
+  },
+  "germania": {
+   "country": "Germany"
+  },
+  "malta": {
+   "country": "Malta"
+  },
+  "austria": {
+   "country": "Austria"
+  },
+  "finland": {
+   "country": "Finland"
+  },
+  "cyprus": {
+   "country": "Cyprus"
+  }
+ },
+ "scenes": [
+  {
+   "text": "Ogni anno, in Europa, una parte dell'IVA che dovrebbe arrivare nelle casse pubbliche... non arriva mai.",
+   "tts": "Ogni anno, in Europa, una parte dell'Iva che dovrebbe arrivare nelle casse pubbliche... non arriva mai.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.0,
+     49.0,
+     4.5
+    ],
+    [
+     0.1,
+     12.0,
+     49.0,
+     4.5,
+     2.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Secondo l'ultimo rapporto della Commissione europea, nel 2023 sono mancati 128 miliardi di euro: tra evasione, frodi, ma anche errori e aziende fallite.",
+   "tts": "Secondo l'ultimo rapporto della Commissione europea, nel duemilaventitré sono mancati centoventotto miliardi di euro: tra evasione, frodi, ma anche errori e aziende fallite.",
+   "style": "photo",
+   "photo": "foto/berlaymont/01.jpg",
+   "motion": "out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Commissione europea, Bruxelles",
+   "credit": "Foto: EmDee / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2023 · 128 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Due anni prima, nel 2021, erano 83. In soli due anni, il buco è cresciuto di più di quarantacinque miliardi.",
+   "tts": "Due anni prima, nel duemilaventuno, erano ottantatré. In soli due anni, il buco è cresciuto di più di quarantacinque miliardi.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.0,
+     49.0,
+     4.5
+    ],
+    [
+     0.1,
+     12.0,
+     48.0,
+     4.7,
+     2.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Oggi vediamo i dieci Paesi dove mancano più soldi, dal decimo al primo. E l'Italia?",
+   "tts": "Oggi vediamo i dieci Paesi dove mancano più soldi, dal decimo al primo. E l'Italia?",
+   "style": "photo",
+   "photo": "foto/berlaymont/02.jpg",
+   "motion": "right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Commissione europea, Bruxelles",
+   "credit": "Foto: Trougnouf (Benoit Brummer) / Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg)"
+  },
+  {
+   "text": "Preparati: siamo molto più in alto di quanto si pensi.",
+   "tts": "Preparati: siamo molto più in alto di quanto si pensi.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.0,
+     48.0,
+     4.7
+    ],
+    [
+     0.1,
+     12.0,
+     48.5,
+     4.9,
+     2.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ]
+  },
+  {
+   "text": "Decimo posto: la Svezia. 2,7 miliardi di euro di IVA mancante. Sembra poco, ma guarda la tendenza.",
+   "tts": "Decimo posto: la Svezia. due virgola sette miliardi di euro di Iva mancante. Sembra poco, ma guarda la tendenza.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.0,
+     48.5,
+     4.9
+    ],
+    [
+     0.1,
+     15.5,
+     61.0,
+     4.9,
+     1.6
+    ]
+   ],
+   "chapter": "Posizione 10",
+   "chapter_sub": "Svezia",
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "svezia",
+     "color": "red",
+     "at": 0.6,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.1,
+     "text": "SVEZIA",
+     "lonlat": [
+      15.5,
+      61.0
+     ],
+     "size": 70
+    },
+    {
+     "at": 3.4,
+     "text": "2,7 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Nel 2019 la Svezia era il Paese più virtuoso d'Europa: mancava appena l'1,5% dell'IVA dovuta.",
+   "tts": "Nel duemiladiciannove la Svezia era il Paese più virtuoso d'Europa: mancava appena l'uno virgola cinque per cento dell'Iva dovuta.",
+   "style": "photo",
+   "photo": "foto/stoccolma/03.jpg",
+   "motion": "left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Stoccolma",
+   "credit": "Foto: OleNeitzel / Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Gamla_Stan_tunnelbanestation%2C_Centralbron%2C_Riddarfj%C3%A4rden%2C_Stadshus%2C_Riddarholmskyrkan_and_Norra_tornen%2C_Stockholm%2C_Sweden.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2019 · 1,5%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Nel 2023, il 5,3%. Più che triplicato in quattro anni.",
+   "tts": "Nel duemilaventitré, il cinque virgola tre per cento. Più che triplicato in quattro anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     15.5,
+     61.0,
+     4.9
+    ],
+    [
+     0.1,
+     15.1,
+     61.0,
+     5.2,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "svezia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2023 · 5,3%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "E nel 2024, secondo la prima stima, sarebbe salito ancora: al 7,7%.",
+   "tts": "E nel duemilaventiquattro, secondo la prima stima, sarebbe salito ancora: al sette virgola sette per cento.",
+   "style": "photo",
+   "photo": "foto/stoccolma/01.jpg",
+   "motion": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Stoccolma",
+   "credit": "Foto: Arild / Wikimedia Commons, CC BY-SA 2.0 (https://commons.wikimedia.org/wiki/File:Skeppsbron_june_2013.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2024 · 7,7% (STIMA)",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Poco più a sud, nono posto: la Danimarca, con 3,3 miliardi. Qui l'IVA è tra le più alte d'Europa: l'aliquota ordinaria è al 25%.",
+   "tts": "Poco più a sud, nono posto: la Danimarca, con tre virgola tre miliardi. Qui l'Iva è tra le più alte d'Europa: l'aliquota ordinaria è al venticinque per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     15.1,
+     61.0,
+     5.2
+    ],
+    [
+     0.1,
+     9.5,
+     56.1,
+     6.6,
+     1.6
+    ]
+   ],
+   "chapter": "Posizione 9",
+   "chapter_sub": "Danimarca",
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "danimarca",
+     "color": "red",
+     "at": 0.6,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.1,
+     "text": "DANIMARCA",
+     "lonlat": [
+      9.5,
+      56.1
+     ],
+     "size": 70
+    },
+    {
+     "at": 3.4,
+     "text": "3,3 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Ma il divario va meglio di qualche anno fa. Nel 2019 mancava l'11,2% dell'IVA dovuta.",
+   "tts": "Ma il divario va meglio di qualche anno fa. Nel duemiladiciannove mancava l'undici virgola due per cento dell'Iva dovuta.",
+   "style": "photo",
+   "photo": "foto/copenaghen/02.jpg",
+   "motion": "left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Copenaghen",
+   "credit": "Foto: Jakub Hałun / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Nyhavn%2C_Copenhagen%2C_20220618_1725_7350.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2019 · 11,2%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Nel 2023, l'8,9%: più di due punti in meno in quattro anni. E secondo la prima stima della Commissione, nel 2024 sarebbe sceso ancora, all'8%.",
+   "tts": "Nel duemilaventitré, l'otto virgola nove per cento: più di due punti in meno in quattro anni. E secondo la prima stima della Commissione, nel duemilaventiquattro sarebbe sceso ancora, all'otto per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.5,
+     56.1,
+     6.6
+    ],
+    [
+     0.1,
+     9.1,
+     56.1,
+     6.8999999999999995,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "danimarca",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2023 · 8,9%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Ottavo: il Belgio, il Paese che ospita le istituzioni europee. 5,2 miliardi di euro.",
+   "tts": "Ottavo: il Belgio, il Paese che ospita le istituzioni europee. cinque virgola due miliardi di euro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.1,
+     56.1,
+     6.8999999999999995
+    ],
+    [
+     0.1,
+     4.6,
+     50.6,
+     7.5,
+     1.6
+    ]
+   ],
+   "chapter": "Posizione 8",
+   "chapter_sub": "Belgio",
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "belgio",
+     "color": "red",
+     "at": 0.6,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.1,
+     "text": "BELGIO",
+     "lonlat": [
+      4.6,
+      50.6
+     ],
+     "size": 70
+    },
+    {
+     "at": 3.4,
+     "text": "5,2 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "E qui anche la percentuale è alta: manca il 12,3% dell'IVA dovuta, più di un euro su dieci.",
+   "tts": "E qui anche la percentuale è alta: manca il dodici virgola tre per cento dell'Iva dovuta, più di un euro su dieci.",
+   "style": "photo",
+   "photo": "foto/grandplace/03.jpg",
+   "motion": "out",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "Bruxelles, Grand-Place",
+   "credit": "Foto: Celuici / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2023 · 12,3%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Negli ultimi anni il Belgio è andato su e giù: il 15% nel 2020, poco più del 7% nel 2021, e di nuovo sopra il 12% nel 2023.",
+   "tts": "Negli ultimi anni il Belgio è andato su e giù: il quindici per cento nel duemilaventi, poco più del sette per cento nel duemilaventuno, e di nuovo sopra il dodici per cento nel duemilaventitré.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     4.6,
+     50.6,
+     7.5
+    ],
+    [
+     0.1,
+     4.199999999999999,
+     50.6,
+     7.8,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "belgio",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2020 · 15%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "E la prima stima per il 2024 lo porta quasi al 14%, con un'aliquota ordinaria al 21%.",
+   "tts": "E la prima stima per il duemilaventiquattro lo porta quasi al quattordici per cento, con un'aliquota ordinaria al ventuno per cento.",
+   "style": "photo",
+   "photo": "foto/grandplace/04.jpg",
+   "motion": "right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Bruxelles, Grand-Place",
+   "credit": "Foto: Trougnouf / Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Grand-Place_Flower_Carpet_2018_%2818mm%29.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2024 · 13,9% (STIMA)",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Settimo posto: i Paesi Bassi, con 5,7 miliardi. Ma sono uno dei pochi casi in miglioramento.",
+   "tts": "Settimo posto: i Paesi Bassi, con cinque virgola sette miliardi. Ma sono uno dei pochi casi in miglioramento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     4.199999999999999,
+     50.6,
+     7.8
+    ],
+    [
+     0.1,
+     5.5,
+     52.2,
+     7.3,
+     1.6
+    ]
+   ],
+   "chapter": "Posizione 7",
+   "chapter_sub": "Paesi Bassi",
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "paesi_bassi",
+     "color": "red",
+     "at": 0.6,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.1,
+     "text": "PAESI BASSI",
+     "lonlat": [
+      5.5,
+      52.2
+     ],
+     "size": 70
+    },
+    {
+     "at": 3.4,
+     "text": "5,7 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Un anno prima i miliardi mancanti erano 7,4: quasi due miliardi in meno in dodici mesi.",
+   "tts": "Un anno prima i miliardi mancanti erano sette virgola quattro: quasi due miliardi in meno in dodici mesi.",
+   "style": "photo",
+   "photo": "foto/amsterdam/03.jpg",
+   "motion": "out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Amsterdam",
+   "credit": "Foto: Basile Morin / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Colorful_windows_and_canal_houses_at_blue_hour_with_water_reflection_in_Damrak_Amsterdam_Netherlands.jpg)"
+  },
+  {
+   "text": "E se guardiamo più indietro, nel 2019 mancava l'11,2% dell'IVA dovuta. Nel 2023, il 7%.",
+   "tts": "E se guardiamo più indietro, nel duemiladiciannove mancava l'undici virgola due per cento dell'Iva dovuta. Nel duemilaventitré, il sette per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     5.5,
+     52.2,
+     7.3
+    ],
+    [
+     0.1,
+     5.1,
+     52.2,
+     7.6,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "paesi_bassi",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2019 · 11,2%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Tra i dieci Paesi di questa classifica, è il miglioramento più grande dal 2019... alla pari con un Paese che conosciamo bene.",
+   "tts": "Tra i dieci Paesi di questa classifica, è il miglioramento più grande dal duemiladiciannove... alla pari con un Paese che conosciamo bene.",
+   "style": "photo",
+   "photo": "foto/rotterdam/04.jpg",
+   "motion": "right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Rotterdam",
+   "credit": "Foto: Michielverbeek / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Rotterdam%2C_de_Erasmusbrug_met_de_Kop_van_Zuid_foto3_2015-08-02_20.48.jpg)"
+  },
+  {
+   "text": "Ci arriviamo. E nel 2024, secondo la prima stima, resterebbe poco sopra il 7%.",
+   "tts": "Ci arriviamo. E nel duemilaventiquattro, secondo la prima stima, resterebbe poco sopra il sette per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     5.1,
+     52.2,
+     7.6
+    ],
+    [
+     0.1,
+     5.1,
+     52.2,
+     7.45,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "paesi_bassi",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2024 · 7,3% (STIMA)",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Scendendo verso il Mediterraneo, al sesto posto troviamo la Spagna: 7,8 miliardi di euro.",
+   "tts": "Scendendo verso il Mediterraneo, al sesto posto troviamo la Spagna: sette virgola otto miliardi di euro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     5.1,
+     52.2,
+     7.45
+    ],
+    [
+     0.1,
+     -3.5,
+     40.0,
+     5.7,
+     1.6
+    ]
+   ],
+   "chapter": "Posizione 6",
+   "chapter_sub": "Spagna",
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "spagna",
+     "color": "red",
+     "at": 0.6,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.1,
+     "text": "SPAGNA",
+     "lonlat": [
+      -3.5,
+      40.0
+     ],
+     "size": 70
+    },
+    {
+     "at": 3.4,
+     "text": "7,8 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "È uno dei salti più grandi della classifica. Nel 2021, in Spagna, mancava appena il 2,8% dell'IVA dovuta: uno dei valori più bassi d'Europa.",
+   "tts": "È uno dei salti più grandi della classifica. Nel duemilaventuno, in Spagna, mancava appena il due virgola otto per cento dell'Iva dovuta: uno dei valori più bassi d'Europa.",
+   "style": "photo",
+   "photo": "foto/madrid/03.jpg",
+   "motion": "left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Madrid, Plaza Mayor",
+   "credit": "Foto: Draceane / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Madrid%2C_Plaza_Mayor%2C_2016%2C_%2802%29.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2021 · 2,8%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Nel 2022, il 4,1%. Nel 2023, il 7,6%.",
+   "tts": "Nel duemilaventidue, il quattro virgola uno per cento. Nel duemilaventitré, il sette virgola sei per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.5,
+     40.0,
+     5.7
+    ],
+    [
+     0.1,
+     -3.9,
+     40.0,
+     6.0,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "spagna",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2022 · 4,1%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "In euro, nel 2021 mancavano appena 2,3 miliardi: in due anni, più che triplicati.",
+   "tts": "In euro, nel duemilaventuno mancavano appena due virgola tre miliardi: in due anni, più che triplicati.",
+   "style": "photo",
+   "photo": "foto/barcellona/01.jpg",
+   "motion": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Barcellona, Sagrada Família",
+   "credit": "Foto: Alvesgaspar / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Sagrada_Familia_March_2015-10a.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2021 · 2,3 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E secondo una prima stima della Commissione, nel 2024 il divario spagnolo sarebbe arrivato quasi al 10%: sopra i dieci miliardi di euro.",
+   "tts": "E secondo una prima stima della Commissione, nel duemilaventiquattro il divario spagnolo sarebbe arrivato quasi al dieci per cento: sopra i dieci miliardi di euro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.9,
+     40.0,
+     6.0
+    ],
+    [
+     0.1,
+     -3.9,
+     40.0,
+     5.8500000000000005,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "spagna",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2024 · 9,7% (STIMA)",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Se il dato venisse confermato, la Spagna supererebbe anche il livello di prima della pandemia: il 7,8% del 2019.",
+   "tts": "Se il dato venisse confermato, la Spagna supererebbe anche il livello di prima della pandemia: il sette virgola otto per cento del duemiladiciannove.",
+   "style": "photo",
+   "photo": "foto/madrid/02.jpg",
+   "motion": "left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Madrid, Plaza Mayor",
+   "credit": "Foto: Suicasmo / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Plaza_Mayor%2C_Madrid_20180720.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2019 · 7,8%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E l'aliquota ordinaria spagnola è al 21%: appena un punto sotto la nostra.",
+   "tts": "E l'aliquota ordinaria spagnola è al ventuno per cento: appena un punto sotto la nostra.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.9,
+     40.0,
+     5.8500000000000005
+    ],
+    [
+     0.1,
+     -3.9,
+     40.0,
+     5.7,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "spagna",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "ALIQUOTA 21%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Al quinto posto la Romania: 9,2 miliardi di euro. Nel 2022 erano sette: più di due miliardi in più in un solo anno.",
+   "tts": "Al quinto posto la Romania: nove virgola due miliardi di euro. Nel duemilaventidue erano sette: più di due miliardi in più in un solo anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.9,
+     40.0,
+     5.7
+    ],
+    [
+     0.1,
+     24.9,
+     45.9,
+     6.3,
+     1.6
+    ]
+   ],
+   "chapter": "Posizione 5",
+   "chapter_sub": "Romania",
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "romania",
+     "color": "red",
+     "at": 0.6,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.1,
+     "text": "ROMANIA",
+     "lonlat": [
+      24.9,
+      45.9
+     ],
+     "size": 70
+    },
+    {
+     "at": 3.4,
+     "text": "9,2 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "E qui la cifra non dice tutto. Tra i dieci Paesi di questa classifica, la Romania è quello con meno IVA dovuta: circa trenta miliardi l'anno.",
+   "tts": "E qui la cifra non dice tutto. Tra i dieci Paesi di questa classifica, la Romania è quello con meno Iva dovuta: circa trenta miliardi l'anno.",
+   "style": "photo",
+   "photo": "foto/ateneo/01.jpg",
+   "motion": "out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Bucarest, Ateneo Romeno",
+   "credit": "Foto: Pudelek (Marcin Szala) / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Ateneul_Rom%C3%A2n_1.jpg)"
+  },
+  {
+   "text": "Eppure ne manca il 30%. Tre euro su dieci.",
+   "tts": "Eppure ne manca il trenta per cento. Tre euro su dieci.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     24.9,
+     45.9,
+     6.3
+    ],
+    [
+     0.1,
+     24.5,
+     45.9,
+     6.6,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "romania",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2023 · 30%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "È la percentuale più alta di tutta l'Unione europea. E non è un anno sfortunato.",
+   "tts": "È la percentuale più alta di tutta l'Unione europea. E non è un anno sfortunato.",
+   "style": "photo",
+   "photo": "foto/bucarest/04.jpg",
+   "motion": "right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Bucarest",
+   "credit": "Foto: Tim Adams / Wikimedia Commons, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:View_from_the_Palace_of_the_Parliament_in_Bucharest_Romania_in_June_2017.jpg)"
+  },
+  {
+   "text": "Dal 2019 al 2023, il divario romeno non è mai sceso sotto il 26%.",
+   "tts": "Dal duemiladiciannove al duemilaventitré, il divario romeno non è mai sceso sotto il ventisei per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     24.5,
+     45.9,
+     6.6
+    ],
+    [
+     0.1,
+     24.5,
+     45.9,
+     6.45,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "romania",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2019–2023: MAI SOTTO IL 26%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Anno dopo anno, quasi un euro su tre. E la prima stima per il 2024 non cambia il quadro: 29,5%.",
+   "tts": "Anno dopo anno, quasi un euro su tre. E la prima stima per il duemilaventiquattro non cambia il quadro: ventinove virgola cinque per cento.",
+   "style": "photo",
+   "photo": "foto/ateneo/03.jpg",
+   "motion": "out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Bucarest, Ateneo Romeno",
+   "credit": "Foto: Ștefan Jurcă from Munich, Germany / Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Bucharest_-_Romanian_Athenaeum_%2828419062824%29.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2024 · 29,5% (STIMA)",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Eppure l'aliquota ordinaria romena, nel 2023, era tra le più basse d'Europa: il 19%.",
+   "tts": "Eppure l'aliquota ordinaria romena, nel duemilaventitré, era tra le più basse d'Europa: il diciannove per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     24.5,
+     45.9,
+     6.45
+    ],
+    [
+     0.1,
+     24.5,
+     45.9,
+     6.3,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "romania",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "ALIQUOTA 19%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Al quarto posto la Polonia, che supera i dieci miliardi: 10,5 miliardi di euro di IVA mancante.",
+   "tts": "Al quarto posto la Polonia, che supera i dieci miliardi: dieci virgola cinque miliardi di euro di Iva mancante.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     24.5,
+     45.9,
+     6.3
+    ],
+    [
+     0.1,
+     19.2,
+     52.0,
+     6.0,
+     1.6
+    ]
+   ],
+   "chapter": "Posizione 4",
+   "chapter_sub": "Polonia",
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "polonia",
+     "color": "red",
+     "at": 0.6,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.1,
+     "text": "POLONIA",
+     "lonlat": [
+      19.2,
+      52.0
+     ],
+     "size": 70
+    },
+    {
+     "at": 3.4,
+     "text": "10,5 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Nel 2022 erano sei. In un anno, più di quattro miliardi in più: dopo la Germania, è l'aumento più forte di tutta la classifica.",
+   "tts": "Nel duemilaventidue erano sei. In un anno, più di quattro miliardi in più: dopo la Germania, è l'aumento più forte di tutta la classifica.",
+   "style": "photo",
+   "photo": "foto/varsavia/02.jpg",
+   "motion": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Varsavia",
+   "credit": "Foto: Igor123121 / Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Old_Town_Market_Square,_..2026,_Warsaw,_Poland.jpg)"
+  },
+  {
+   "text": "E anche in percentuale il dato pesa: manca il 16% dell'IVA dovuta. Solo Romania e Malta, in tutta l'Unione, fanno peggio.",
+   "tts": "E anche in percentuale il dato pesa: manca il sedici per cento dell'Iva dovuta. Solo Romania e Malta, in tutta l'Unione, fanno peggio.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     19.2,
+     52.0,
+     6.0
+    ],
+    [
+     0.1,
+     18.8,
+     52.0,
+     6.3,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "polonia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2023 · 16%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Eppure qui l'aliquota ordinaria è alta, il 23%: un punto sopra la nostra. Ma solo due anni prima, nel 2021, il divario polacco era sceso al 4,8%.",
+   "tts": "Eppure qui l'aliquota ordinaria è alta, il ventitré per cento: un punto sopra la nostra. Ma solo due anni prima, nel duemilaventuno, il divario polacco era sceso al quattro virgola otto per cento.",
+   "style": "photo",
+   "photo": "foto/cracovia/03.jpg",
+   "motion": "left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Cracovia",
+   "credit": "Foto: Silar / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:02021_0762_Main_Market_Square_in_Krak%C3%B3w.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "ALIQUOTA 23%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Poi è risalito, fino al 16% del 2023. E prima della pandemia, nel 2019, era al 14,9%: oggi siamo di nuovo sopra quel livello.",
+   "tts": "Poi è risalito, fino al sedici per cento del duemilaventitré. E prima della pandemia, nel duemiladiciannove, era al quattordici virgola nove per cento: oggi siamo di nuovo sopra quel livello.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     18.8,
+     52.0,
+     6.3
+    ],
+    [
+     0.1,
+     18.8,
+     52.0,
+     6.15,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "polonia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2023 · 16%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "La buona notizia arriva dalla prima stima per il 2024: la Commissione indica un nuovo calo, intorno all'11%.",
+   "tts": "La buona notizia arriva dalla prima stima per il duemilaventiquattro: la Commissione indica un nuovo calo, intorno all'undici per cento.",
+   "style": "photo",
+   "photo": "foto/varsavia/01.jpg",
+   "motion": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Varsavia",
+   "credit": "Foto: Igor123121 / Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Old_Town_Market_Square,_2026..,_Warsaw,_Poland.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2024 · 10,9% (STIMA)",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Sul podio, al terzo posto, la Francia: 12,1 miliardi di euro. Ed ecco perché guardare solo le percentuali può ingannare.",
+   "tts": "Sul podio, al terzo posto, la Francia: dodici virgola uno miliardi di euro. Ed ecco perché guardare solo le percentuali può ingannare.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     18.8,
+     52.0,
+     6.15
+    ],
+    [
+     0.1,
+     2.4,
+     46.6,
+     5.6,
+     1.6
+    ]
+   ],
+   "chapter": "Posizione 3",
+   "chapter_sub": "Francia",
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "francia",
+     "color": "red",
+     "at": 0.6,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.1,
+     "text": "FRANCIA",
+     "lonlat": [
+      2.4,
+      46.6
+     ],
+     "size": 70
+    },
+    {
+     "at": 3.4,
+     "text": "12,1 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "In Francia manca appena il 5,6% dell'IVA dovuta: meno della media europea. E l'aliquota ordinaria è al 20%, due punti sotto la nostra.",
+   "tts": "In Francia manca appena il cinque virgola sei per cento dell'Iva dovuta: meno della media europea. E l'aliquota ordinaria è al venti per cento, due punti sotto la nostra.",
+   "style": "photo",
+   "photo": "foto/parigi/02.jpg",
+   "motion": "left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Parigi",
+   "credit": "Foto: Getfunky Paris / Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2023 · 5,6%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ma l'IVA che si dovrebbe pagare in Francia vale 218 miliardi l'anno: dopo la Germania, è la cifra più alta d'Europa, più di cinquanta miliardi sopra l'Italia.",
+   "tts": "Ma l'Iva che si dovrebbe pagare in Francia vale duecentodiciotto miliardi l'anno: dopo la Germania, è la cifra più alta d'Europa, più di cinquanta miliardi sopra l'Italia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.4,
+     46.6,
+     5.6
+    ],
+    [
+     0.1,
+     2.0,
+     46.6,
+     5.8999999999999995,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "francia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "IVA DOVUTA 218 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "E anche una piccola percentuale, su una cifra così grande, diventa un buco da dodici miliardi.",
+   "tts": "E anche una piccola percentuale, su una cifra così grande, diventa un buco da dodici miliardi.",
+   "style": "photo",
+   "photo": "foto/lione/04.jpg",
+   "motion": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Lione",
+   "credit": "Foto: Unknown authorUnknown author / Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Lyon_fourviere_congres.jpg)"
+  },
+  {
+   "text": "Rispetto all'anno prima, quasi un miliardo e mezzo in più. E negli anni della pandemia la Francia era scesa fino al 4,2%, nel 2021.",
+   "tts": "Rispetto all'anno prima, quasi un miliardo e mezzo in più. E negli anni della pandemia la Francia era scesa fino al quattro virgola due per cento, nel duemilaventuno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.0,
+     46.6,
+     5.8999999999999995
+    ],
+    [
+     0.1,
+     2.0,
+     46.6,
+     5.75,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "francia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2021 · 4,2%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "E la crescita, secondo la prima stima per il 2024, non si è fermata: il divario francese salirebbe al 7,4%, oltre sedici miliardi di euro.",
+   "tts": "E la crescita, secondo la prima stima per il duemilaventiquattro, non si è fermata: il divario francese salirebbe al sette virgola quattro per cento, oltre sedici miliardi di euro.",
+   "style": "photo",
+   "photo": "foto/parigi/01.jpg",
+   "motion": "left",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Parigi",
+   "credit": "Foto: Jorge Royan / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2024 · 7,4% (STIMA)",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Se il dato venisse confermato, la Francia supererebbe i livelli di prima della pandemia: nel 2019, i miliardi mancanti erano 12,8.",
+   "tts": "Se il dato venisse confermato, la Francia supererebbe i livelli di prima della pandemia: nel duemiladiciannove, i miliardi mancanti erano dodici virgola otto.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.0,
+     46.6,
+     5.75
+    ],
+    [
+     0.1,
+     2.0,
+     46.6,
+     5.6,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "francia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Ed eccoci a casa nostra. Al secondo posto c'è l'Italia.",
+   "tts": "Ed eccoci a casa nostra. Al secondo posto c'è l'Italia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.0,
+     46.6,
+     5.6
+    ],
+    [
+     0.1,
+     12.6,
+     42.4,
+     5.7,
+     1.6
+    ]
+   ],
+   "chapter": "Posizione 2",
+   "chapter_sub": "Italia",
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.9,
+     "alpha": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.1,
+     "text": "ITALIA",
+     "lonlat": [
+      12.6,
+      42.4
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Nel 2023, nel nostro Paese, sono mancati 25 miliardi di euro di IVA. Facciamo i conti come li fa la Commissione: l'IVA dovuta in Italia era di 166 miliardi.",
+   "tts": "Nel duemilaventitré, nel nostro Paese, sono mancati venticinque miliardi di euro di Iva. Facciamo i conti come li fa la Commissione: l'Iva dovuta in Italia era di centosessantasei miliardi.",
+   "style": "photo",
+   "photo": "foto/roma/01.jpg",
+   "motion": "out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Roma, Colosseo",
+   "credit": "Foto: Diliff / Wikimedia Commons, CC BY-SA 2.5 (https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome-April_2007-1-_copie_2B.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2023 · 25 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Quella incassata, 141. La differenza è il 15%: quasi un euro su sei.",
+   "tts": "Quella incassata, centoquarantuno. La differenza è il quindici per cento: quasi un euro su sei.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.6,
+     42.4,
+     5.7
+    ],
+    [
+     0.1,
+     12.2,
+     42.4,
+     6.0,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.9,
+     "alpha": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2023 · 15%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Numeri alla mano, quasi un euro su cinque di tutta l'IVA che manca in Europa... manca in Italia.",
+   "tts": "Numeri alla mano, quasi un euro su cinque di tutta l'Iva che manca in Europa... manca in Italia.",
+   "style": "photo",
+   "photo": "foto/milano/01.jpg",
+   "motion": "right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Milano",
+   "credit": "Foto: kuhnmi / Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Piazza_del_Duomo_-_kuhnmi.jpg)"
+  },
+  {
+   "text": "Ma c'è anche un'altra faccia della medaglia. Una volta andava molto peggio.",
+   "tts": "Ma c'è anche un'altra faccia della medaglia. Una volta andava molto peggio.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.2,
+     42.4,
+     6.0
+    ],
+    [
+     0.1,
+     12.2,
+     42.4,
+     5.8500000000000005,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.9,
+     "alpha": 0.35
+    }
+   ]
+  },
+  {
+   "text": "Nel 2019 il divario italiano era al 19,3%, e nel 2020 al 19,6%: quasi un euro su cinque dell'IVA dovuta non arrivava.",
+   "tts": "Nel duemiladiciannove il divario italiano era al diciannove virgola tre per cento, e nel duemilaventi al diciannove virgola sei per cento: quasi un euro su cinque dell'Iva dovuta non arrivava.",
+   "style": "photo",
+   "photo": "foto/napoli/01.jpg",
+   "motion": "out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Napoli",
+   "credit": "Foto: PaestumPaestum / Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Boat_and_Mount_Vesuvius_in_the_gulf_of_Naples.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2019 · 19,3%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E nel 2019, da sola, l'Italia valeva più di un euro su cinque di tutta l'IVA mancante in Europa.",
+   "tts": "E nel duemiladiciannove, da sola, l'Italia valeva più di un euro su cinque di tutta l'Iva mancante in Europa.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.2,
+     42.4,
+     5.8500000000000005
+    ],
+    [
+     0.1,
+     12.2,
+     42.4,
+     5.7,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.9,
+     "alpha": 0.35
+    }
+   ]
+  },
+  {
+   "text": "Oggi invece siamo al 15%. Più di quattro punti in meno: insieme ai Paesi Bassi, è il miglioramento più grande di tutta la classifica.",
+   "tts": "Oggi invece siamo al quindici per cento. Più di quattro punti in meno: insieme ai Paesi Bassi, è il miglioramento più grande di tutta la classifica.",
+   "style": "photo",
+   "photo": "foto/roma/02.jpg",
+   "motion": "right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Roma",
+   "credit": "Foto: Livioandronico2013 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Colosseum_and_Via_Sacra_%28Rome%29.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2023 · 15%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Il problema è che il calo si è fermato. Nel 2021 eravamo al 15,1%, nel 2022 al 14,5%, nel 2023 di nuovo al 15%.",
+   "tts": "Il problema è che il calo si è fermato. Nel duemilaventuno eravamo al quindici virgola uno per cento, nel duemilaventidue al quattordici virgola cinque per cento, nel duemilaventitré di nuovo al quindici per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.2,
+     42.4,
+     5.7
+    ],
+    [
+     0.1,
+     12.2,
+     42.4,
+     6.0,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.9,
+     "alpha": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2021 · 15,1%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "E in euro si vede ancora meglio. Nel 2021 i miliardi mancanti erano scesi a 20,8: il valore più basso degli ultimi anni.",
+   "tts": "E in euro si vede ancora meglio. Nel duemilaventuno i miliardi mancanti erano scesi a venti virgola otto: il valore più basso degli ultimi anni.",
+   "style": "photo",
+   "photo": "foto/roma/01.jpg",
+   "motion": "out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Roma, Colosseo",
+   "credit": "Foto: Diliff / Wikimedia Commons, CC BY-SA 2.5 (https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome-April_2007-1-_copie_2B.jpg)"
+  },
+  {
+   "text": "Da allora, in due anni, più di quattro miliardi in più. Anche perché, nel frattempo, l'IVA dovuta in Italia è cresciuta di oltre 25 miliardi rispetto al 2019.",
+   "tts": "Da allora, in due anni, più di quattro miliardi in più. Anche perché, nel frattempo, l'Iva dovuta in Italia è cresciuta di oltre venticinque miliardi rispetto al duemiladiciannove.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.2,
+     42.4,
+     6.0
+    ],
+    [
+     0.1,
+     12.2,
+     42.4,
+     5.8500000000000005,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.9,
+     "alpha": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "IVA DOVUTA +25 MILIARDI DAL 2019",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "E la prima stima per il 2024 dice 15,3%: oltre 26 miliardi di euro.",
+   "tts": "E la prima stima per il duemilaventiquattro dice quindici virgola tre per cento: oltre ventisei miliardi di euro.",
+   "style": "photo",
+   "photo": "foto/milano/01.jpg",
+   "motion": "right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Milano",
+   "credit": "Foto: kuhnmi / Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Piazza_del_Duomo_-_kuhnmi.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2024 · 15,3% (STIMA)",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "In altre parole: abbiamo fatto un grande passo avanti... e poi ci siamo fermati.",
+   "tts": "In altre parole: abbiamo fatto un grande passo avanti... e poi ci siamo fermati.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.2,
+     42.4,
+     5.8500000000000005
+    ],
+    [
+     0.1,
+     12.2,
+     42.4,
+     5.7,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.9,
+     "alpha": 0.35
+    }
+   ]
+  },
+  {
+   "text": "Eppure, non siamo al primo posto.",
+   "tts": "Eppure, non siamo al primo posto.",
+   "style": "photo",
+   "photo": "foto/napoli/01.jpg",
+   "motion": "out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Napoli",
+   "credit": "Foto: PaestumPaestum / Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Boat_and_Mount_Vesuvius_in_the_gulf_of_Naples.jpg)"
+  },
+  {
+   "text": "Al primo posto... la Germania. Nel 2023, in Germania, sono mancati 31,3 miliardi di euro di IVA.",
+   "tts": "Al primo posto... la Germania. Nel duemilaventitré, in Germania, sono mancati trentuno virgola tre miliardi di euro di Iva.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.2,
+     42.4,
+     5.7
+    ],
+    [
+     0.1,
+     10.4,
+     51.1,
+     5.9,
+     1.6
+    ]
+   ],
+   "chapter": "Posizione 1",
+   "chapter_sub": "Germania",
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "germania",
+     "color": "red",
+     "at": 0.6,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.1,
+     "text": "GERMANIA",
+     "lonlat": [
+      10.4,
+      51.1
+     ],
+     "size": 70
+    },
+    {
+     "at": 3.4,
+     "text": "2023 · 31,3 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Più che in qualsiasi altro Paese d'Europa. E la crescita è la vera notizia: nel 2022 i miliardi erano 20,5.",
+   "tts": "Più che in qualsiasi altro Paese d'Europa. E la crescita è la vera notizia: nel duemilaventidue i miliardi erano venti virgola cinque.",
+   "style": "photo",
+   "photo": "foto/berlino/02.jpg",
+   "motion": "right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Berlino, Porta di Brandeburgo",
+   "credit": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg)"
+  },
+  {
+   "text": "In un solo anno, quasi undici miliardi in più. Da sola, la Germania vale quasi quattro euro su dieci di tutto l'aumento europeo.",
+   "tts": "In un solo anno, quasi undici miliardi in più. Da sola, la Germania vale quasi quattro euro su dieci di tutto l'aumento europeo.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.4,
+     51.1,
+     5.9
+    ],
+    [
+     0.1,
+     10.9,
+     47.5,
+     5.3,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "germania",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "germania",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ]
+  },
+  {
+   "text": "E quasi un euro su quattro di tutta l'IVA che manca in Europa. Insieme, Germania e Italia valgono più di due euro su cinque.",
+   "tts": "E quasi un euro su quattro di tutta l'Iva che manca in Europa. Insieme, Germania e Italia valgono più di due euro su cinque.",
+   "style": "photo",
+   "photo": "foto/amburgo/01.jpg",
+   "motion": "out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Amburgo",
+   "credit": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Speicherstadt_abends.jpg)"
+  },
+  {
+   "text": "In percentuale, però, la Germania resta sotto l'Italia: manca il 9,7% dell'IVA dovuta, contro il nostro 15%.",
+   "tts": "In percentuale, però, la Germania resta sotto l'Italia: manca il nove virgola sette per cento dell'Iva dovuta, contro il nostro quindici per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.9,
+     47.5,
+     5.3
+    ],
+    [
+     0.1,
+     10.9,
+     47.5,
+     5.15,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "germania",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "germania",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2023 · 9,7%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Il motivo è la dimensione. L'IVA dovuta in Germania supera i 320 miliardi l'anno: quasi il doppio della nostra.",
+   "tts": "Il motivo è la dimensione. L'Iva dovuta in Germania supera i trecentoventi miliardi l'anno: quasi il doppio della nostra.",
+   "style": "photo",
+   "photo": "foto/berlino/03.jpg",
+   "motion": "right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Berlino",
+   "credit": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_nachts.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "IVA DOVUTA 320 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E l'aliquota ordinaria tedesca è al 19%, tre punti sotto il nostro 22%. Una percentuale più bassa, su una cifra così grande, diventa il buco più grande d'Europa.",
+   "tts": "E l'aliquota ordinaria tedesca è al diciannove per cento, tre punti sotto il nostro ventidue per cento. Una percentuale più bassa, su una cifra così grande, diventa il buco più grande d'Europa.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.9,
+     47.5,
+     5.15
+    ],
+    [
+     0.1,
+     10.9,
+     47.5,
+     5.0,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "germania",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "germania",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "ALIQUOTA 19%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "Per dare un'idea: i 31 miliardi tedeschi sono più di quanto manca, tutti insieme, nei Paesi dal sesto al decimo posto.",
+   "tts": "Per dare un'idea: i trentuno miliardi tedeschi sono più di quanto manca, tutti insieme, nei Paesi dal sesto al decimo posto.",
+   "style": "photo",
+   "photo": "foto/berlino/02.jpg",
+   "motion": "out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Berlino, Porta di Brandeburgo",
+   "credit": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "GERMANIA 31,3 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Spagna, Paesi Bassi, Belgio, Danimarca e Svezia, sommati, arrivano a meno di 25 miliardi.",
+   "tts": "Spagna, Paesi Bassi, Belgio, Danimarca e Svezia, sommati, arrivano a meno di venticinque miliardi.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.9,
+     47.5,
+     5.0
+    ],
+    [
+     0.1,
+     10.9,
+     47.5,
+     5.3,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "germania",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "germania",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "POSIZIONI 6–10: MENO DI 25 MLD",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "La storia recente della Germania è un saliscendi. Nel 2019 mancavano 28,8 miliardi, il 10,5% dell'IVA dovuta.",
+   "tts": "La storia recente della Germania è un saliscendi. Nel duemiladiciannove mancavano ventotto virgola otto miliardi, il dieci virgola cinque per cento dell'Iva dovuta.",
+   "style": "photo",
+   "photo": "foto/amburgo/01.jpg",
+   "motion": "right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Amburgo",
+   "credit": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Speicherstadt_abends.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2019 · 28,8 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Poi, negli anni della pandemia, il divario è sceso, fino al 6,6% del 2022.",
+   "tts": "Poi, negli anni della pandemia, il divario è sceso, fino al sei virgola sei per cento del duemilaventidue.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.9,
+     47.5,
+     5.3
+    ],
+    [
+     0.1,
+     10.9,
+     47.5,
+     5.15,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "germania",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "germania",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "2022 · 6,6%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      250
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "E nel 2023 è tornato sopra i 31 miliardi: più che prima della pandemia.",
+   "tts": "E nel duemilaventitré è tornato sopra i trentuno miliardi: più che prima della pandemia.",
+   "style": "photo",
+   "photo": "foto/berlino/03.jpg",
+   "motion": "out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Berlino",
+   "credit": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_nachts.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2023 · 31,3 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Nel 2020 i miliardi mancanti erano 17,1: in tre anni, quasi raddoppiati. In percentuale, quindi, il 2023 tedesco resta appena sotto il livello del 2019... ma in euro lo ha già superato.",
+   "tts": "Nel duemilaventi i miliardi mancanti erano diciassette virgola uno: in tre anni, quasi raddoppiati. In percentuale, quindi, il duemilaventitré tedesco resta appena sotto il livello del duemiladiciannove... ma in euro lo ha già superato.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.9,
+     47.5,
+     5.15
+    ],
+    [
+     0.1,
+     10.9,
+     47.5,
+     5.0,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "germania",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "germania",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Per il 2024, la prima stima della Commissione indica 32 miliardi. Anche nella stima più recente, la Germania resta prima.",
+   "tts": "Per il duemilaventiquattro, la prima stima della Commissione indica trentadue miliardi. Anche nella stima più recente, la Germania resta prima.",
+   "style": "photo",
+   "photo": "foto/berlino/02.jpg",
+   "motion": "right",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "Berlino, Porta di Brandeburgo",
+   "credit": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2024 · 32 MILIARDI (STIMA)",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E se guardassimo le percentuali? Al primo posto andrebbe la Romania, con il 30%, poi Malta, con il 24,2%.",
+   "tts": "E se guardassimo le percentuali? Al primo posto andrebbe la Romania, con il trenta per cento, poi Malta, con il ventiquattro virgola due per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.9,
+     47.5,
+     5.0
+    ],
+    [
+     0.1,
+     12.0,
+     49.0,
+     4.5,
+     2.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "romania",
+     "color": "red",
+     "at": 1.0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "malta",
+     "color": "red",
+     "at": 3.5,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.2,
+     "text": "ROMANIA 30%",
+     "lonlat": [
+      24.9,
+      45.9
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 46
+    },
+    {
+     "at": 3.7,
+     "text": "MALTA 24,2%",
+     "lonlat": [
+      14.4,
+      35.9
+     ],
+     "dy": 40,
+     "tag": true,
+     "bg": "red",
+     "size": 46
+    }
+   ]
+  },
+  {
+   "text": "L'Italia sarebbe quinta. Il Paese più virtuoso è l'Austria, dove manca appena l'1%, seguita dalla Finlandia, con il 3%, e da Cipro, con il 3,3%.",
+   "tts": "L'Italia sarebbe quinta. Il Paese più virtuoso è l'Austria, dove manca appena l'uno per cento, seguita dalla Finlandia, con il tre per cento, e da Cipro, con il tre virgola tre per cento.",
+   "style": "photo",
+   "photo": "foto/schonbrunn/02.jpg",
+   "motion": "out",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "tag": "Vienna, Schönbrunn",
+   "credit": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 de (https://commons.wikimedia.org/wiki/File:Schloss_Sch%C3%B6nbrunn_Wien_2014_(Zuschnitt_1).jpg)",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "AUSTRIA 1%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      300
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ma in cifra, questi dieci Paesi da soli valgono quasi nove euro su dieci di tutta l'IVA che manca in Europa.",
+   "tts": "Ma in cifra, questi dieci Paesi da soli valgono quasi nove euro su dieci di tutta l'Iva che manca in Europa.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.0,
+     49.0,
+     4.5
+    ],
+    [
+     0.1,
+     12.0,
+     48.0,
+     4.7,
+     2.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ]
+  },
+  {
+   "text": "E tu, cosa servirebbe per far scendere quei 25 miliardi italiani? Scrivilo nei commenti. Ci vediamo alla prossima classifica.",
+   "tts": "E tu, cosa servirebbe per far scendere quei venticinque miliardi italiani? Scrivilo nei commenti. Ci vediamo alla prossima classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.0,
+     48.0,
+     4.7
+    ],
+    [
+     0.1,
+     12.5,
+     49.0,
+     4.8,
+     2.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.6,
+     "text": "IL BEL PAESE",
+     "xy": [
+      960,
+      190
+     ],
+     "size": 88
+    }
+   ]
+  }
+ ]
+}
