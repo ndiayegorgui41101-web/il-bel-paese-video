@@ -27,6 +27,15 @@ def sezioni():
         titolo = righe[0].strip()
         testo = "\n".join(r for r in righe[1:] if not r.startswith("[VISIVO") and r.strip() != "---")
         frasi = re.split(r"(?<=[.?!])\s+(?=[A-ZÈÉ])", " ".join(testo.split()))
+        if titolo == "INTRO":  # intro veloce: una frase per scena, "E l'Italia?" insieme alla frase dopo
+            scene = []
+            for f in frasi:
+                if scene and scene[-1].endswith("Italia?"):
+                    scene[-1] += " " + f
+                else:
+                    scene.append(f)
+            out.append({"titolo": titolo, "pos": None, "paese": None, "scene": scene})
+            continue
         scene, cur = [], []
         for f in frasi:
             cur.append(f)
@@ -66,6 +75,80 @@ def etichetta(frase):
     return (anno + " · " if anno else "") + v
 
 
+CAPITALI = [(12.483, 41.893), (2.352, 48.857), (13.405, 52.52), (-3.704, 40.417), (21.012, 52.23), (26.103, 44.433),
+            (18.069, 59.329), (4.357, 50.847), (4.89, 52.373), (12.568, 55.676)]  # Wikipedia
+
+
+def durata(i, testo):
+    """Durata della scena i (1-based): dall'audio se c'è, altrimenti stima a 143 parole al minuto."""
+    f = os.path.join(QUI, "audio", f"s{i:03d}.mp3")
+    if os.path.exists(f):
+        import subprocess
+        return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f],
+                                    capture_output=True, text=True).stdout)
+    return len(testo.split()) / 143 * 60
+
+
+def quando(testo, parola, dur):
+    """Istante approssimato in cui la voce dice 'parola' (proporzione dei caratteri del testo)."""
+    i = testo.find(parola)
+    return round(max(0.2, dur * i / max(len(testo), 1)), 2) if i >= 0 else 0.5
+
+
+def foto(d, n, tag=None, fx=0.5, fy=0.5, motion="in"):
+    cr = [c for c in json.load(open(os.path.join(QUI, "foto", d, "crediti.json"))) if c["file"].endswith(f"/{n}.jpg")][0]
+    x = {"photo": f"foto/{d}/{n}.jpg", "focus": [fx, fy], "motion": motion,
+         "credit": f"Foto: {cr['author']} / Wikimedia Commons, {cr['license']} ({cr['url']})"}
+    if tag:
+        x["tag"] = tag
+    return x
+
+
+def intro(frasi):
+    """Intro "fast pace" (Khadim 29/11): tagli ogni 1-2 s, montaggi di foto vere, animazioni sulla mappa, solo l'Italia in blu."""
+    S = []
+    for k, f in enumerate(frasi):
+        sc = {"text": f, "tts": tts(f)}
+        d = durata(len(S) + 1, sc["tts"])
+        it = [{"geom": "italy", "color": "blue", "at": 0, "alpha": 0.5}]
+        if k == 0:  # dallo spazio all'Europa, l'Italia si accende, monete sulle capitali
+            sc.update({"style": "satellite", "camera": [[0, 16.0, 48.0, 3.3], [0.05, 12.0, 49.0, 4.5, 1.3]],
+                       "fills": [{"geom": "italy", "color": "blue", "at": 1.2, "alpha": 0.55}],
+                       "icons": [{"at": round(1.6 + 0.22 * j, 2), "emoji": "🪙", "lonlat": list(c), "size": 84} for j, c in enumerate(CAPITALI)],
+                       "rings": [{"at": 1.3, "lonlat": [12.483, 41.893], "r": 46, "pulse": True}]})
+        elif "Commissione" in f:  # montaggio della Commissione + numero che esplode
+            sc.update({"style": "photo", "photos": [foto("berlaymont", "01", "Commissione europea, Bruxelles", motion="in"),
+                                                    foto("berlaymont", "03", motion="right"),
+                                                    foto("grandplace", "03", "Bruxelles", motion="out"),
+                                                    foto("berlaymont", "02", motion="left")],
+                       "labels": [{"at": quando(f, "128", d), "text": "128 MILIARDI DI €", "tag": True, "bg": "red", "xy": [960, 430], "size": 112},
+                                  {"at": quando(f, "evasione", d), "text": "EVASIONE · FRODI", "tag": True, "bg": "blue", "xy": [960, 600], "size": 56},
+                                  {"at": quando(f, "errori", d), "text": "ERRORI · FALLIMENTI", "tag": True, "bg": "blue", "xy": [960, 690], "size": 56}],
+                       "sfx": [[quando(f, "128", d), "boom", -6], [quando(f, "128", d) + 0.1, "coin", -6]]})
+        elif "2021" in f:
+            sc.update({"style": "satellite", "camera": [[0, 12.0, 49.0, 4.5], [0.05, 11.0, 48.5, 4.75, 0.8]], "fills": it,
+                       "labels": [{"at": quando(f, "83", d), "text": "2021 · 83 MILIARDI", "tag": True, "bg": "blue", "xy": [1440, 250], "size": 78}],
+                       "sfx": [[quando(f, "83", d), "ding", -6]]})
+        elif "quarantacinque" in f:
+            sc.update({"style": "satellite", "camera": [[0, 11.0, 48.5, 4.75], [0.05, 12.5, 47.5, 5.05, 1.0]], "fills": it,
+                       "labels": [{"at": quando(f, "quarantacinque", d), "text": "+45 MILIARDI IN 2 ANNI", "tag": True, "bg": "red", "xy": [960, 420], "size": 96}],
+                       "sfx": [[0.1, "riser", -8], [quando(f, "quarantacinque", d), "boom", -6]]})
+        elif "dieci Paesi" in f:  # cinque città d'Europa, una al secondo
+            sc.update({"style": "photo", "photos": [foto("stoccolma", "03", "Stoccolma"), foto("parigi", "02", "Parigi", motion="right"),
+                                                    foto("berlino", "03", "Berlino", motion="out"), foto("madrid", "03", "Madrid", motion="left"),
+                                                    foto("amsterdam", "03", "Amsterdam")],
+                       "labels": [{"at": quando(f, "dieci", d), "text": "10 PAESI · IN EURO", "tag": True, "bg": "red", "xy": [1480, 230], "size": 70}]})
+        else:  # "E l'Italia?": zoom veloce sull'Italia blu
+            sc.update({"style": "satellite", "camera": [[0, 12.5, 47.5, 5.05], [0.05, 12.6, 42.4, 5.6, 0.9]],
+                       "fills": [{"geom": "italy", "color": "blue", "at": 0, "alpha": 0.5}, {"geom": "italy", "color": "blue", "at": 0.9, "alpha": 0.3}],
+                       "icons": [{"at": 0.9, "emoji": "❓", "lonlat": [15.8, 44.6], "size": 120}],
+                       "rings": [{"at": 1.0, "lonlat": [12.483, 41.893], "r": 60, "pulse": True}],
+                       "labels": [{"at": 1.0, "text": "ITALIA", "lonlat": [12.6, 42.4], "size": 84}]})
+        sc.setdefault("fills", [])
+        S.append(sc)
+    return S
+
+
 def main():
     geoms = {"italy": {"country": "Italy"}, "europe": {"file": "europe_parts.geojson", "parts": True}}
     for nome, (ne, *_r) in P.items():
@@ -75,6 +158,10 @@ def main():
     S = []
     cam = EUROPA
     for sez in sezioni():
+        if sez["titolo"] == "INTRO":
+            S += intro(sez["scene"])
+            cam = (12.6, 42.4, 5.6)
+            continue
         foto = FOTO.get(sez["paese"] or sez["titolo"], [])
         fi = 0
         paese = sez["paese"]

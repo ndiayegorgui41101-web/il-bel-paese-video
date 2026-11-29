@@ -22,7 +22,7 @@ Stili di scena (`style`):
 - `satellite` — presente, panoramiche e zoom (Italia `blue`, Paese/regione vicini `red`, alpha 0.5).
 - `street` — primi piani di città e percorsi (zoom 11–14).
 - `vintage` — storia: mappa crema, `year` grande in alto (`{"at","text","y":170,"size":130}`).
-- `photo` — foto vera: `photo` (percorso), `motion` in/out/left/right, `focus` [x,y], `tag` (cartellino col nome), `credit` ("Foto: Autore / Wikimedia Commons, licenza"). Flash bianco automatico.
+- `photo` — foto vera: `photo` (percorso), `motion` in/out/left/right, `focus` [x,y], `tag` (cartellino col nome), `credit` ("Foto: Autore / Wikimedia Commons, licenza"). Flash bianco automatico. Montaggio veloce: `photos` [{photo, tag, focus, motion, credit}, ...] al posto di `photo` (foto a intervalli uguali, flash e whoosh a ogni taglio).
 
 Elementi (tempi relativi alla scena): `camera` [[t, lon, lat, zoom, durata]], `fills` [{geom,color,at,until,alpha}], `dots`, `rings` (pulse), `labels` [{at,text,lonlat|xy,size,dx,dy,tag,bg,serif,color}], `icons` (emoji: 📍🚗🪙🏰⛪🏔️ …, `lonlat`|`xy`, `follow` di un percorso), `routes` [{id,at,dur,pts,sound:"car"}], `sfx` [[t,"coin"|"boom"|"ding"|"tick"|"page"|"riser",db]], `chapter` + `chapter_sub` (cartello di capitolo, es. "Posizione 10" / "Bergamo").
 Colori: blue, red, terra, orange, tan, yellow, green.

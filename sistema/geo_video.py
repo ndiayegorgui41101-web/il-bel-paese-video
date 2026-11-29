@@ -381,13 +381,29 @@ def name_tag(img, text, age):
     dr.text((x0 + 32, y0 + 42), text, font=ft, fill=(25, 25, 30, int(255 * k)), anchor="lm")
 
 
+def montage_cuts(sc):
+    """Istanti (assoluti) dei tagli di una scena foto: uno all'inizio, più uno per ogni foto di "photos"."""
+    if not sc.get("photos"):
+        return [sc["start"]]
+    n = len(sc["photos"]); seg = sc["dur"] / n
+    return [sc["start"] + k * seg for k in range(n)]
+
+
 def draw_scene(sb, sc, t, cam):
     st = sc["style"]; lt = t - sc["start"]
+    if st == "photo" and sc.get("photos"):
+        # montaggio veloce (intro "fast pace"): le foto si alternano a intervalli uguali, ognuna col suo flash
+        n = len(sc["photos"]); seg = sc["dur"] / n; k = min(n - 1, max(0, int(lt // seg)))
+        sub = {kk: vv for kk, vv in sc.items() if kk not in ("photos", "tag", "credit")}
+        sub.update(sc["photos"][k]); sub["start"] = sc["start"] + k * seg; sub["dur"] = seg
+        sub["labels"] = sc.get("labels", []); sub["icons"] = sc.get("icons", [])
+        sub["_t0"] = sc["start"]
+        return draw_scene(sb, sub, t, cam)
     if st == "photo":
         img = photo_frame(sc, lt)
         if sc.get("tag"):
-            name_tag(img, sc["tag"], lt - sc.get("tag_at", 0.4))
-        draw_marks(img, sc, lt, cam)
+            name_tag(img, sc["tag"], lt - sc.get("tag_at", 0.4 if not sc.get("_t0") else 0.1))
+        draw_marks(img, sc, t - sc.get("_t0", sc["start"]), cam)
         return img
     if st == "vintage":
         surf = vintage_base(cam, sc)
@@ -535,9 +551,12 @@ def render_frame(args):
         img = img.copy(); chapter_card(img, cur["chapter"], t - cur["start"], cur.get("chapter_sub"))
     # flash bianco opzionale
     for sc in scenes:
-        if (sc.get("flash") or (sc["style"] == "photo" and sc.get("flash") is not False)) and 0 <= t - sc["start"] < 0.25:
-            a = 1 - (t - sc["start"]) / 0.25
-            img = Image.blend(img, Image.new("RGBA", (W, H), (255, 255, 255, 255)), a * 0.85)
+        if not (sc.get("flash") or (sc["style"] == "photo" and sc.get("flash") is not False)):
+            continue
+        for c0 in montage_cuts(sc):
+            if 0 <= t - c0 < 0.25:
+                a = 1 - (t - c0) / 0.25
+                img = Image.blend(img, Image.new("RGBA", (W, H), (255, 255, 255, 255)), a * 0.85)
     # crediti mappe (piccoli, in alto)
     st = cur["style"]
     credit = {"satellite": "Sentinel-2 cloudless by EOX (Copernicus 2016)",
@@ -644,7 +663,8 @@ def build_audio(sb, total, path):
     for sc in sb["scenes"]:
         s0 = sc["start"]
         if sc["style"] == "photo":
-            add(sfx("whoosh", 0.5), max(0, s0 - 0.15), -5)
+            for c0 in montage_cuts(sc):
+                add(sfx("whoosh", 0.5), max(0, c0 - 0.15), -5)
         for c in sc.get("camera", []):
             if c[0] > 0 or sc is not sb["scenes"][0]:
                 add(sfx("whoosh", min(1.0, (c[4] if len(c) > 4 else 0.9) * 0.8)), s0 + c[0], -6)
@@ -717,8 +737,9 @@ def main():
     if "vintage" in st:
         cr.append("Confini: Natural Earth, openpolis, swisstopo")
     for sc in sb["scenes"]:
-        if sc.get("credit") and sc["credit"].replace("Foto: ", "Foto: ") not in cr:
-            cr.append(sc["credit"])
+        for c in [sc.get("credit")] + [ph.get("credit") for ph in sc.get("photos", [])]:
+            if c and c not in cr:
+                cr.append(c)
     open(os.path.splitext(a.out)[0] + "_crediti.txt", "w", encoding="utf-8").write("Crediti\n" + "\n".join(cr) + "\n")
     audio_path = os.path.splitext(a.out)[0] + "_mix.wav"
     build_audio(sb, total, audio_path)

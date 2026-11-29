@@ -15,6 +15,7 @@ Non si toccano mai le regole fisse di CLAUDE.md (fatti verificati, niente numeri
 - [confermata - Khadim 29/11] Le classifiche "di soldi" si fanno in cifra (euro), non in percentuale; la percentuale può comparire come dettaglio o nel finale.
 - [confermata - Khadim 29/11] Foto vere in TUTTE le sezioni (anche nelle posizioni veloci: almeno una foto per posizione).
 - [confermata - Khadim 29/11] Video lungo: almeno 10 minuti. Per stimare la durata: Tiziana legge circa 143 parole al minuto (misurato sul video delle tasse, 29/11), quindi servono almeno 1.450 parole di voce; ogni parola in più deve avere una fonte.
+- [confermata - Khadim 29/11] Intro "fast pace": tagli ogni 1–3 secondi, foto vere di qualità in montaggi rapidi (scena foto con "photos": [...]), animazioni sulla mappa (camera che piomba dallo spazio, monete/icone che compaiono, numeri grandi che esplodono al centro). Quando si parla dell'Europa, sulla mappa è colorata in blu SOLO l'Italia.
 - [ipotesi - storico 29/11] Nello storico del canale i video più visti sono classifiche di ricchezza (province, comuni) e "fatti sull'Italia": da verificare con i nostri dati.
 
 ## Esperimenti in corso
@@ -32,3 +33,4 @@ Non si toccano mai le regole fisse di CLAUDE.md (fatti verificati, niente numeri
 - 29/11/2026 (video IVA in Europa): esempi/evasione-iva/genera_storyboard.py trasforma il copione in storyboard (scene da 1-2 frasi, numeri in lettere con sistema/numeri_it.py, mappe e foto alternate, foto in ogni sezione). Etichette numeriche: l'anno si attacca solo se si riferisce a quel numero (prima nella stessa frase o "del 2023" subito dopo); le aliquote si scrivono "ALIQUOTA 23%"; l'IVA dovuta "IVA DOVUTA ..."; un aumento "+25 MILIARDI DAL 2019"; le stime "(STIMA)". Controllare sempre l'elenco etichette-frasi prima del montaggio e correggere a mano in etichette.json.
 - 29/11/2026: l'API di Wikimedia Commons risponde 429 dagli indirizzi cloud condivisi: foto_commons.py ora cerca dalla pagina HTML e legge licenza/autore dalla scheda del file (più lento: 3 processi in parallelo, 4 foto per luogo). Unsplash da qui non va finché l'email dell'account non è confermata.
 - 29/11/2026: Tiziana a 0,95 legge circa 143 parole al minuto; 1.505 parole = 11,5 minuti di voce, circa 11.600 crediti Lumenon.
+- 29/11/2026: geo_video.py, montaggio foto: una scena "photo" può avere "photos": [{photo, tag, focus, motion, credit}, ...]; le foto si alternano a intervalli uguali con flash e whoosh a ogni taglio, le etichette restano sui tempi della scena. Usato nell'intro del video IVA.
