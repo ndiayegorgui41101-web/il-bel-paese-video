@@ -118,9 +118,9 @@ def intro(frasi):
                        "rings": [{"at": 1.3, "lonlat": [12.483, 41.893], "r": 46, "pulse": True}]})
         elif "Commissione" in f:  # montaggio della Commissione + numero che esplode
             sc.update({"style": "photo", "photos": [foto("berlaymont", "01", "Commissione europea, Bruxelles", motion="in"),
-                                                    foto("berlaymont", "03", motion="right"),
+                                                    foto("berlaymont", "03", motion="out"),
                                                     foto("grandplace", "03", "Bruxelles", motion="out"),
-                                                    foto("berlaymont", "02", motion="left")],
+                                                    foto("berlaymont", "02", motion="in")],
                        "labels": [{"at": quando(f, "128", d), "text": "128 MILIARDI DI €", "tag": True, "bg": "red", "xy": [960, 430], "size": 112},
                                   {"at": quando(f, "evasione", d), "text": "EVASIONE · FRODI", "tag": True, "bg": "blue", "xy": [960, 600], "size": 56},
                                   {"at": quando(f, "errori", d), "text": "ERRORI · FALLIMENTI", "tag": True, "bg": "blue", "xy": [960, 690], "size": 56}],
@@ -134,8 +134,8 @@ def intro(frasi):
                        "labels": [{"at": quando(f, "quarantacinque", d), "text": "+45 MILIARDI IN 2 ANNI", "tag": True, "bg": "red", "xy": [960, 420], "size": 96}],
                        "sfx": [[0.1, "riser", -8], [quando(f, "quarantacinque", d), "boom", -6]]})
         elif "dieci Paesi" in f:  # cinque città d'Europa, una al secondo
-            sc.update({"style": "photo", "photos": [foto("stoccolma", "03", "Stoccolma"), foto("parigi", "02", "Parigi", motion="right"),
-                                                    foto("berlino", "03", "Berlino", motion="out"), foto("madrid", "03", "Madrid", motion="left"),
+            sc.update({"style": "photo", "photos": [foto("stoccolma", "03", "Stoccolma"), foto("parigi", "02", "Parigi", motion="out"),
+                                                    foto("berlino", "03", "Berlino", motion="out"), foto("madrid", "03", "Madrid", motion="in"),
                                                     foto("amsterdam", "03", "Amsterdam")],
                        "labels": [{"at": quando(f, "dieci", d), "text": "10 PAESI · IN EURO", "tag": True, "bg": "red", "xy": [1480, 230], "size": 70}]})
         else:  # "E l'Italia?": zoom veloce sull'Italia blu
@@ -171,7 +171,7 @@ def main():
             if usa_foto:
                 d, n, tag, fx, fy = foto[fi % len(foto)]; fi += 1
                 cr = [c for c in json.load(open(os.path.join(QUI, "foto", d, "crediti.json"))) if c["file"].endswith(f"/{n}.jpg")][0]
-                sc.update({"style": "photo", "photo": f"foto/{d}/{n}.jpg", "motion": ["in", "out", "left", "right"][len(S) % 4],
+                sc.update({"style": "photo", "photo": f"foto/{d}/{n}.jpg", "motion": ["in", "out"][len(S) % 2]  # Khadim: zoom in/out, non scorrimento,
                            "focus": [fx, fy], "tag": tag,
                            "credit": f"Foto: {cr['author']} / Wikimedia Commons, {cr['license']} ({cr['url']})"})
                 lab = etichetta(frase)

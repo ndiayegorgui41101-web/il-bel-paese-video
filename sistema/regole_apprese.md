@@ -17,6 +17,8 @@ Non si toccano mai le regole fisse di CLAUDE.md (fatti verificati, niente numeri
 - [confermata - Khadim 29/11] Foto vere in TUTTE le sezioni (anche nelle posizioni veloci: almeno una foto per posizione).
 - [confermata - Khadim 29/11] Video lungo: almeno 10 minuti. Per stimare la durata: Tiziana legge circa 143 parole al minuto (misurato sul video delle tasse, 29/11), quindi servono almeno 1.450 parole di voce; ogni parola in più deve avere una fonte.
 - [confermata - Khadim 29/11] Intro "fast pace": tagli ogni 1–3 secondi, foto vere di qualità in montaggi rapidi (scena foto con "photos": [...]), animazioni sulla mappa (camera che piomba dallo spazio, monete/icone che compaiono, numeri grandi che esplodono al centro). Quando si parla dell'Europa, sulla mappa è colorata in blu SOLO l'Italia.
+- [confermata - Khadim 29/11] Nelle foto usare zoom in o zoom out (motion "in"/"out"), non lo scorrimento laterale (left/right).
+- [confermata - Khadim 29/11] Se si trovano video panoramici belli (B-roll di città e paesaggi, licenza commerciale), meglio ancora delle foto. DA FARE: aggiungere a geo_video.py uno stile di scena "video" (clip mp4/webm tagliata sulla durata della frase, cartellino col nome, crediti in descrizione) e cercare clip su Wikimedia Commons (video CC) o Pixabay/Coverr (servono le chiavi API, da chiedere a Khadim).
 - [ipotesi - storico 29/11] Nello storico del canale i video più visti sono classifiche di ricchezza (province, comuni) e "fatti sull'Italia": da verificare con i nostri dati.
 
 ## Esperimenti in corso

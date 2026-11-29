@@ -27,6 +27,7 @@ Lavora in lavoro/AAAA-MM-GG/. python3 sistema/foto_commons.py "<luogo>" lavoro/A
 
 PASSO 4 — VOCE E MONTAGGIO
 python3 sistema/voce.py lavoro/AAAA-MM-GG/storyboard.json lavoro/AAAA-MM-GG/audio, poi python3 sistema/geo_video.py lavoro/AAAA-MM-GG/storyboard.json lavoro/AAAA-MM-GG/AAAA-MM-GG_lungo.mp4 --audio lavoro/AAAA-MM-GG/audio (in background, timeout lungo, controlla il log). Controlla almeno 8 fotogrammi, durata 8–12 minuti, -14 LUFS, file sotto 380 MB.
+FOTO E VIDEO (Khadim): nelle foto solo zoom in/out; se trovi video panoramici belli con licenza commerciale usali al posto delle foto (vedi il DA FARE in regole_apprese.md).
 MIGLIORA IL CODICE: difetti che si ripetono o modi per fare video più chiari/belli → correggi gli script, prova, annota nel "Registro dei miglioramenti al codice". Mai indebolire le regole fisse.
 
 PASSO 5 — TITOLO, DESCRIZIONE, TAG, MINIATURE
