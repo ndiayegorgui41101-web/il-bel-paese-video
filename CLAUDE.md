@@ -35,3 +35,7 @@ Strumenti: `foto_commons.py "query" cartella N` (foto + crediti + griglia.jpg nu
 - `sistema/archivio.json`: storico_canale (tutti i video del canale), video_pubblicati (i video preparati dal sistema: Khadim li pubblica; statistiche.py li ritrova per titolo, con views 1g/3g/7g/30g, formato, leva del titolo, esperimento), idee_usate, esperimenti, cosa_funziona.pesi_formati.
 - `sistema/regole_apprese.md`: le regole imparate. Seguile; aggiornale con data e prova.
 - Le correzioni di Khadim sono regole confermate: scrivile subito in regole_apprese.md.
+
+## Come si usa in Claude Code
+- Il giro completo del giorno è il comando `/video-del-giorno` (file `.claude/commands/video-del-giorno.md`). Con un argomento: `/video-del-giorno le 10 isole più belle d'Italia`.
+- Per farlo partire ogni giorno da solo: in una sessione cloud di questo archivio usa `/schedule` e chiedi "ogni giorno alle 5:41 esegui /video-del-giorno".
