@@ -338,7 +338,26 @@
    "durata": 486
   }
  ],
- "video_pubblicati": [],
+ "video_pubblicati": [
+  {
+   "data": "2026-11-29",
+   "formato": "Classifica",
+   "argomento": "Regioni che versano più Irpef (MEF, anno d'imposta 2024)",
+   "titolo": "Le Regioni Italiane che Pagano Più Tasse (dati MEF 2024)",
+   "titoli_scartati": [
+    "Da Dove Arrivano i 197 Miliardi di Irpef degli Italiani?",
+    "Chi Paga Più Tasse in Italia? La Classifica delle Regioni"
+   ],
+   "leva": "classifica + fonte ufficiale",
+   "esperimento": "prova da 76 secondi (formato breve 16:9) chiesta da Khadim",
+   "durata": 76,
+   "miniatura": "A (testo giallo 'CHI PAGA PIÙ?' su Italia blu)",
+   "fonti": [
+    "MEF Dipartimento Finanze, Sintesi dati Irpef anno d'imposta 2024",
+    "MEF open data Irpef su base comunale 2024"
+   ]
+  }
+ ],
  "idee_usate": [],
  "esperimenti": [],
  "cosa_funziona": {

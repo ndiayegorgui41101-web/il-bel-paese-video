@@ -6,6 +6,10 @@ import json, os, re, sys, time, urllib.parse, urllib.request
 from PIL import Image, ImageDraw, ImageFont
 
 UA = "IlBelPaeseVideo/1.0 (https://www.youtube.com/@il-belpaese)"
+HERE = os.path.dirname(os.path.abspath(__file__))
+FONT = next((f for f in ("/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf",
+                         os.path.join(HERE, "..", ".cache", "fonts", "Poppins-Bold.ttf")) if os.path.exists(f)),
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
 OK = ("CC BY", "CC0", "Public domain", "PD", "Attribution")
 
 
@@ -14,7 +18,9 @@ def get(url, raw=False):
         try:
             r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60).read()
             return r if raw else json.loads(r)
-        except Exception as e:
+        except urllib.error.HTTPError as e:
+            time.sleep((20 if e.code == 429 else 3) * (k + 1))  # 429 = troppe richieste: aspetta di più
+        except Exception:
             time.sleep(3 * (k + 1))
     raise RuntimeError(url)
 
@@ -26,7 +32,7 @@ def clean(s):
 def main(q, out, mx=12):
     os.makedirs(out, exist_ok=True)
     api = ("https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrlimit=40"
-           "&prop=imageinfo&iiprop=url|size|extmetadata|mime&iiurlwidth=2400&format=json&gsrsearch="
+           "&prop=imageinfo&iiprop=url|size|extmetadata|mime&iiurlwidth=1920&format=json&gsrsearch="
            + urllib.parse.quote(q + " filetype:bitmap"))
     pages = sorted(get(api).get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
     cred = json.load(open(os.path.join(out, "crediti.json"))) if os.path.exists(os.path.join(out, "crediti.json")) else []
@@ -42,7 +48,13 @@ def main(q, out, mx=12):
             continue
         n += 1
         path = os.path.join(out, f"{n:02d}.jpg")
-        open(path, "wb").write(get(ii["thumburl"], raw=True))
+        # Wikimedia ora dà le miniature su thumb.wikimedia.org: stesso file su upload.wikimedia.org/.../thumb
+        url = re.sub(r"^https://thumb\.wikimedia\.org/", "https://upload.wikimedia.org/", ii["thumburl"]).split("?")[0]
+        try:
+            open(path, "wb").write(get(url, raw=True))
+        except RuntimeError:
+            n -= 1
+            continue
         cred.append({"file": path, "title": p["title"], "author": clean(m.get("Artist", {}).get("value")),
                      "license": lic, "url": ii["descriptionurl"]})
         time.sleep(1)
@@ -56,7 +68,7 @@ def main(q, out, mx=12):
     for i, im in enumerate(ims):
         im.thumbnail((tw, th)); x, y = (i % cols) * tw, (i // cols) * th; g.paste(im, (x, y))
         ImageDraw.Draw(g).text((x + 8, y + 6), str(i + 1), fill="yellow", stroke_width=3, stroke_fill="black",
-                               font=ImageFont.truetype("/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf", 34))
+                               font=ImageFont.truetype(FONT, 34))
     g.save(os.path.join(out, "griglia.jpg"))
     print(len(cred), "foto")
 

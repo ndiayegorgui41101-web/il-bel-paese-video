@@ -2,7 +2,7 @@
 """Miniature YouTube 1280x720 per i video lunghi: 3 varianti (A, B, C) da fotogrammi del video.
 A = testo giallo grande su sfumatura scura; B = etichetta rossa con testo bianco; C = foto vera pulita (--foto) con cornice bianca + testo in alto.
 Testo: massimo 2-3 parole, NON ripete il titolo. Niente testo in basso a destra (lì YouTube mette la durata).
-Uso: python3 miniatura.py video.mp4 cartella_out --testo "PIÙ RICCHE" [--t 30 --t 95 --t 200] [--sopra "ITALIA"] [--foto foto_originale.jpg]
+Uso: python3 miniatura.py video.mp4 cartella_out --testo "PIÙ RICCHE" [--t 30 --t 95 --t 200] [--sopra "ITALIA"] [--foto foto_originale.jpg] [--fuoco 0.5,0.45 --zoom 1.6]
 """
 import argparse, os, subprocess, tempfile
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance, ImageFilter
@@ -23,7 +23,7 @@ def durata(video):
     return float(out or 0)
 
 
-def fotogramma(src, t):
+def fotogramma(src, t, fuoco=None, zoom=1.0):
     if src.lower().endswith((".png", ".jpg", ".jpeg", ".webp")):
         im = Image.open(src)
     else:
@@ -31,9 +31,12 @@ def fotogramma(src, t):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", src, "-frames:v", "1", f], check=True)
         im = Image.open(f)
     im = im.convert("RGB")
-    r = max(W / im.width, H / im.height)
+    r = max(W / im.width, H / im.height) * (zoom if fuoco else 1.0)
     im = im.resize((round(im.width * r), round(im.height * r)), Image.LANCZOS)
     x, y = (im.width - W) // 2, (im.height - H) // 2
+    if fuoco:  # il punto fuoco (frazioni del fotogramma) va a destra, al 70% della larghezza: a sinistra c'è il testo
+        x = min(max(0, int(fuoco[0] * im.width - 0.70 * W)), im.width - W)
+        y = min(max(0, int(fuoco[1] * im.height - 0.5 * H)), im.height - H)
     im = im.crop((x, y, x + W, y + H))
     im = ImageEnhance.Color(im).enhance(1.25)
     return ImageEnhance.Contrast(im).enhance(1.12)
@@ -120,6 +123,8 @@ def main():
     ap.add_argument("--testo", required=True, help="2-3 parole, diverse dal titolo")
     ap.add_argument("--sopra", default="", help="parola piccola sopra/sotto (es. ITALIA)")
     ap.add_argument("--foto", help="foto originale (senza cartellino) per la variante C")
+    ap.add_argument("--fuoco", help="x,y (0-1) del soggetto nei fotogrammi di A e B, es. 0.5,0.45 per l'Italia al centro")
+    ap.add_argument("--zoom", type=float, default=1.6, help="ingrandimento quando si usa --fuoco")
     ap.add_argument("--t", type=float, action="append", help="secondi dei 3 fotogrammi (A, B, C)")
     a = ap.parse_args()
     if len(a.testo.split()) > 3:
@@ -130,7 +135,8 @@ def main():
     for i, (k, fn) in enumerate((("A", variante_a), ("B", variante_b), ("C", variante_c))):
         p = os.path.join(a.out, f"miniatura_{k}.jpg")
         src = a.foto if (k == "C" and a.foto) else a.video
-        fn(fotogramma(src, ts[i]), a.testo, a.sopra).save(p, quality=90)
+        fz = [float(v) for v in a.fuoco.split(",")] if (a.fuoco and k != "C") else None
+        fn(fotogramma(src, ts[i], fz, a.zoom), a.testo, a.sopra).save(p, quality=90)
         print(p, f"({os.path.getsize(p) // 1024} KB)")
 
 
