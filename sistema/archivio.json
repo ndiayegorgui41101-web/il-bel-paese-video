@@ -361,12 +361,13 @@
    "data": "2026-11-29",
    "formato": "Classifica",
    "argomento": "I 10 Paesi d'Europa dove manca più IVA, in euro (Commissione europea, VAT gap 2025, dati 2023)",
-   "titolo": "I 10 Paesi d'Europa dove Mancano più Miliardi di IVA (l'Italia è 2ª)",
+   "titolo": "I 10 Paesi che Evadono più Tasse",
    "titoli_scartati": [
+    "I 10 Paesi d'Europa dove Mancano più Miliardi di IVA (l'Italia è 2ª)",
     "Dove Manca più IVA in Europa? La Classifica in Miliardi",
     "128 Miliardi di IVA Mancano all'Europa: l'Italia è Seconda"
    ],
-   "leva": "classifica + Italia sul podio",
+   "leva": "classifica + parola chiave 'evadono più tasse' (scelto da Khadim)",
    "esperimento": "ritmo 'loading bar' (posizioni 10-8 brevi, podio lungo), idea di Khadim",
    "durata": 693,
    "miniatura": "A (Germania rossa e Italia blu, 'CHI EVADE PIÙ?')",
