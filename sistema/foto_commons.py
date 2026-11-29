@@ -46,6 +46,10 @@ def main(q, out, mx=12):
             continue
         if any(c["title"] == p["title"] for c in cred):
             continue
+        autore = clean(m.get("Artist", {}).get("value"))
+        # autori che aggiungono condizioni proprie oltre alla licenza (es. "niente social"): meglio un'altra foto
+        if len(autore) > 120 or re.search(r"social media|not in the public domain|send me a|contact me|permission", autore, re.I):
+            continue
         n += 1
         path = os.path.join(out, f"{n:02d}.jpg")
         # Wikimedia ora dà le miniature su thumb.wikimedia.org: stesso file su upload.wikimedia.org/.../thumb
