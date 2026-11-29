@@ -1,6 +1,6 @@
 # Il Bel Paese — video lunghi automatici
 
-Sistema che ogni giorno trova un argomento, scrive copione, titolo e descrizione, monta un video lungo 16:9 (mappe in stile Vsub + foto vere, voce Tiziana) e lo manda a Khadim in chat con SendUserFile, in una cartella (zip) con video, 3 miniature, 3 titoli, descrizione e tag. **Khadim pubblica i video da solo: il sistema non pubblica mai.** I video NON vanno su GitHub (solo codice e memoria). Si migliora da solo con i numeri dei nostri video.
+Sistema che ogni giorno trova un argomento, scrive copione, titolo e descrizione, monta un video lungo 16:9 (mappe in stile Vsub + foto vere, voce Tiziana) e lo manda a Khadim in chat con SendUserFile, con file separati (mai zip: l'app non lo apre): video, 3 miniature e un file di testo con 3 titoli, descrizione, tag e commento fissato. **Khadim pubblica i video da solo: il sistema non pubblica mai.** I video NON vanno su GitHub (solo codice e memoria). Si migliora da solo con i numeri dei nostri video.
 
 Parla con Khadim in italiano, breve e chiaro. Regola di Khadim: usa Python ogni volta che è possibile, senza perdere qualità.
 

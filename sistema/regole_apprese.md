@@ -10,7 +10,8 @@ Non si toccano mai le regole fisse di CLAUDE.md (fatti verificati, niente numeri
 - [confermata - Khadim] Pubblico 55+ che guarda sulla TV: ritmo calmo, voce enciclopedica, un sorriso garbato ogni tanto, mai sarcasmo; intro breve (circa 40 s) che incuriosisce senza svelare la classifica; chiusura breve dopo l'ultima rivelazione.
 - [confermata - Khadim] Niente numeri indice (tipo "238 con media 100"): posizioni relative a parole. Numeri e anni scritti in lettere nel testo per la voce.
 - [confermata - Khadim] Gli iscritti amano l'Italia: anche sui temi esteri il titolo coinvolge l'Italia o gli italiani.
-- [confermata - Khadim 29/11] Consegna in una cartella per video: video.mp4, 3 miniature (A/B/C), titoli.txt (3 titoli, il primo consigliato), descrizione.txt, tag.txt. Khadim pubblica da solo.
+- [confermata - Khadim 29/11] Consegna: MAI lo zip (l'app non lo apre). File separati: video.mp4, le 3 miniature, testi_da_copiare.txt (titoli, descrizione, tag, commento fissato).
+- [confermata - Khadim 29/11, superata dalla riga sopra per lo zip] Consegna in una cartella per video: video.mp4, 3 miniature (A/B/C), titoli.txt (3 titoli, il primo consigliato), descrizione.txt, tag.txt. Khadim pubblica da solo.
 - [confermata - Khadim 29/11] Intro di 30–45 secondi, poi si parte subito con la classifica. Niente sezioni di spiegazione del metodo ("come si misura"): se serve una precisazione sulla fonte, una frase sola dentro l'intro.
 - [confermata - Khadim 29/11] Le classifiche "di soldi" si fanno in cifra (euro), non in percentuale; la percentuale può comparire come dettaglio o nel finale.
 - [confermata - Khadim 29/11] Foto vere in TUTTE le sezioni (anche nelle posizioni veloci: almeno una foto per posizione).

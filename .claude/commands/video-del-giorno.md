@@ -41,6 +41,6 @@ b) CARTELLA DI CONSEGNA (regola di Khadim): consegna/AAAA-MM-GG_<argomento-breve
    - titoli.txt (i 3 titoli: il primo è quello consigliato, poi i 2 alternativi, ognuno con la sua leva)
    - descrizione.txt (pronta da incollare: testo, capitoli, fonti, crediti di _crediti.txt, hashtag)
    - tag.txt (separati da virgola, sotto 500 caratteri)
-   Comprimi la cartella in AAAA-MM-GG_<argomento-breve>.zip senza ricompressione (zip -0 -r) e mandala con SendUserFile (sotto 400 MB; se serve abbassa maxrate e rimonta). Mai la cartella su GitHub (consegna/ è in .gitignore).
+   NIENTE ZIP (Khadim 29/11: l'app non apre lo .zip, "il file non è nel formato corretto"). Manda i file SEPARATI con SendUserFile: 1) video.mp4 (display "attach", sotto 400 MB; se serve abbassa maxrate e rimonta); 2) le 3 miniature; 3) testi_da_copiare.txt con titoli, descrizione, tag e commento fissato con i crediti completi. Mai la cartella su GitHub (consegna/ è in .gitignore).
    Poi un messaggio con: cosa ha imparato il sistema; argomento e ispirazione (link, views, quante volte la media); esperimento; titolo consigliato e i 2 scartati; descrizione pronta; tag; fonti; crediti Gen AI Pro rimasti.
 c) Le correzioni di Khadim: rifai solo le parti toccate e scrivile in regole_apprese.md come regole confermate (commit e push).
