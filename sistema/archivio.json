@@ -356,10 +356,36 @@
     "MEF Dipartimento Finanze, Sintesi dati Irpef anno d'imposta 2024",
     "MEF open data Irpef su base comunale 2024"
    ]
+  },
+  {
+   "data": "2026-11-29",
+   "formato": "Classifica",
+   "argomento": "I 10 Paesi d'Europa dove manca più IVA, in euro (Commissione europea, VAT gap 2025, dati 2023)",
+   "titolo": "I 10 Paesi d'Europa dove Mancano più Miliardi di IVA (l'Italia è 2ª)",
+   "titoli_scartati": [
+    "Dove Manca più IVA in Europa? La Classifica in Miliardi",
+    "128 Miliardi di IVA Mancano all'Europa: l'Italia è Seconda"
+   ],
+   "leva": "classifica + Italia sul podio",
+   "esperimento": "ritmo 'loading bar' (posizioni 10-8 brevi, podio lungo), idea di Khadim",
+   "durata": 693,
+   "miniatura": "A (Germania rossa e Italia blu, 'CHI EVADE PIÙ?')",
+   "fonti": [
+    "Commissione europea, VAT gap in Europe – Report 2025"
+   ]
   }
  ],
  "idee_usate": [],
- "esperimenti": [],
+ "esperimenti": [
+  {
+   "data": "2026-11-29",
+   "video": "I 10 Paesi d'Europa dove Mancano più Miliardi di IVA (l'Italia è 2ª)",
+   "variabile": "ritmo loading bar",
+   "ipotesi": "le prime posizioni veloci fanno sentire il video rapido e la retention resta alta fino al podio",
+   "misura": "views 7g vs mediana delle nostre classifiche; retention da YouTube Studio se Khadim la condivide",
+   "esito": null
+  }
+ ],
  "cosa_funziona": {
   "pesi_formati": {}
  }
