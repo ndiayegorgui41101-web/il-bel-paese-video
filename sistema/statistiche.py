@@ -3,32 +3,71 @@
 Uso: python3 statistiche.py archivio.json
 - storico_canale: tutti i video lunghi del canale (titolo, link, views) -> per non ripetere argomenti
 - video_pubblicati: per i nostri video del sistema riempie views 1g/3g/7g/30g quando hanno quei giorni
+- dati.json (dati.py): views di ogni nostro video giorno per giorno, data di pubblicazione e like (feed RSS, ultimi video)
 - pesi_formati: mediana views 7g del formato / mediana di tutti (tra 0.5 e 2.0), se il formato ha >= 2 video
 """
 import json, statistics, subprocess, sys, re
 from datetime import date, datetime
+import dati
 
 CANALE = "https://www.youtube.com/channel/UCz49zs1kz5Ix1DwytxUmBKA/videos"
+FEED = "https://www.youtube.com/feeds/videos.xml?channel_id=UCz49zs1kz5Ix1DwytxUmBKA"
 
 
 def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
 
 
+def feed_rss():
+    """Feed RSS pubblico del canale (ultimi 15 video, Shorts compresi): data di pubblicazione e like.
+    yt-dlp sul singolo video da server cloud viene bloccato dal controllo anti-bot di YouTube; il feed no."""
+    import urllib.request, xml.etree.ElementTree as ET
+    ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
+    try:
+        xml = urllib.request.urlopen(urllib.request.Request(FEED, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read()
+    except Exception as e:
+        print("feed RSS non disponibile:", e)
+        return {}
+    out = {}
+    for e in ET.fromstring(xml).findall("a:entry", ns):
+        vid = e.findtext("yt:videoId", namespaces=ns)
+        stelle = e.find("m:group/m:community/m:starRating", ns)
+        out[vid] = {"pubblicato": (e.findtext("a:published", namespaces=ns) or "")[:10] or None,
+                    "like": int(stelle.get("count")) if stelle is not None and stelle.get("count") else None}
+    return out
+
+
 def main(path):
     A = json.load(open(path, encoding="utf-8"))
-    out = subprocess.run(["yt-dlp", "--extractor-args", "youtube:lang=it", "--flat-playlist", "-j", "--playlist-end", "200", CANALE],
-                         capture_output=True, text=True, timeout=600).stdout
+    def flat(extra):
+        return subprocess.run(["yt-dlp", *extra, "--flat-playlist", "-j", "--playlist-end", "200", CANALE],
+                              capture_output=True, text=True, timeout=600).stdout
+    # views SENZA lingua (in italiano "1,2 Mln" diventa 12), titoli in italiano (senza lingua YouTube li traduce)
+    out = flat([])
+    titoli_it = {}
+    for line in flat(["--extractor-args", "youtube:lang=it"]).splitlines():
+        try:
+            d = json.loads(line); titoli_it[d.get("id")] = d.get("title")
+        except json.JSONDecodeError:
+            pass
     vids = []
     for line in out.splitlines():
         try:
             d = json.loads(line)
         except json.JSONDecodeError:
             continue
-        vids.append({"titolo": d.get("title"), "link": f"https://www.youtube.com/watch?v={d.get('id')}",
+        vids.append({"titolo": titoli_it.get(d.get("id")) or d.get("title"), "link": f"https://www.youtube.com/watch?v={d.get('id')}",
                      "views": d.get("view_count"), "durata": d.get("duration")})
     if vids:
         A["storico_canale"] = vids
+        # dati.json: storia giorno per giorno; data di pubblicazione e like dal feed RSS (video recenti)
+        rss = feed_rss()
+        for v in vids:
+            v.update(rss.get(dati.vid_id(v["link"]), {}))
+        dati.registra_nostri(vids, [x.get("titolo") for x in A.get("video_pubblicati", [])])
+        for v in vids:  # archivio.json resta leggero
+            for k in ("pubblicato", "like", "commenti"):
+                v.pop(k, None)
     oggi = date.today()
     by_title = {norm(v["titolo"]): v for v in vids}
     for v in A.get("video_pubblicati", []):

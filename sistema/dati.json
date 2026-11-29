@@ -1,0 +1,3002 @@
+{
+ "nota": "Dati grezzi: ricerche della nicchia e numeri dei nostri video nel tempo. Lo aggiornano idee.py e statistiche.py; le decisioni stanno in archivio.json.",
+ "ricerche": [
+  {
+   "data": "2026-11-29",
+   "canali": 272,
+   "video_analizzati": 6431,
+   "outlier_trovati": 871,
+   "migliori": [
+    {
+     "id": "b1Egp_KJLcQ",
+     "punteggio": 374.3,
+     "score": 374.3,
+     "views": 393000
+    },
+    {
+     "id": "9XRZtyJagIE",
+     "punteggio": 298.2,
+     "score": 994.0,
+     "views": 1000000
+    },
+    {
+     "id": "RdnbMI3kW50",
+     "punteggio": 261.3,
+     "score": 261.3,
+     "views": 392000
+    },
+    {
+     "id": "hulPbwOMC58",
+     "punteggio": 162.0,
+     "score": 162.0,
+     "views": 243000
+    },
+    {
+     "id": "zMPMi-cUoIQ",
+     "punteggio": 154.0,
+     "score": 154.0,
+     "views": 231000
+    },
+    {
+     "id": "D0l49LTQMfw",
+     "punteggio": 116.0,
+     "score": 116.0,
+     "views": 174000
+    },
+    {
+     "id": "_TKitJd4W6I",
+     "punteggio": 108.69,
+     "score": 362.3,
+     "views": 2500000
+    },
+    {
+     "id": "pxaozYQOzjc",
+     "punteggio": 95.64,
+     "score": 318.8,
+     "views": 2200000
+    },
+    {
+     "id": "aSP909dvXe4",
+     "punteggio": 88.8,
+     "score": 88.8,
+     "views": 222000
+    },
+    {
+     "id": "qL_NFcddk0s",
+     "punteggio": 85.0,
+     "score": 85.0,
+     "views": 1700000
+    },
+    {
+     "id": "cAU7UvtgzzM",
+     "punteggio": 83.9,
+     "score": 83.9,
+     "views": 239000
+    },
+    {
+     "id": "5IEUsKeluBM",
+     "punteggio": 80.5,
+     "score": 80.5,
+     "views": 81000
+    },
+    {
+     "id": "tvtgDuObC4U",
+     "punteggio": 79.3,
+     "score": 79.3,
+     "views": 119000
+    },
+    {
+     "id": "XN6Dn5eKzBg",
+     "punteggio": 68.0,
+     "score": 68.0,
+     "views": 102000
+    },
+    {
+     "id": "GozdwrYe17o",
+     "punteggio": 62.7,
+     "score": 62.7,
+     "views": 458000
+    },
+    {
+     "id": "98241iPRpUQ",
+     "punteggio": 56.52,
+     "score": 188.4,
+     "views": 1300000
+    },
+    {
+     "id": "NNgyzJ8hRiQ",
+     "punteggio": 53.7,
+     "score": 53.7,
+     "views": 1800000
+    },
+    {
+     "id": "CnfYB1ciIgc",
+     "punteggio": 45.42,
+     "score": 151.4,
+     "views": 318000
+    },
+    {
+     "id": "wRx7lLf_qrY",
+     "punteggio": 43.92,
+     "score": 146.4,
+     "views": 161000
+    },
+    {
+     "id": "rHZ6bJDMlnw",
+     "punteggio": 43.7,
+     "score": 43.7,
+     "views": 319000
+    },
+    {
+     "id": "e5zS0ZA3UX8",
+     "punteggio": 42.0,
+     "score": 42.0,
+     "views": 63000
+    },
+    {
+     "id": "94ss9rCx6dQ",
+     "punteggio": 38.9,
+     "score": 38.9,
+     "views": 175000
+    },
+    {
+     "id": "U6E8uUpiWKw",
+     "punteggio": 36.1,
+     "score": 36.1,
+     "views": 65000
+    },
+    {
+     "id": "NrZVfOFUFWA",
+     "punteggio": 35.0,
+     "score": 35.0,
+     "views": 368000
+    },
+    {
+     "id": "jkMT1habyT8",
+     "punteggio": 34.2,
+     "score": 34.2,
+     "views": 993000
+    },
+    {
+     "id": "D1oOava9c3s",
+     "punteggio": 34.0,
+     "score": 34.0,
+     "views": 51000
+    },
+    {
+     "id": "2u76xdVovLU",
+     "punteggio": 33.9,
+     "score": 33.9,
+     "views": 105000
+    },
+    {
+     "id": "CNK7e1PUk24",
+     "punteggio": 33.3,
+     "score": 33.3,
+     "views": 60000
+    },
+    {
+     "id": "vltdtVQurj0",
+     "punteggio": 32.2,
+     "score": 32.2,
+     "views": 153000
+    },
+    {
+     "id": "gPcWtPKiH5o",
+     "punteggio": 32.1,
+     "score": 32.1,
+     "views": 117000
+    },
+    {
+     "id": "Lv28Q1fY49s",
+     "punteggio": 31.9,
+     "score": 31.9,
+     "views": 86000
+    },
+    {
+     "id": "NzXI4kJdgAc",
+     "punteggio": 31.3,
+     "score": 31.3,
+     "views": 252000
+    },
+    {
+     "id": "2ms7808Amrg",
+     "punteggio": 29.5,
+     "score": 29.5,
+     "views": 31000
+    },
+    {
+     "id": "uxFIaJGJrfs",
+     "punteggio": 29.3,
+     "score": 29.3,
+     "views": 44000
+    },
+    {
+     "id": "3SSoNYRsx7Y",
+     "punteggio": 29.1,
+     "score": 29.1,
+     "views": 583000
+    },
+    {
+     "id": "JJX6EB539AM",
+     "punteggio": 29.04,
+     "score": 96.8,
+     "views": 668000
+    },
+    {
+     "id": "8Z3M1UeDm-4",
+     "punteggio": 28.2,
+     "score": 28.2,
+     "views": 206000
+    },
+    {
+     "id": "HqOxBCkRV9o",
+     "punteggio": 27.75,
+     "score": 92.5,
+     "views": 638000
+    },
+    {
+     "id": "cwqmr1L9nks",
+     "punteggio": 26.55,
+     "score": 88.5,
+     "views": 89000
+    },
+    {
+     "id": "GTL4ELCqpRU",
+     "punteggio": 26.2,
+     "score": 26.2,
+     "views": 55000
+    },
+    {
+     "id": "lgfMJ4lqZRE",
+     "punteggio": 25.6,
+     "score": 25.6,
+     "views": 269000
+    },
+    {
+     "id": "IjTyIRcbBbk",
+     "punteggio": 25.3,
+     "score": 25.3,
+     "views": 38000
+    },
+    {
+     "id": "M2M8jasF_AQ",
+     "punteggio": 24.9,
+     "score": 24.9,
+     "views": 153000
+    },
+    {
+     "id": "7j5mwrM6Ges",
+     "punteggio": 24.2,
+     "score": 24.2,
+     "views": 236000
+    },
+    {
+     "id": "X9MuXJb2xb4",
+     "punteggio": 24.12,
+     "score": 80.4,
+     "views": 205000
+    },
+    {
+     "id": "wt6HRhtIQHQ",
+     "punteggio": 23.73,
+     "score": 79.1,
+     "views": 174000
+    },
+    {
+     "id": "mXOsJLneHxE",
+     "punteggio": 23.7,
+     "score": 23.7,
+     "views": 146000
+    },
+    {
+     "id": "15XQb3JKa10",
+     "punteggio": 23.4,
+     "score": 23.4,
+     "views": 68000
+    },
+    {
+     "id": "LGIx9H5HE-Q",
+     "punteggio": 22.95,
+     "score": 76.5,
+     "views": 77000
+    },
+    {
+     "id": "X-CfkvuBN6k",
+     "punteggio": 22.9,
+     "score": 22.9,
+     "views": 167000
+    },
+    {
+     "id": "Z2Me3_tlkCc",
+     "punteggio": 22.7,
+     "score": 22.7,
+     "views": 34000
+    },
+    {
+     "id": "i-X7XS8IdrY",
+     "punteggio": 21.9,
+     "score": 21.9,
+     "views": 23000
+    },
+    {
+     "id": "u6pwqh58P-o",
+     "punteggio": 21.7,
+     "score": 21.7,
+     "views": 193000
+    },
+    {
+     "id": "ZCQRKx1Saiw",
+     "punteggio": 21.6,
+     "score": 21.6,
+     "views": 158000
+    },
+    {
+     "id": "zA52RlsCxR8",
+     "punteggio": 21.5,
+     "score": 21.5,
+     "views": 58000
+    },
+    {
+     "id": "vzVd40kRzIE",
+     "punteggio": 20.8,
+     "score": 20.8,
+     "views": 52000
+    },
+    {
+     "id": "GddAL6c__nE",
+     "punteggio": 20.7,
+     "score": 20.7,
+     "views": 435000
+    },
+    {
+     "id": "00O3yVeUYCU",
+     "punteggio": 20.5,
+     "score": 20.5,
+     "views": 472000
+    },
+    {
+     "id": "Okrqo0yHW50",
+     "punteggio": 20.2,
+     "score": 20.2,
+     "views": 90000
+    },
+    {
+     "id": "8vjs1XrTR-E",
+     "punteggio": 20.1,
+     "score": 20.1,
+     "views": 283000
+    },
+    {
+     "id": "UBH56CeWkV4",
+     "punteggio": 20.0,
+     "score": 20.0,
+     "views": 21000
+    },
+    {
+     "id": "YChNttZ0lyE",
+     "punteggio": 19.65,
+     "score": 65.5,
+     "views": 1900000
+    },
+    {
+     "id": "TKaz9VXNX0s",
+     "punteggio": 19.6,
+     "score": 19.6,
+     "views": 93000
+    },
+    {
+     "id": "bca0dzQz53A",
+     "punteggio": 19.3,
+     "score": 19.3,
+     "views": 52000
+    },
+    {
+     "id": "2I4qMBiK6hg",
+     "punteggio": 18.7,
+     "score": 18.7,
+     "views": 2400000
+    },
+    {
+     "id": "lzZcAdlIDKE",
+     "punteggio": 18.6,
+     "score": 18.6,
+     "views": 27000
+    },
+    {
+     "id": "R9Rxg86XgjI",
+     "punteggio": 18.1,
+     "score": 18.1,
+     "views": 132000
+    },
+    {
+     "id": "2Abrpfj3Aa4",
+     "punteggio": 18.0,
+     "score": 60.0,
+     "views": 1500000
+    },
+    {
+     "id": "DsRStwH944o",
+     "punteggio": 17.91,
+     "score": 59.7,
+     "views": 173000
+    },
+    {
+     "id": "ZmVnUGqhOlw",
+     "punteggio": 17.9,
+     "score": 17.9,
+     "views": 131000
+    },
+    {
+     "id": "la6Li_OeoBA",
+     "punteggio": 17.6,
+     "score": 17.6,
+     "views": 80000
+    },
+    {
+     "id": "-q7Fs0-KI0g",
+     "punteggio": 17.4,
+     "score": 17.4,
+     "views": 435000
+    },
+    {
+     "id": "Ry_452p7wMA",
+     "punteggio": 17.2,
+     "score": 17.2,
+     "views": 532000
+    },
+    {
+     "id": "QfJ4uph-_8w",
+     "punteggio": 17.2,
+     "score": 17.2,
+     "views": 31000
+    },
+    {
+     "id": "Envq_6wfDcQ",
+     "punteggio": 16.5,
+     "score": 16.5,
+     "views": 42000
+    },
+    {
+     "id": "YFH9NN2CQO8",
+     "punteggio": 16.3,
+     "score": 16.3,
+     "views": 293000
+    },
+    {
+     "id": "tEGxP6Y8GNg",
+     "punteggio": 16.1,
+     "score": 16.1,
+     "views": 41000
+    },
+    {
+     "id": "RwG3ch10Gec",
+     "punteggio": 16.0,
+     "score": 16.0,
+     "views": 73000
+    },
+    {
+     "id": "nxpDQvBQLLg",
+     "punteggio": 15.8,
+     "score": 15.8,
+     "views": 75000
+    },
+    {
+     "id": "S654hj7sUJw",
+     "punteggio": 15.7,
+     "score": 15.7,
+     "views": 486000
+    },
+    {
+     "id": "riR0qptWLdM",
+     "punteggio": 15.2,
+     "score": 15.2,
+     "views": 213000
+    },
+    {
+     "id": "d77vRhbtWVw",
+     "punteggio": 14.8,
+     "score": 14.8,
+     "views": 108000
+    },
+    {
+     "id": "7lDbIbReHlk",
+     "punteggio": 14.7,
+     "score": 14.7,
+     "views": 84000
+    },
+    {
+     "id": "aI-rK93yudU",
+     "punteggio": 14.4,
+     "score": 14.4,
+     "views": 116000
+    },
+    {
+     "id": "gD319NmeSSM",
+     "punteggio": 14.34,
+     "score": 47.8,
+     "views": 1600000
+    },
+    {
+     "id": "wnvFl2MHkag",
+     "punteggio": 14.28,
+     "score": 47.6,
+     "views": 50000
+    },
+    {
+     "id": "7eu4CU3IxU4",
+     "punteggio": 14.0,
+     "score": 14.0,
+     "views": 1800000
+    },
+    {
+     "id": "MjlDEz7wkSk",
+     "punteggio": 13.98,
+     "score": 46.6,
+     "views": 340000
+    },
+    {
+     "id": "ZTwoE8FCb7E",
+     "punteggio": 13.9,
+     "score": 13.9,
+     "views": 32000
+    },
+    {
+     "id": "KdajBHimlvA",
+     "punteggio": 13.7,
+     "score": 13.7,
+     "views": 39000
+    },
+    {
+     "id": "GPsVtuRmWL4",
+     "punteggio": 13.7,
+     "score": 13.7,
+     "views": 65000
+    },
+    {
+     "id": "tU8G1ZhNsRk",
+     "punteggio": 13.6,
+     "score": 13.6,
+     "views": 421000
+    },
+    {
+     "id": "ke-wIkT1l7Y",
+     "punteggio": 13.3,
+     "score": 13.3,
+     "views": 97000
+    },
+    {
+     "id": "jUlV49k0eCg",
+     "punteggio": 13.1,
+     "score": 13.1,
+     "views": 38000
+    },
+    {
+     "id": "uRP7y-pETPs",
+     "punteggio": 13.0,
+     "score": 13.0,
+     "views": 130000
+    },
+    {
+     "id": "M1S3G2sd8tU",
+     "punteggio": 13.0,
+     "score": 13.0,
+     "views": 105000
+    },
+    {
+     "id": "ZxaNqHPXkzY",
+     "punteggio": 12.8,
+     "score": 12.8,
+     "views": 61000
+    },
+    {
+     "id": "wgCJgRL20ew",
+     "punteggio": 12.69,
+     "score": 42.3,
+     "views": 309000
+    },
+    {
+     "id": "nagW6n39jCs",
+     "punteggio": 12.6,
+     "score": 42.0,
+     "views": 290000
+    },
+    {
+     "id": "8lFFJA1ScZU",
+     "punteggio": 12.3,
+     "score": 12.3,
+     "views": 221000
+    }
+   ]
+  }
+ ],
+ "video_nicchia": {
+  "b1Egp_KJLcQ": {
+   "titolo": "Perché la Scandinavia è più strana di quanto pensi",
+   "canale": "MTGeo",
+   "link": "https://www.youtube.com/watch?v=b1Egp_KJLcQ",
+   "formato": "Classifica",
+   "durata": 578,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     393000,
+     374.3
+    ]
+   ],
+   "mediana_canale": 1050
+  },
+  "9XRZtyJagIE": {
+   "titolo": "5 Bambini ripresi mentre vedono i fantasmi",
+   "canale": "Wild World",
+   "link": "https://www.youtube.com/watch?v=9XRZtyJagIE",
+   "formato": "Altro",
+   "durata": 357,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     1000000,
+     994.0
+    ]
+   ],
+   "mediana_canale": 1006
+  },
+  "RdnbMI3kW50": {
+   "titolo": "I 10 posti o paesi più economici in cui viaggiare nel 2025",
+   "canale": "Travel Planner",
+   "link": "https://www.youtube.com/watch?v=RdnbMI3kW50",
+   "formato": "Classifica",
+   "durata": 2039,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     392000,
+     261.3
+    ]
+   ],
+   "mediana_canale": 1500
+  },
+  "hulPbwOMC58": {
+   "titolo": "I paesi in cui è più facile ottenere la residenza permanente nel 2025: non crederai a quanto sia ...",
+   "canale": "Travel Planner",
+   "link": "https://www.youtube.com/watch?v=hulPbwOMC58",
+   "formato": "Classifica",
+   "durata": 1113,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     243000,
+     162.0
+    ]
+   ],
+   "mediana_canale": 1500
+  },
+  "zMPMi-cUoIQ": {
+   "titolo": "5 paesi economici da visitare prima che diventino costosi",
+   "canale": "Travel Planner",
+   "link": "https://www.youtube.com/watch?v=zMPMi-cUoIQ",
+   "formato": "Classifica",
+   "durata": 1184,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     231000,
+     154.0
+    ]
+   ],
+   "mediana_canale": 1500
+  },
+  "D0l49LTQMfw": {
+   "titolo": "I 10 migliori paesi in cui andare in pensione con una piccola pensione o con la previdenza social...",
+   "canale": "Travel Planner",
+   "link": "https://www.youtube.com/watch?v=D0l49LTQMfw",
+   "formato": "Vivere / costo della vita",
+   "durata": 1245,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     174000,
+     116.0
+    ]
+   ],
+   "mediana_canale": 1500
+  },
+  "_TKitJd4W6I": {
+   "titolo": "Belgium 4-1 Italy | #UNL quarter-finals secured! | #REDDEVILS",
+   "canale": "Royal Belgian Football Association",
+   "link": "https://www.youtube.com/watch?v=_TKitJd4W6I",
+   "formato": "Altro",
+   "durata": 734,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     2500000,
+     362.3
+    ]
+   ],
+   "mediana_canale": 6900
+  },
+  "pxaozYQOzjc": {
+   "titolo": "France 4-1 Belgium | Defeat in France | #REDDEVILS",
+   "canale": "Royal Belgian Football Association",
+   "link": "https://www.youtube.com/watch?v=pxaozYQOzjc",
+   "formato": "Altro",
+   "durata": 697,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     2200000,
+     318.8
+    ]
+   ],
+   "mediana_canale": 6900
+  },
+  "aSP909dvXe4": {
+   "titolo": "Com'è vivere in Thailandia? Vi mostriamo la nostra casa!",
+   "canale": "Thai Che Ce La Fai!",
+   "link": "https://www.youtube.com/watch?v=aSP909dvXe4",
+   "formato": "Vivere / costo della vita",
+   "durata": 772,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     222000,
+     88.8
+    ]
+   ],
+   "mediana_canale": 2500
+  },
+  "qL_NFcddk0s": {
+   "titolo": "Why Walmart Failed in Europe",
+   "canale": "Matthias Schwarzer",
+   "link": "https://www.youtube.com/watch?v=qL_NFcddk0s",
+   "formato": "Perché…?",
+   "durata": 1094,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     1700000,
+     85.0
+    ]
+   ],
+   "mediana_canale": 20000
+  },
+  "cAU7UvtgzzM": {
+   "titolo": "10 Paesi Dove Parlano Italiano… Ecco Dove Ti Sentirai a Casa!",
+   "canale": "MONDO SEGRETO™",
+   "link": "https://www.youtube.com/watch?v=cAU7UvtgzzM",
+   "formato": "Classifica",
+   "durata": 1151,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     239000,
+     83.9
+    ]
+   ],
+   "mediana_canale": 2850
+  },
+  "5IEUsKeluBM": {
+   "titolo": "I QUARTIERI più PERICOLOSI d' ITALIA (non andateci da soli)",
+   "canale": "Wild World",
+   "link": "https://www.youtube.com/watch?v=5IEUsKeluBM",
+   "formato": "Classifica",
+   "durata": 256,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     81000,
+     80.5
+    ]
+   ],
+   "mediana_canale": 1006
+  },
+  "tvtgDuObC4U": {
+   "titolo": "Le 10 città europee più economiche in cui viaggiare che sembrano costose (ma non lo sono!)",
+   "canale": "Travel Planner",
+   "link": "https://www.youtube.com/watch?v=tvtgDuObC4U",
+   "formato": "Classifica",
+   "durata": 1373,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     119000,
+     79.3
+    ]
+   ],
+   "mediana_canale": 1500
+  },
+  "XN6Dn5eKzBg": {
+   "titolo": "10 Paesi che ti PAGANO per trasferirti lì nel 2026 (Fatti pagare per trasferirti)",
+   "canale": "Travel Planner",
+   "link": "https://www.youtube.com/watch?v=XN6Dn5eKzBg",
+   "formato": "Classifica",
+   "durata": 1337,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     102000,
+     68.0
+    ]
+   ],
+   "mediana_canale": 1500
+  },
+  "GozdwrYe17o": {
+   "titolo": "5 cose di cui hai BISOGNO per iniziare a vivere in un nuovo Paese!",
+   "canale": "TheGeoExplorer",
+   "link": "https://www.youtube.com/watch?v=GozdwrYe17o",
+   "formato": "Vivere / costo della vita",
+   "durata": 614,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     458000,
+     62.7
+    ]
+   ],
+   "mediana_canale": 7300
+  },
+  "98241iPRpUQ": {
+   "titolo": "Italy 0-2 Belgium | The perfect start to our Nations League | #REDDEVILS",
+   "canale": "Royal Belgian Football Association",
+   "link": "https://www.youtube.com/watch?v=98241iPRpUQ",
+   "formato": "Altro",
+   "durata": 643,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     1300000,
+     188.4
+    ]
+   ],
+   "mediana_canale": 6900
+  },
+  "NNgyzJ8hRiQ": {
+   "titolo": "I confini più corti tra i paesi",
+   "canale": "Glore",
+   "link": "https://www.youtube.com/watch?v=NNgyzJ8hRiQ",
+   "formato": "Classifica",
+   "durata": 491,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     1800000,
+     53.7
+    ]
+   ],
+   "mediana_canale": 33500
+  },
+  "CnfYB1ciIgc": {
+   "titolo": "Chi Fallisce Per Primo tra i G7? Non è Italia né Giappone",
+   "canale": "Daily Finance",
+   "link": "https://www.youtube.com/watch?v=CnfYB1ciIgc",
+   "formato": "Altro",
+   "durata": 1795,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     318000,
+     151.4
+    ]
+   ],
+   "mediana_canale": 2100
+  },
+  "wRx7lLf_qrY": {
+   "titolo": "Maps of 45,000 Surnames in Italy",
+   "canale": "Cartographicus",
+   "link": "https://www.youtube.com/watch?v=wRx7lLf_qrY",
+   "formato": "Altro",
+   "durata": 22739,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     161000,
+     146.4
+    ]
+   ],
+   "mediana_canale": 1100
+  },
+  "rHZ6bJDMlnw": {
+   "titolo": "¡BAILE DEL MADRID! 😱 DAVO XENEIZE REACCIONA AL 3-0 VS VALENCIA",
+   "canale": "Davoo Futbol ",
+   "link": "https://www.youtube.com/watch?v=rHZ6bJDMlnw",
+   "formato": "Confronto / vs",
+   "durata": 564,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     319000,
+     43.7
+    ]
+   ],
+   "mediana_canale": 7300
+  },
+  "e5zS0ZA3UX8": {
+   "titolo": "Perché il Lago d'Iseo è Così Diverso dagli Altri Laghi Italiani?",
+   "canale": "Italia Inesplorata",
+   "link": "https://www.youtube.com/watch?v=e5zS0ZA3UX8",
+   "formato": "Perché…?",
+   "durata": 2254,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     63000,
+     42.0
+    ]
+   ],
+   "mediana_canale": 1500
+  },
+  "94ss9rCx6dQ": {
+   "titolo": "7 profumi da meno di 20 euro che sembrano autentici profumi di nicchia",
+   "canale": "Profumi & Romanzi | Christian Cantelli Podestà",
+   "link": "https://www.youtube.com/watch?v=94ss9rCx6dQ",
+   "formato": "Classifica",
+   "durata": 952,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     175000,
+     38.9
+    ]
+   ],
+   "mediana_canale": 4500
+  },
+  "U6E8uUpiWKw": {
+   "titolo": "CON MENO DI 1000€ AL MESE: LE MIGLIORI DESTINAZIONI DEL 2025! 🌍",
+   "canale": "Trasferirsi All’Estero di Erika Breveglieri",
+   "link": "https://www.youtube.com/watch?v=U6E8uUpiWKw",
+   "formato": "Classifica",
+   "durata": 437,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     65000,
+     36.1
+    ]
+   ],
+   "mediana_canale": 1800
+  },
+  "NrZVfOFUFWA": {
+   "titolo": "Australiano bloccato nella prigione più dura delle Filippine | Prigione di Cebu",
+   "canale": "Free Doc Bites",
+   "link": "https://www.youtube.com/watch?v=NrZVfOFUFWA",
+   "formato": "Classifica",
+   "durata": 1433,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     368000,
+     35.0
+    ]
+   ],
+   "mediana_canale": 10500
+  },
+  "jkMT1habyT8": {
+   "titolo": "Giochi invernali 2006 vs 2026 | Siti olimpici abbandonati in Italia",
+   "canale": "Broken Window Theory",
+   "link": "https://www.youtube.com/watch?v=jkMT1habyT8",
+   "formato": "Confronto / vs",
+   "durata": 1707,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     993000,
+     34.2
+    ]
+   ],
+   "mediana_canale": 29000
+  },
+  "D1oOava9c3s": {
+   "titolo": "Top 5 | CALABRIA - Cosa Vedere e Mangiare nel 2024 | 4K",
+   "canale": "Lovely Travel ",
+   "link": "https://www.youtube.com/watch?v=D1oOava9c3s",
+   "formato": "Classifica",
+   "durata": 828,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     51000,
+     34.0
+    ]
+   ],
+   "mediana_canale": 1500
+  },
+  "2u76xdVovLU": {
+   "titolo": "Perché vivere a Miami sta diventando impossibile",
+   "canale": "Whose Money Is It?",
+   "link": "https://www.youtube.com/watch?v=2u76xdVovLU",
+   "formato": "Perché…?",
+   "durata": 951,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     105000,
+     33.9
+    ]
+   ],
+   "mediana_canale": 3100
+  },
+  "CNK7e1PUk24": {
+   "titolo": "✅ I 5 Paesi da EVITARE nel 2025 (anche se tutti ti dicono il contrario!)",
+   "canale": "Trasferirsi All’Estero di Erika Breveglieri",
+   "link": "https://www.youtube.com/watch?v=CNK7e1PUk24",
+   "formato": "Classifica",
+   "durata": 720,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     60000,
+     33.3
+    ]
+   ],
+   "mediana_canale": 1800
+  },
+  "vltdtVQurj0": {
+   "titolo": "Quale regione d’Italia ha più DNA GRECO? La classifica di 7 regioni",
+   "canale": "La Familia Italiana",
+   "link": "https://www.youtube.com/watch?v=vltdtVQurj0",
+   "formato": "Classifica",
+   "durata": 1756,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     153000,
+     32.2
+    ]
+   ],
+   "mediana_canale": 4750
+  },
+  "gPcWtPKiH5o": {
+   "titolo": "Migliaia di Pecore Furono Abbandonate dagli Uomini su un’Isola. 50 Anni Dopo, gli Scienziati…",
+   "canale": "Pandora IT",
+   "link": "https://www.youtube.com/watch?v=gPcWtPKiH5o",
+   "formato": "Luoghi abbandonati / misteri",
+   "durata": 1103,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     117000,
+     32.1
+    ]
+   ],
+   "mediana_canale": 3650
+  },
+  "Lv28Q1fY49s": {
+   "titolo": "10 Città Costiere ITALIANE Più Economiche In Cui Vivere In Riva Al Mare",
+   "canale": "Oltre le Città",
+   "link": "https://www.youtube.com/watch?v=Lv28Q1fY49s",
+   "formato": "Vivere / costo della vita",
+   "durata": 1280,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     86000,
+     31.9
+    ]
+   ],
+   "mediana_canale": 2700
+  },
+  "NzXI4kJdgAc": {
+   "titolo": "NOVOSIBIRSK: la megalopoli nascosta della Siberia dove le donne superano gli uomini | Documentario",
+   "canale": "Viaggi senza confini",
+   "link": "https://www.youtube.com/watch?v=NzXI4kJdgAc",
+   "formato": "Vivere / costo della vita",
+   "durata": 1068,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     252000,
+     31.3
+    ]
+   ],
+   "mediana_canale": 8050
+  },
+  "2ms7808Amrg": {
+   "titolo": "Perché l'Italia è quattro paesi che fingono di essere uno solo",
+   "canale": "MTGeo",
+   "link": "https://www.youtube.com/watch?v=2ms7808Amrg",
+   "formato": "Perché…?",
+   "durata": 804,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     31000,
+     29.5
+    ]
+   ],
+   "mediana_canale": 1050
+  },
+  "uxFIaJGJrfs": {
+   "titolo": "Perché il Lago di Como è Così Diverso dagli Altri Laghi Italiani?",
+   "canale": "Italia Inesplorata",
+   "link": "https://www.youtube.com/watch?v=uxFIaJGJrfs",
+   "formato": "Perché…?",
+   "durata": 1914,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     44000,
+     29.3
+    ]
+   ],
+   "mediana_canale": 1500
+  },
+  "3SSoNYRsx7Y": {
+   "titolo": "Siria 🇸🇾 contro Filippine 🇵🇭 | Highlights estesi | Qualificazioni asiatiche alla FIBA Basketball ...",
+   "canale": "FIBA Basketball",
+   "link": "https://www.youtube.com/watch?v=3SSoNYRsx7Y",
+   "formato": "Confronto / vs",
+   "durata": 728,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     583000,
+     29.1
+    ]
+   ],
+   "mediana_canale": 20000
+  },
+  "JJX6EB539AM": {
+   "titolo": "Belgium 3-0 Türkiye | KDB Masterclass | #REDDEVILS",
+   "canale": "Royal Belgian Football Association",
+   "link": "https://www.youtube.com/watch?v=JJX6EB539AM",
+   "formato": "Altro",
+   "durata": 641,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     668000,
+     96.8
+    ]
+   ],
+   "mediana_canale": 6900
+  },
+  "8Z3M1UeDm-4": {
+   "titolo": "¡VICTORIA HISTORICA! 🤯DAVO XENEIZE REACCIONA AL 2-1 DEL REAL MADRID VS BARCELONA",
+   "canale": "Davoo Futbol ",
+   "link": "https://www.youtube.com/watch?v=8Z3M1UeDm-4",
+   "formato": "Storia",
+   "durata": 630,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     206000,
+     28.2
+    ]
+   ],
+   "mediana_canale": 7300
+  },
+  "HqOxBCkRV9o": {
+   "titolo": "Belgium 0-1 France | A narrow defeat against France | #REDDEVILS",
+   "canale": "Royal Belgian Football Association",
+   "link": "https://www.youtube.com/watch?v=HqOxBCkRV9o",
+   "formato": "Altro",
+   "durata": 712,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     638000,
+     92.5
+    ]
+   ],
+   "mediana_canale": 6900
+  },
+  "cwqmr1L9nks": {
+   "titolo": "10 Persone Con POTERI Soprannaturali (riprese in video)",
+   "canale": "Wild World",
+   "link": "https://www.youtube.com/watch?v=cwqmr1L9nks",
+   "formato": "Altro",
+   "durata": 505,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     89000,
+     88.5
+    ]
+   ],
+   "mediana_canale": 1006
+  },
+  "GTL4ELCqpRU": {
+   "titolo": "Debito Francese: Perché Nessuno Può Salvare la Francia",
+   "canale": "Daily Finance",
+   "link": "https://www.youtube.com/watch?v=GTL4ELCqpRU",
+   "formato": "Perché…?",
+   "durata": 1474,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     55000,
+     26.2
+    ]
+   ],
+   "mediana_canale": 2100
+  },
+  "lgfMJ4lqZRE": {
+   "titolo": "Il carcere messicano più duro al confine con gli USA | Free Doc Bites",
+   "canale": "Free Doc Bites",
+   "link": "https://www.youtube.com/watch?v=lgfMJ4lqZRE",
+   "formato": "Classifica",
+   "durata": 1609,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     269000,
+     25.6
+    ]
+   ],
+   "mediana_canale": 10500
+  },
+  "IjTyIRcbBbk": {
+   "titolo": "TOP 5 | ABRUZZO - Cosa Vedere e Mangiare nel 2024 | 4K",
+   "canale": "Lovely Travel ",
+   "link": "https://www.youtube.com/watch?v=IjTyIRcbBbk",
+   "formato": "Classifica",
+   "durata": 890,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     38000,
+     25.3
+    ]
+   ],
+   "mediana_canale": 1500
+  },
+  "M2M8jasF_AQ": {
+   "titolo": "La Cornovaglia è la parte più bella dell'Inghilterra? 10 luoghi che dovresti vedere 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "canale": "Lifestyle Hal",
+   "link": "https://www.youtube.com/watch?v=M2M8jasF_AQ",
+   "formato": "Classifica",
+   "durata": 934,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     153000,
+     24.9
+    ]
+   ],
+   "mediana_canale": 6150
+  },
+  "7j5mwrM6Ges": {
+   "titolo": "Meraviglie della Siberia | I Luoghi più Incredibili della Siberia | 4K Guida di Viaggio",
+   "canale": "EpicExplorationsTV",
+   "link": "https://www.youtube.com/watch?v=7j5mwrM6Ges",
+   "formato": "Classifica",
+   "durata": 3114,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     236000,
+     24.2
+    ]
+   ],
+   "mediana_canale": 9750
+  },
+  "X9MuXJb2xb4": {
+   "titolo": "Indonesia: l'ex stella nascente dell'Asia ora è in declino",
+   "canale": "Economics Endgame",
+   "link": "https://www.youtube.com/watch?v=X9MuXJb2xb4",
+   "formato": "Altro",
+   "durata": 801,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     205000,
+     80.4
+    ]
+   ],
+   "mediana_canale": 2550
+  },
+  "wt6HRhtIQHQ": {
+   "titolo": "🌍 Indovina la Bandiera! 🏳️ Quiz Facile per Bambini | Gioco Educativo Kids",
+   "canale": "Sior Moji",
+   "link": "https://www.youtube.com/watch?v=wt6HRhtIQHQ",
+   "formato": "Altro",
+   "durata": 416,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     174000,
+     79.1
+    ]
+   ],
+   "mediana_canale": 2200
+  },
+  "mXOsJLneHxE": {
+   "titolo": "Ho classificato le 18 isole greche che ho visitato dalla migliore alla peggiore... Santorini è ar...",
+   "canale": "Lifestyle Hal",
+   "link": "https://www.youtube.com/watch?v=mXOsJLneHxE",
+   "formato": "Classifica",
+   "durata": 1502,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     146000,
+     23.7
+    ]
+   ],
+   "mediana_canale": 6150
+  },
+  "15XQb3JKa10": {
+   "titolo": "Perché gli italiani all’estero non tornano più",
+   "canale": "365Thailand",
+   "link": "https://www.youtube.com/watch?v=15XQb3JKa10",
+   "formato": "Perché…?",
+   "durata": 760,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     68000,
+     23.4
+    ]
+   ],
+   "mediana_canale": 2900
+  },
+  "LGIx9H5HE-Q": {
+   "titolo": "Le 10 Carceri PEGGIORI del mondo (Parte 2)",
+   "canale": "Wild World",
+   "link": "https://www.youtube.com/watch?v=LGIx9H5HE-Q",
+   "formato": "Altro",
+   "durata": 734,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     77000,
+     76.5
+    ]
+   ],
+   "mediana_canale": 1006
+  },
+  "X-CfkvuBN6k": {
+   "titolo": "¡EL MADRID NO PARA DE GANAR!🔥 DAVO XENEIZE REACCIONA AL 3-0 VS RACING",
+   "canale": "Davoo Futbol ",
+   "link": "https://www.youtube.com/watch?v=X-CfkvuBN6k",
+   "formato": "Confronto / vs",
+   "durata": 455,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     167000,
+     22.9
+    ]
+   ],
+   "mediana_canale": 7300
+  },
+  "Z2Me3_tlkCc": {
+   "titolo": "CANYON DI AUTO ABBANDONATE - Pieno di auto d'epoca abbandonate nel deserto",
+   "canale": "THE ABANDONED PROJECT",
+   "link": "https://www.youtube.com/watch?v=Z2Me3_tlkCc",
+   "formato": "Luoghi abbandonati / misteri",
+   "durata": 458,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     34000,
+     22.7
+    ]
+   ],
+   "mediana_canale": 1500
+  },
+  "i-X7XS8IdrY": {
+   "titolo": "Perché la regione più ricca della Spagna è diventata la più povera",
+   "canale": "MTGeo",
+   "link": "https://www.youtube.com/watch?v=i-X7XS8IdrY",
+   "formato": "Classifica",
+   "durata": 817,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     23000,
+     21.9
+    ]
+   ],
+   "mediana_canale": 1050
+  },
+  "u6pwqh58P-o": {
+   "titolo": "Un americano reagisce: qual è il paese europeo più antico?",
+   "canale": "McJibbin",
+   "link": "https://www.youtube.com/watch?v=u6pwqh58P-o",
+   "formato": "Classifica",
+   "durata": 1617,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     193000,
+     21.7
+    ]
+   ],
+   "mediana_canale": 8900
+  },
+  "ZCQRKx1Saiw": {
+   "titolo": "¡EL MADRID SUFRIÓ PERO GANÓ! 😱 DAVO REACCIONA AL 2-1 VS CELTA",
+   "canale": "Davoo Futbol ",
+   "link": "https://www.youtube.com/watch?v=ZCQRKx1Saiw",
+   "formato": "Confronto / vs",
+   "durata": 543,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     158000,
+     21.6
+    ]
+   ],
+   "mediana_canale": 7300
+  },
+  "zA52RlsCxR8": {
+   "titolo": "9 Città di Mare Italiane Che Gli Italiani Stanno ABBANDONANDO",
+   "canale": "Oltre le Città",
+   "link": "https://www.youtube.com/watch?v=zA52RlsCxR8",
+   "formato": "Luoghi abbandonati / misteri",
+   "durata": 750,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     58000,
+     21.5
+    ]
+   ],
+   "mediana_canale": 2700
+  },
+  "vzVd40kRzIE": {
+   "titolo": "3 Case in Thailandia 🏡 Quanto Costano DAVVERO? (La terza e' incredibile!)",
+   "canale": "Thai Che Ce La Fai!",
+   "link": "https://www.youtube.com/watch?v=vzVd40kRzIE",
+   "formato": "Vivere / costo della vita",
+   "durata": 1596,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     52000,
+     20.8
+    ]
+   ],
+   "mediana_canale": 2500
+  },
+  "GddAL6c__nE": {
+   "titolo": "Why Italy can’t let go of Mussolini",
+   "canale": "DW History",
+   "link": "https://www.youtube.com/watch?v=GddAL6c__nE",
+   "formato": "Perché…?",
+   "durata": 799,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     435000,
+     20.7
+    ]
+   ],
+   "mediana_canale": 21000
+  },
+  "00O3yVeUYCU": {
+   "titolo": "L'Odissea: la storia completa SPIEGATA",
+   "canale": "Rocket Riley",
+   "link": "https://www.youtube.com/watch?v=00O3yVeUYCU",
+   "formato": "Storia",
+   "durata": 516,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     472000,
+     20.5
+    ]
+   ],
+   "mediana_canale": 23000
+  },
+  "Okrqo0yHW50": {
+   "titolo": "Questo è l'Iran in tempo di guerra",
+   "canale": "Alina",
+   "link": "https://www.youtube.com/watch?v=Okrqo0yHW50",
+   "formato": "Storia",
+   "durata": 1095,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     90000,
+     20.2
+    ]
+   ],
+   "mediana_canale": 4450
+  },
+  "8vjs1XrTR-E": {
+   "titolo": "✅ “Israele e Palestina: La Storia del Conflitto in 15 Minuti”",
+   "canale": "Ti racconto",
+   "link": "https://www.youtube.com/watch?v=8vjs1XrTR-E",
+   "formato": "Storia",
+   "durata": 859,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     283000,
+     20.1
+    ]
+   ],
+   "mediana_canale": 14100
+  },
+  "UBH56CeWkV4": {
+   "titolo": "Perché Parigi sta lentamente uccidendo il resto della Francia",
+   "canale": "MTGeo",
+   "link": "https://www.youtube.com/watch?v=UBH56CeWkV4",
+   "formato": "Perché…?",
+   "durata": 700,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     21000,
+     20.0
+    ]
+   ],
+   "mediana_canale": 1050
+  },
+  "YChNttZ0lyE": {
+   "titolo": "Italia-Francia: 3-1, gol e momenti salienti",
+   "canale": "Fédération Française de Football",
+   "link": "https://www.youtube.com/watch?v=YChNttZ0lyE",
+   "formato": "Altro",
+   "durata": 425,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     1900000,
+     65.5
+    ]
+   ],
+   "mediana_canale": 29000
+  },
+  "TKaz9VXNX0s": {
+   "titolo": "Le 5 famiglie più ricche del FRIULI (le conosci già?)",
+   "canale": "La Familia Italiana",
+   "link": "https://www.youtube.com/watch?v=TKaz9VXNX0s",
+   "formato": "Classifica",
+   "durata": 1826,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     93000,
+     19.6
+    ]
+   ],
+   "mediana_canale": 4750
+  },
+  "bca0dzQz53A": {
+   "titolo": "10 Paesi di Mare Italiani ABBANDONATI Dove le Case Costano Poco",
+   "canale": "Oltre le Città",
+   "link": "https://www.youtube.com/watch?v=bca0dzQz53A",
+   "formato": "Classifica",
+   "durata": 751,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     52000,
+     19.3
+    ]
+   ],
+   "mediana_canale": 2700
+  },
+  "2I4qMBiK6hg": {
+   "titolo": "AI out of control? - Why Artificial Intelligence experts are sounding the alarm | DW Documentary",
+   "canale": "DW Documentary",
+   "link": "https://www.youtube.com/watch?v=2I4qMBiK6hg",
+   "formato": "Perché…?",
+   "durata": 5332,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     2400000,
+     18.7
+    ]
+   ],
+   "mediana_canale": 128500
+  },
+  "lzZcAdlIDKE": {
+   "titolo": "Perché L’ITALIA ODIA i VIDEOGIOCHI",
+   "canale": "ZiroFaccino",
+   "link": "https://www.youtube.com/watch?v=lzZcAdlIDKE",
+   "formato": "Perché…?",
+   "durata": 606,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     27000,
+     18.6
+    ]
+   ],
+   "mediana_canale": 1450
+  },
+  "R9Rxg86XgjI": {
+   "titolo": "¡QUÉ BAILE DE ITALIA! 🇮🇹 DAVO XENEIZE REACCIONA AL 1-3 VS FRANCIA",
+   "canale": "Davoo Futbol ",
+   "link": "https://www.youtube.com/watch?v=R9Rxg86XgjI",
+   "formato": "Confronto / vs",
+   "durata": 598,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     132000,
+     18.1
+    ]
+   ],
+   "mediana_canale": 7300
+  },
+  "2Abrpfj3Aa4": {
+   "titolo": "Il sistema ferroviario di Tokyo, SPIEGATO",
+   "canale": "Bright Trip",
+   "link": "https://www.youtube.com/watch?v=2Abrpfj3Aa4",
+   "formato": "Altro",
+   "durata": 994,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     1500000,
+     60.0
+    ]
+   ],
+   "mediana_canale": 25000
+  },
+  "DsRStwH944o": {
+   "titolo": "GUIDA DI VIAGGIO IN SCANDINAVIA DI 14 GIORNI (LUOGHI IMPERDIBILI IN DANIMARCA, SVEZIA, NORVEGIA, ...",
+   "canale": "Lovely Planet",
+   "link": "https://www.youtube.com/watch?v=DsRStwH944o",
+   "formato": "Altro",
+   "durata": 1183,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     173000,
+     59.7
+    ]
+   ],
+   "mediana_canale": 2900
+  },
+  "ZmVnUGqhOlw": {
+   "titolo": "¡EL BARÇA SILENCIÓ AL METROPOLITANO! 🤯DAVO XENEIZE REACCIONA AL 2-1 VS ATLÉTICO",
+   "canale": "Davoo Futbol ",
+   "link": "https://www.youtube.com/watch?v=ZmVnUGqhOlw",
+   "formato": "Confronto / vs",
+   "durata": 694,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     131000,
+     17.9
+    ]
+   ],
+   "mediana_canale": 7300
+  },
+  "la6Li_OeoBA": {
+   "titolo": "Quale paese ha più discendenti italiani? La top 10 dei paesi con più origini italiane",
+   "canale": "The Italian Insight",
+   "link": "https://www.youtube.com/watch?v=la6Li_OeoBA",
+   "formato": "Classifica",
+   "durata": 1897,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     80000,
+     17.6
+    ]
+   ],
+   "mediana_canale": 4550
+  },
+  "-q7Fs0-KI0g": {
+   "titolo": "Perché Parigi è stata costruita a forma di lumaca | Spiegazione degli arrondissement",
+   "canale": "Bright Trip",
+   "link": "https://www.youtube.com/watch?v=-q7Fs0-KI0g",
+   "formato": "Perché…?",
+   "durata": 1273,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     435000,
+     17.4
+    ]
+   ],
+   "mediana_canale": 25000
+  },
+  "Ry_452p7wMA": {
+   "titolo": "RISOLTO IL MISTERO DEL BUNKER SEGRETO DI GTA 6: PORTE APERTE!",
+   "canale": "Robbin Rams",
+   "link": "https://www.youtube.com/watch?v=Ry_452p7wMA",
+   "formato": "Luoghi abbandonati / misteri",
+   "durata": 842,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     532000,
+     17.2
+    ]
+   ],
+   "mediana_canale": 31000
+  },
+  "QfJ4uph-_8w": {
+   "titolo": "Dove Trasferirsi nel 2026? I 10 Paesi Migliori per Italiani (Lavoro, Tasse, Famiglia)",
+   "canale": "Trasferirsi All’Estero di Erika Breveglieri",
+   "link": "https://www.youtube.com/watch?v=QfJ4uph-_8w",
+   "formato": "Classifica",
+   "durata": 1248,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     31000,
+     17.2
+    ]
+   ],
+   "mediana_canale": 1800
+  },
+  "Envq_6wfDcQ": {
+   "titolo": "Why South Korea's Economy Is About To Crack",
+   "canale": "Economics Endgame",
+   "link": "https://www.youtube.com/watch?v=Envq_6wfDcQ",
+   "formato": "Perché…?",
+   "durata": 752,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     42000,
+     16.5
+    ]
+   ],
+   "mediana_canale": 2550
+  },
+  "YFH9NN2CQO8": {
+   "titolo": "LAUREATA IN ECONOMIA SPIEGA: Perché tenere più di QUESTA SOMMA in banca è un errore enorme",
+   "canale": "Giusy Di Girolamo",
+   "link": "https://www.youtube.com/watch?v=YFH9NN2CQO8",
+   "formato": "Classifica",
+   "durata": 553,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     293000,
+     16.3
+    ]
+   ],
+   "mediana_canale": 18000
+  },
+  "tEGxP6Y8GNg": {
+   "titolo": "Why Canada's Economy Is Quietly Falling Apart",
+   "canale": "Economics Endgame",
+   "link": "https://www.youtube.com/watch?v=tEGxP6Y8GNg",
+   "formato": "Perché…?",
+   "durata": 813,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     41000,
+     16.1
+    ]
+   ],
+   "mediana_canale": 2550
+  },
+  "RwG3ch10Gec": {
+   "titolo": "Perché l'italiano è una lingua bellissima",
+   "canale": "The Italian Insight",
+   "link": "https://www.youtube.com/watch?v=RwG3ch10Gec",
+   "formato": "Perché…?",
+   "durata": 1464,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     73000,
+     16.0
+    ]
+   ],
+   "mediana_canale": 4550
+  },
+  "nxpDQvBQLLg": {
+   "titolo": "Le 5 famiglie più ricche di MILANO (le conosci già?)",
+   "canale": "La Familia Italiana",
+   "link": "https://www.youtube.com/watch?v=nxpDQvBQLLg",
+   "formato": "Classifica",
+   "durata": 1782,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     75000,
+     15.8
+    ]
+   ],
+   "mediana_canale": 4750
+  },
+  "S654hj7sUJw": {
+   "titolo": "Quanto \"GUADAGNANO\" i PENSIONATI Italiani ? (EP1)",
+   "canale": "Money Stories Italia ",
+   "link": "https://www.youtube.com/watch?v=S654hj7sUJw",
+   "formato": "Vivere / costo della vita",
+   "durata": 917,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     486000,
+     15.7
+    ]
+   ],
+   "mediana_canale": 31000
+  },
+  "riR0qptWLdM": {
+   "titolo": "Quanto conosci la Storia? 🏛️📜 Quiz di Cultura Generale sulla Storia Mondiale 🌍📚",
+   "canale": "Quiz Trivia ITA",
+   "link": "https://www.youtube.com/watch?v=riR0qptWLdM",
+   "formato": "Storia",
+   "durata": 580,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     213000,
+     15.2
+    ]
+   ],
+   "mediana_canale": 14000
+  },
+  "d77vRhbtWVw": {
+   "titolo": "Una terra, due nomi: la storia di ISRAELE e della lingua tornata in vita",
+   "canale": "Il Segreto dei Popoli",
+   "link": "https://www.youtube.com/watch?v=d77vRhbtWVw",
+   "formato": "Storia",
+   "durata": 1100,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     108000,
+     14.8
+    ]
+   ],
+   "mediana_canale": 7300
+  },
+  "7lDbIbReHlk": {
+   "titolo": "Partido completo de la CONMEBOL Copa América 2024: Argentina 1 (4) vs. (2) 1 Ecuador",
+   "canale": "Copa América",
+   "link": "https://www.youtube.com/watch?v=7lDbIbReHlk",
+   "formato": "Confronto / vs",
+   "durata": 9380,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     84000,
+     14.7
+    ]
+   ],
+   "mediana_canale": 5700
+  },
+  "aI-rK93yudU": {
+   "titolo": "Vivere ad Alicudi | 100 persone, nessuna strada e 1.000 scalini | Documentario",
+   "canale": "Viaggi senza confini",
+   "link": "https://www.youtube.com/watch?v=aI-rK93yudU",
+   "formato": "Vivere / costo della vita",
+   "durata": 1167,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     116000,
+     14.4
+    ]
+   ],
+   "mediana_canale": 8050
+  },
+  "gD319NmeSSM": {
+   "titolo": "Gli ultimi luoghi sulla Terra scoperti dall'uomo",
+   "canale": "Glore",
+   "link": "https://www.youtube.com/watch?v=gD319NmeSSM",
+   "formato": "Altro",
+   "durata": 483,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     1600000,
+     47.8
+    ]
+   ],
+   "mediana_canale": 33500
+  },
+  "wnvFl2MHkag": {
+   "titolo": "Il Sud America avrebbe potuto governare il mondo... ma la geografia ha detto di no",
+   "canale": "MTGeo",
+   "link": "https://www.youtube.com/watch?v=wnvFl2MHkag",
+   "formato": "Altro",
+   "durata": 768,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     50000,
+     47.6
+    ]
+   ],
+   "mediana_canale": 1050
+  },
+  "7eu4CU3IxU4": {
+   "titolo": "No future in Germany? Why skilled Polish workers are going home | DW Documentary",
+   "canale": "DW Documentary",
+   "link": "https://www.youtube.com/watch?v=7eu4CU3IxU4",
+   "formato": "Perché…?",
+   "durata": 1651,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     1800000,
+     14.0
+    ]
+   ],
+   "mediana_canale": 128500
+  },
+  "MjlDEz7wkSk": {
+   "titolo": "30 incredibili curiosità sulla geografia che ti sorprenderanno!",
+   "canale": "TheGeoExplorer",
+   "link": "https://www.youtube.com/watch?v=MjlDEz7wkSk",
+   "formato": "Altro",
+   "durata": 1091,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     340000,
+     46.6
+    ]
+   ],
+   "mediana_canale": 7300
+  },
+  "ZTwoE8FCb7E": {
+   "titolo": "13 ISOLE Italiane da vedere ALMENO UNA VOLTA nella vita 🏝️🇮🇹",
+   "canale": "I Viaggi di Giada",
+   "link": "https://www.youtube.com/watch?v=ZTwoE8FCb7E",
+   "formato": "Classifica",
+   "durata": 818,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     32000,
+     13.9
+    ]
+   ],
+   "mediana_canale": 2300
+  },
+  "KdajBHimlvA": {
+   "titolo": "I 10 Cognomi Più Diffusi in Italia : Scopri Le Sorprendenti Origini!",
+   "canale": "MONDO SEGRETO™",
+   "link": "https://www.youtube.com/watch?v=KdajBHimlvA",
+   "formato": "Classifica",
+   "durata": 565,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     39000,
+     13.7
+    ]
+   ],
+   "mediana_canale": 2850
+  },
+  "GPsVtuRmWL4": {
+   "titolo": "Le 14 famiglie Venete più RICCHE (le conosci già?)",
+   "canale": "La Familia Italiana",
+   "link": "https://www.youtube.com/watch?v=GPsVtuRmWL4",
+   "formato": "Classifica",
+   "durata": 1425,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     65000,
+     13.7
+    ]
+   ],
+   "mediana_canale": 4750
+  },
+  "tU8G1ZhNsRk": {
+   "titolo": "I LAVORI PIÙ PAGATI in Italia(dopo 500 interviste)",
+   "canale": "Money Stories Italia ",
+   "link": "https://www.youtube.com/watch?v=tU8G1ZhNsRk",
+   "formato": "Classifica",
+   "durata": 1012,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     421000,
+     13.6
+    ]
+   ],
+   "mediana_canale": 31000
+  },
+  "ke-wIkT1l7Y": {
+   "titolo": "¡OTRA REMONTADA AGÓNICA DEL MADRID! 😱DAVO XENEIZE REACCIONA AL 3-2 VS AEK",
+   "canale": "Davoo Futbol ",
+   "link": "https://www.youtube.com/watch?v=ke-wIkT1l7Y",
+   "formato": "Confronto / vs",
+   "durata": 650,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     97000,
+     13.3
+    ]
+   ],
+   "mediana_canale": 7300
+  },
+  "jUlV49k0eCg": {
+   "titolo": "VIDEO GUIDA DI VIAGGIO DI 10 GIORNI SULLA COSTA OCCIDENTALE DEGLI USA (LE MIGLIORI DESTINAZIONI D...",
+   "canale": "Lovely Planet",
+   "link": "https://www.youtube.com/watch?v=jUlV49k0eCg",
+   "formato": "Vivere / costo della vita",
+   "durata": 836,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     38000,
+     13.1
+    ]
+   ],
+   "mediana_canale": 2900
+  },
+  "uRP7y-pETPs": {
+   "titolo": "Le 5 aziende che fatturano di più in Italia: chi domina davvero?",
+   "canale": "Investiamo",
+   "link": "https://www.youtube.com/watch?v=uRP7y-pETPs",
+   "formato": "Classifica",
+   "durata": 922,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     130000,
+     13.0
+    ]
+   ],
+   "mediana_canale": 10000
+  },
+  "M1S3G2sd8tU": {
+   "titolo": "Vivere sull'Isola Più Remota del Pianeta: Un Solo Medico e Sei Giorni di Nave | Documentario",
+   "canale": "Viaggi senza confini",
+   "link": "https://www.youtube.com/watch?v=M1S3G2sd8tU",
+   "formato": "Classifica",
+   "durata": 1152,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     105000,
+     13.0
+    ]
+   ],
+   "mediana_canale": 8050
+  },
+  "ZxaNqHPXkzY": {
+   "titolo": "Le 5 famiglie più ricche di CAGLIARI (le conosci già?)",
+   "canale": "La Familia Italiana",
+   "link": "https://www.youtube.com/watch?v=ZxaNqHPXkzY",
+   "formato": "Classifica",
+   "durata": 1669,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     61000,
+     12.8
+    ]
+   ],
+   "mediana_canale": 4750
+  },
+  "wgCJgRL20ew": {
+   "titolo": "37 Geography Facts You SHOULD Know!",
+   "canale": "TheGeoExplorer",
+   "link": "https://www.youtube.com/watch?v=wgCJgRL20ew",
+   "formato": "Altro",
+   "durata": 1037,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     309000,
+     42.3
+    ]
+   ],
+   "mediana_canale": 7300
+  },
+  "nagW6n39jCs": {
+   "titolo": "Türkiye 1-2 Belgium | A win in Izmir | #REDDEVILS",
+   "canale": "Royal Belgian Football Association",
+   "link": "https://www.youtube.com/watch?v=nagW6n39jCs",
+   "formato": "Altro",
+   "durata": 634,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     290000,
+     42.0
+    ]
+   ],
+   "mediana_canale": 6900
+  },
+  "8lFFJA1ScZU": {
+   "titolo": "La guerra che la Russia non avrebbe mai dovuto combattere",
+   "canale": "Dwarkesh Clips",
+   "link": "https://www.youtube.com/watch?v=8lFFJA1ScZU",
+   "formato": "Storia",
+   "durata": 359,
+   "prima_volta": "2026-11-29",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     221000,
+     12.3
+    ]
+   ],
+   "mediana_canale": 18000
+  }
+ },
+ "nostri_video": {
+  "FovF7EQlsJs": {
+   "titolo": "45.000 anni di storia italiana in 33 minuti",
+   "link": "https://www.youtube.com/watch?v=FovF7EQlsJs",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     0,
+     0,
+     null
+    ]
+   ],
+   "durata": 1995,
+   "pubblicato": "2026-11-27",
+   "del_sistema": false
+  },
+  "nVUBeb9R8to": {
+   "titolo": "20 città italiane che erano comandate dalla mafia",
+   "link": "https://www.youtube.com/watch?v=nVUBeb9R8to",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     60,
+     null,
+     null
+    ]
+   ],
+   "durata": 1242,
+   "del_sistema": false
+  },
+  "4v97KErx_nM": {
+   "titolo": "Dalla più povera alla più ricca: l’Italia del boom economico",
+   "link": "https://www.youtube.com/watch?v=4v97KErx_nM",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     34,
+     null,
+     null
+    ]
+   ],
+   "durata": 718,
+   "del_sistema": false
+  },
+  "3GYvrd51y4g": {
+   "titolo": "I 15 comuni più ricchi d’Italia (il primo è un paesino)",
+   "link": "https://www.youtube.com/watch?v=3GYvrd51y4g",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     166,
+     null,
+     null
+    ]
+   ],
+   "durata": 688,
+   "del_sistema": false
+  },
+  "H4Yl7lhlIDI": {
+   "titolo": "Le 15 Province Più Ricche D'Italia",
+   "link": "https://www.youtube.com/watch?v=H4Yl7lhlIDI",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     766,
+     null,
+     null
+    ]
+   ],
+   "durata": 964,
+   "del_sistema": false
+  },
+  "xM_-AijO37A": {
+   "titolo": "I 10 Fiumi Più Lunghi d'Italia",
+   "link": "https://www.youtube.com/watch?v=xM_-AijO37A",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     133,
+     null,
+     null
+    ]
+   ],
+   "durata": 647,
+   "del_sistema": false
+  },
+  "ALE6ONJ9cUk": {
+   "titolo": "I 15 Paesi Che Amano di Più Visitare L'Italia",
+   "link": "https://www.youtube.com/watch?v=ALE6ONJ9cUk",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     156,
+     null,
+     null
+    ]
+   ],
+   "durata": 991,
+   "del_sistema": false
+  },
+  "ixqj-FUQJUM": {
+   "titolo": "I 15 Paesi che Amano di Più il Cibo Italiano",
+   "link": "https://www.youtube.com/watch?v=ixqj-FUQJUM",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     237,
+     null,
+     null
+    ]
+   ],
+   "durata": 1021,
+   "del_sistema": false
+  },
+  "H9wcufemOIg": {
+   "titolo": "La Sicilia nasconde qualcosa di cui nessuno parla",
+   "link": "https://www.youtube.com/watch?v=H9wcufemOIg",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     115,
+     null,
+     null
+    ]
+   ],
+   "durata": 768,
+   "del_sistema": false
+  },
+  "P8IA1_5rYcY": {
+   "titolo": "Tutte le regioni del Sud spiegate in 10 minuti",
+   "link": "https://www.youtube.com/watch?v=P8IA1_5rYcY",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     69,
+     null,
+     null
+    ]
+   ],
+   "durata": 651,
+   "del_sistema": false
+  },
+  "ZnritJdDpvk": {
+   "titolo": "Perché è Diventato Impossibile Vivere in Italia",
+   "link": "https://www.youtube.com/watch?v=ZnritJdDpvk",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     76,
+     null,
+     null
+    ]
+   ],
+   "durata": 1699,
+   "del_sistema": false
+  },
+  "-dqrwRrD46A": {
+   "titolo": "30 Fatti Incredibili Che Rendono L'Italia Straordinaria 🇮🇹",
+   "link": "https://www.youtube.com/watch?v=-dqrwRrD46A",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     466,
+     null,
+     null
+    ]
+   ],
+   "durata": 1059,
+   "del_sistema": false
+  },
+  "ZOR9yuukGqw": {
+   "titolo": "I 25 Paesi Più Belli al Mondo - Classifica Siti Unesco",
+   "link": "https://www.youtube.com/watch?v=ZOR9yuukGqw",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     281,
+     null,
+     null
+    ]
+   ],
+   "durata": 2661,
+   "del_sistema": false
+  },
+  "qmy5GUDjONA": {
+   "titolo": "I 15 Paesi con più Italiani al Mondo 🇮🇹",
+   "link": "https://www.youtube.com/watch?v=qmy5GUDjONA",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     166,
+     null,
+     null
+    ]
+   ],
+   "durata": 679,
+   "del_sistema": false
+  },
+  "CryjQTBRdjA": {
+   "titolo": "Le 20 Città Italiane Spiegate in 14 Minuti",
+   "link": "https://www.youtube.com/watch?v=CryjQTBRdjA",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     118,
+     null,
+     null
+    ]
+   ],
+   "durata": 860,
+   "del_sistema": false
+  },
+  "U011fJfm6HU": {
+   "titolo": "I 10 Paesi Che Amano Di Più l'Italia",
+   "link": "https://www.youtube.com/watch?v=U011fJfm6HU",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     44000,
+     null,
+     null
+    ]
+   ],
+   "durata": 729,
+   "del_sistema": false
+  },
+  "2NYMPp6aI5M": {
+   "titolo": "I 7 Borghi più belli d'Italia",
+   "link": "https://www.youtube.com/watch?v=2NYMPp6aI5M",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     174,
+     null,
+     null
+    ]
+   ],
+   "durata": 849,
+   "del_sistema": false
+  },
+  "FQE0t9NOjuM": {
+   "titolo": "Qual è il Paese migliore d'Europa? La classifica completa",
+   "link": "https://www.youtube.com/watch?v=FQE0t9NOjuM",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     650,
+     null,
+     null
+    ]
+   ],
+   "durata": 1688,
+   "del_sistema": false
+  },
+  "d_zfY_uVvb0": {
+   "titolo": "Le 10 Destinazioni Più Economiche d’Europa - Classifica",
+   "link": "https://www.youtube.com/watch?v=d_zfY_uVvb0",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     357,
+     null,
+     null
+    ]
+   ],
+   "durata": 988,
+   "del_sistema": false
+  },
+  "NKpPqvrH6a4": {
+   "titolo": "Le 10 Città Più Sottovalutate D'europa",
+   "link": "https://www.youtube.com/watch?v=NKpPqvrH6a4",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     404,
+     null,
+     null
+    ]
+   ],
+   "durata": 756,
+   "del_sistema": false
+  },
+  "iIv9Y1BzX34": {
+   "titolo": "I 10 migliori Paesi dove vivere e lavorare",
+   "link": "https://www.youtube.com/watch?v=iIv9Y1BzX34",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     498,
+     null,
+     null
+    ]
+   ],
+   "durata": 2331,
+   "del_sistema": false
+  },
+  "2anfkdiPDi8": {
+   "titolo": "I 15 Paesi Più Belli D'europa - classifica Unesco",
+   "link": "https://www.youtube.com/watch?v=2anfkdiPDi8",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     74000,
+     null,
+     null
+    ]
+   ],
+   "durata": 1792,
+   "del_sistema": false
+  },
+  "u5wrDQVaoKU": {
+   "titolo": "Classifica Dei Paesi Europei - Dalla Più Povera Alla Più Ricca",
+   "link": "https://www.youtube.com/watch?v=u5wrDQVaoKU",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     69000,
+     null,
+     null
+    ]
+   ],
+   "durata": 1695,
+   "del_sistema": false
+  },
+  "eEmAK_S0yLU": {
+   "titolo": "I 7 Paesi con Più Italiani al Mondo",
+   "link": "https://www.youtube.com/watch?v=eEmAK_S0yLU",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     163000,
+     null,
+     null
+    ]
+   ],
+   "durata": 694,
+   "del_sistema": false
+  },
+  "7gXQeRISbTI": {
+   "titolo": "Le 10 Città Più Belle d’Europa",
+   "link": "https://www.youtube.com/watch?v=7gXQeRISbTI",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     27000,
+     null,
+     null
+    ]
+   ],
+   "durata": 706,
+   "del_sistema": false
+  },
+  "ylT_AQDzlY0": {
+   "titolo": "I  Paesi Più Ricchi di riserve d'oro - Classifica",
+   "link": "https://www.youtube.com/watch?v=ylT_AQDzlY0",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     2200,
+     null,
+     null
+    ]
+   ],
+   "durata": 3296,
+   "del_sistema": false
+  },
+  "vVT1U6WJzhM": {
+   "titolo": "I 10 Passaporti Più Potenti al Mondo - Classifica Ufficiali",
+   "link": "https://www.youtube.com/watch?v=vVT1U6WJzhM",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     3500,
+     null,
+     null
+    ]
+   ],
+   "durata": 744,
+   "del_sistema": false
+  },
+  "Ucwq2mPtdMY": {
+   "titolo": "I 25 Paesi Più Ricchi al Mondo - Classifica",
+   "link": "https://www.youtube.com/watch?v=Ucwq2mPtdMY",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     45000,
+     null,
+     null
+    ]
+   ],
+   "durata": 2100,
+   "del_sistema": false
+  },
+  "Vfqhx4MLJoY": {
+   "titolo": "I 7 Paesi che Producono più Ricchezza in Europa? Classifica GDP",
+   "link": "https://www.youtube.com/watch?v=Vfqhx4MLJoY",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     2700,
+     null,
+     null
+    ]
+   ],
+   "durata": 856,
+   "del_sistema": false
+  },
+  "CvsQwJ4BJvQ": {
+   "titolo": "Quali Regioni Generano Più Ricchezza Per Abitante in Europa",
+   "link": "https://www.youtube.com/watch?v=CvsQwJ4BJvQ",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     1100,
+     null,
+     null
+    ]
+   ],
+   "durata": 734,
+   "del_sistema": false
+  },
+  "xfVo5rqIJ48": {
+   "titolo": "I 10 Paesi Più Ricchi d’Europa - Classifica",
+   "link": "https://www.youtube.com/watch?v=xfVo5rqIJ48",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     60000,
+     null,
+     null
+    ]
+   ],
+   "durata": 687,
+   "del_sistema": false
+  },
+  "HRfqYsb3NEg": {
+   "titolo": "Quali Regioni Attirano più Turisti Stranieri?🇮🇹",
+   "link": "https://www.youtube.com/watch?v=HRfqYsb3NEg",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     17000,
+     null,
+     null
+    ]
+   ],
+   "durata": 774,
+   "del_sistema": false
+  },
+  "LM2sfqAk1hM": {
+   "titolo": "Quali Regioni Generano più Ricchezza in Europa? Classifica Ufficiale",
+   "link": "https://www.youtube.com/watch?v=LM2sfqAk1hM",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     27000,
+     null,
+     null
+    ]
+   ],
+   "durata": 520,
+   "del_sistema": false
+  },
+  "4PzSik8yl4Q": {
+   "titolo": "PIL pro capite Delle Regioni Italiane - Classifica Completa",
+   "link": "https://www.youtube.com/watch?v=4PzSik8yl4Q",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     2000,
+     null,
+     null
+    ]
+   ],
+   "durata": 848,
+   "del_sistema": false
+  },
+  "Sxvs57HXY_I": {
+   "titolo": "Classifica: Regioni più Belle da Visitare Quest'Estate",
+   "link": "https://www.youtube.com/watch?v=Sxvs57HXY_I",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     581,
+     null,
+     null
+    ]
+   ],
+   "durata": 848,
+   "del_sistema": false
+  },
+  "MLS2LdrDaDc": {
+   "titolo": "Classifica: Le 10 Città Più Belle da Visitare🇮🇹",
+   "link": "https://www.youtube.com/watch?v=MLS2LdrDaDc",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     8800,
+     null,
+     null
+    ]
+   ],
+   "durata": 959,
+   "del_sistema": false
+  },
+  "A_3v1HsBlJM": {
+   "titolo": "Le 5 Migliori Regioni in cui Vivere Con la Pensione Minima",
+   "link": "https://www.youtube.com/watch?v=A_3v1HsBlJM",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     322,
+     null,
+     null
+    ]
+   ],
+   "durata": 917,
+   "del_sistema": false
+  },
+  "12F9jv6nM6w": {
+   "titolo": "Le 5 Regioni Con la Migliore Cucina in Italia (Classifica Ufficiale)",
+   "link": "https://www.youtube.com/watch?v=12F9jv6nM6w",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     2900,
+     null,
+     null
+    ]
+   ],
+   "durata": 419,
+   "del_sistema": false
+  },
+  "a3p-B1Us0LU": {
+   "titolo": "10 Castelli Medievali Italiani Ancora Abitati",
+   "link": "https://www.youtube.com/watch?v=a3p-B1Us0LU",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     313,
+     null,
+     null
+    ]
+   ],
+   "durata": 1264,
+   "del_sistema": false
+  },
+  "AZzoHfmrLlY": {
+   "titolo": "I luoghi Più Visitati D'italia",
+   "link": "https://www.youtube.com/watch?v=AZzoHfmrLlY",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     1800,
+     null,
+     null
+    ]
+   ],
+   "durata": 795,
+   "del_sistema": false
+  },
+  "gVrReBwXabk": {
+   "titolo": "Luoghi Che Sembrano Usciti Da Un Film Horror in Italia",
+   "link": "https://www.youtube.com/watch?v=gVrReBwXabk",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     192,
+     null,
+     null
+    ]
+   ],
+   "durata": 742,
+   "del_sistema": false
+  },
+  "JIKWiJlawhs": {
+   "titolo": "Qui con la Pensione Minima Vivi da Riccone",
+   "link": "https://www.youtube.com/watch?v=JIKWiJlawhs",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     4800,
+     null,
+     null
+    ]
+   ],
+   "durata": 757,
+   "del_sistema": false
+  },
+  "H48G8omvTC4": {
+   "titolo": "Le 10 Province Più Ricche - Classifica Ufficiale",
+   "link": "https://www.youtube.com/watch?v=H48G8omvTC4",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     8100,
+     null,
+     null
+    ]
+   ],
+   "durata": 767,
+   "del_sistema": false
+  },
+  "lw6zhydH4SY": {
+   "titolo": "Quali Regioni Attraggono Più Turisti?",
+   "link": "https://www.youtube.com/watch?v=lw6zhydH4SY",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     34000,
+     null,
+     null
+    ]
+   ],
+   "durata": 1150,
+   "del_sistema": false
+  },
+  "aOhYi-DnP3g": {
+   "titolo": "Dalla Più Povera alla Più Ricca - Classifica Regioni d'Italia",
+   "link": "https://www.youtube.com/watch?v=aOhYi-DnP3g",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     18000,
+     null,
+     null
+    ]
+   ],
+   "durata": 974,
+   "del_sistema": false
+  },
+  "I51TGIOdSJw": {
+   "titolo": "Dall'Ultima Alla Prima- Classifica completa",
+   "link": "https://www.youtube.com/watch?v=I51TGIOdSJw",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     8200,
+     null,
+     null
+    ]
+   ],
+   "durata": 1193,
+   "del_sistema": false
+  },
+  "BEBmIcg0BjY": {
+   "titolo": "Vivere nel 1980 Era Davvero Meglio? Il Confronto con il 2026",
+   "link": "https://www.youtube.com/watch?v=BEBmIcg0BjY",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     266,
+     null,
+     null
+    ]
+   ],
+   "durata": 810,
+   "del_sistema": false
+  },
+  "iS5GrcIpPwM": {
+   "titolo": "6 Città Con Gli Affitti Più Bassi d'Italia(Perché Nessuno Vuole Viverci)",
+   "link": "https://www.youtube.com/watch?v=iS5GrcIpPwM",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     8700,
+     null,
+     null
+    ]
+   ],
+   "durata": 805,
+   "del_sistema": false
+  },
+  "JuacqN0-AT4": {
+   "titolo": "Qui la Pensione Basta Per Comprare Casa Vista Mare",
+   "link": "https://www.youtube.com/watch?v=JuacqN0-AT4",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     3800,
+     null,
+     null
+    ]
+   ],
+   "durata": 802,
+   "del_sistema": false
+  },
+  "EwbETbr3_Wo": {
+   "titolo": "Bastano 600€ al mese per vivere in questi borghi di mare in Italia...",
+   "link": "https://www.youtube.com/watch?v=EwbETbr3_Wo",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     6200,
+     null,
+     null
+    ]
+   ],
+   "durata": 689,
+   "del_sistema": false
+  },
+  "UX-fbiHYvOc": {
+   "titolo": "5 Città di Mare Italiane Rimaste Fermi agli Anni ’60",
+   "link": "https://www.youtube.com/watch?v=UX-fbiHYvOc",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     18000,
+     null,
+     null
+    ]
+   ],
+   "durata": 710,
+   "del_sistema": false
+  },
+  "AA5OjEZgT4A": {
+   "titolo": "Le 5 Località di Mare più Economiche d'Italia per le Vacanze 2026",
+   "link": "https://www.youtube.com/watch?v=AA5OjEZgT4A",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     9300,
+     null,
+     null
+    ]
+   ],
+   "durata": 702,
+   "del_sistema": false
+  },
+  "CzELsQu_kNk": {
+   "titolo": "Ho Trovati le Città Più Isolati d’Italia (Dove la Gente Vive Ancora)",
+   "link": "https://www.youtube.com/watch?v=CzELsQu_kNk",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     428,
+     null,
+     null
+    ]
+   ],
+   "durata": 662,
+   "del_sistema": false
+  },
+  "1AMdSPhjREk": {
+   "titolo": "Le 7 Città di MARE più Economiche d’Italia Dove la Vita Costa ancora Poco",
+   "link": "https://www.youtube.com/watch?v=1AMdSPhjREk",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     2600,
+     null,
+     null
+    ]
+   ],
+   "durata": 680,
+   "del_sistema": false
+  },
+  "cgZPZwomeTc": {
+   "titolo": "10 Paradisi Segreti Dove una Casa Costa Meno di un Garage a Milano",
+   "link": "https://www.youtube.com/watch?v=cgZPZwomeTc",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     2500,
+     null,
+     null
+    ]
+   ],
+   "durata": 862,
+   "del_sistema": false
+  },
+  "Zsot_msIrdM": {
+   "titolo": "Dove Vivere in Italia? L'Analisi Definitiva su Costi, Stipendi e Qualità della Vita",
+   "link": "https://www.youtube.com/watch?v=Zsot_msIrdM",
+   "rilevazioni": [
+    [
+     "2026-11-29",
+     363,
+     null,
+     null
+    ]
+   ],
+   "durata": 486,
+   "del_sistema": false
+  }
+ }
+}

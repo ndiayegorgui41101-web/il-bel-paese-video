@@ -3,9 +3,11 @@
 calcola quante volte ogni video supera la mediana del suo canale (outlier score)
 e assegna un formato. I pesi dei formati che funzionano sul NOSTRO canale (archivio) alzano il punteggio.
 Uso: python3 idee.py --archivio archivio.json --out /tmp/idee.json
+Ogni ricerca viene anche salvata in sistema/dati.json (vedi dati.py).
 """
 import argparse, json, re, statistics, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
+import dati
 
 QUERY = ["classifica regioni italiane", "province più ricche d'italia", "città italiane dove vivere",
          "paesi europei qualità della vita", "borghi italiani", "posti abbandonati italia", "isole italiane",
@@ -14,6 +16,8 @@ QUERY = ["classifica regioni italiane", "province più ricche d'italia", "città
          "geografia italia curiosità", "mappe italia",
          "strange borders europe", "why italy is", "geography of italy", "european countries ranked",
          "richest regions europe", "abandoned towns italy", "map explains"]
+NOSTRO = "UCz49zs1kz5Ix1DwytxUmBKA"  # il nostro canale non è un'idea
+MEDIANA_MIN = 1000  # canali troppo piccoli: un video da 20.000 sembra x100 ma è rumore
 CANALI = ["@geopop", "@NovaLectio", "@RealLifeLore", "@Geographics", "@TheGeographyNow", "@WendoverProductions",
           "@JohnnyHarris", "@PolyMatter", "@Atlasprologue"]
 FORMATI = [("Classifica", r"classific|top \d|\d+ (città|regioni|province|paesi|posti|borghi|isole)|ranked|richest|poorest|più |meno "),
@@ -25,9 +29,9 @@ FORMATI = [("Classifica", r"classific|top \d|\d+ (città|regioni|province|paesi|
            ("Vivere / costo della vita", r"vivere|living|costo|cost|pension|stipend|salari|affitt|rent")]
 
 
-def ytdlp(args, timeout=200):
+def _run(args, timeout):
     try:
-        out = subprocess.run(["yt-dlp", "--extractor-args", "youtube:lang=it", *args], capture_output=True, text=True, timeout=timeout).stdout
+        out = subprocess.run(["yt-dlp", *args], capture_output=True, text=True, timeout=timeout).stdout
     except subprocess.TimeoutExpired:
         return []
     rows = []
@@ -36,6 +40,16 @@ def ytdlp(args, timeout=200):
             rows.append(json.loads(l))
         except json.JSONDecodeError:
             pass
+    return rows
+
+
+def ytdlp(args, timeout=200):
+    """Views lette SENZA lingua (in italiano yt-dlp legge "1,2 Mln" come 12 e falsa le mediane),
+    titoli presi dalla versione italiana (senza lingua YouTube li traduce in inglese)."""
+    rows = _run(args, timeout)
+    it = {r.get("id"): r.get("title") for r in _run(["--extractor-args", "youtube:lang=it", *args], timeout)}
+    for r in rows:
+        r["title"] = it.get(r.get("id")) or r.get("title")
     return rows
 
 
@@ -50,10 +64,11 @@ def formato(t):
 def canale(url, n=30):
     vids = [v for v in ytdlp(["--flat-playlist", "-j", "--playlist-end", str(n), url]) if v.get("view_count")
             and (v.get("duration") or 0) >= 240]
-    if len(vids) < 5:
+    if len(vids) < 5 or NOSTRO in url:
         return []
     med = statistics.median(v["view_count"] for v in vids)
-    return [{"canale": v.get("channel") or v.get("uploader") or url, "titolo": v.get("title"), "views": v["view_count"],
+    nome = vids[0].get("playlist_channel") or vids[0].get("playlist_uploader") or url.split("/")[-2]
+    return [{"canale": v.get("channel") or v.get("uploader") or nome, "titolo": v.get("title"), "views": v["view_count"],
              "mediana": int(med), "score": round(v["view_count"] / max(med, 1), 1), "durata": v.get("duration"),
              "link": f"https://www.youtube.com/watch?v={v.get('id')}"} for v in vids]
 
@@ -76,10 +91,12 @@ def main():
         rows = [r for res in ex.map(canale, sorted(urls)) for r in res]
     for r in rows:
         r["formato"] = formato(r["titolo"])
-        r["punteggio"] = round(r["score"] * pesi.get(r["formato"], 1.0), 2)
-    hits = sorted((r for r in rows if r["score"] >= 2 and r["views"] >= 20000 and r["link"] not in usati),
+        r["punteggio"] = round(r["score"] * pesi.get(r["formato"], 0.3 if r["formato"] == "Altro" else 1.0), 2)  # fuori nicchia in basso
+    rows = list({r["link"]: r for r in rows}.values())  # stesso canale trovato con due indirizzi -> un video solo
+    hits = sorted((r for r in rows if r["score"] >= 2 and r["views"] >= 20000 and r["mediana"] >= MEDIANA_MIN and r["link"] not in usati),
                   key=lambda r: r["punteggio"], reverse=True)
     json.dump(hits[:150], open(a.out, "w"), ensure_ascii=False, indent=1)
+    dati.registra_ricerca(len(urls), len(rows), hits)  # memoria permanente delle ricerche (sistema/dati.json)
     print(f"{len(urls)} canali, {len(rows)} video, {len(hits)} outlier -> {a.out}")
 
 

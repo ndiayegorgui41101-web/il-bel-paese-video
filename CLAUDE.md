@@ -33,6 +33,7 @@ Strumenti: `foto_commons.py "query" cartella N` (foto + crediti + griglia.jpg nu
 
 ## La memoria
 - `sistema/archivio.json`: storico_canale (tutti i video del canale), video_pubblicati (i video preparati dal sistema: Khadim li pubblica; statistiche.py li ritrova per titolo, con views 1g/3g/7g/30g, formato, leva del titolo, esperimento), idee_usate, esperimenti, cosa_funziona.pesi_formati.
+- `sistema/dati.json` (Khadim: "un file con i dati delle ricerche video e dei nostri video"): dati grezzi che si accumulano e non si cancellano. `ricerche` (ogni ricerca di idee.py: canali, video analizzati, i 100 migliori outlier), `video_nicchia` (ogni outlier con le views nel tempo), `nostri_video` (ogni video del canale con views giorno per giorno, data di pubblicazione e like dal feed RSS). Lo scrivono idee.py e statistiche.py; `python3 sistema/dati.py riepilogo` per leggerlo, `python3 sistema/dati.py csv cartella` per Excel/Fogli. Usalo per scegliere le idee (un outlier che continua a crescere vale più di uno fermo) e per valutare gli esperimenti.
 - `sistema/regole_apprese.md`: le regole imparate. Seguile; aggiornale con data e prova.
 - Le correzioni di Khadim sono regole confermate: scrivile subito in regole_apprese.md.
 

@@ -10,13 +10,13 @@ SETUP
 - Voce: chiave Lumenon SOLO nella variabile d'ambiente LUMENON_API_KEY (mai in file, commit o messaggi). Se manca o risponde 401, prepara copione, storyboard e anteprime senza voce e chiedi a Khadim di controllare la variabile. Crediti: GET https://lumenon.ai/api/v1/labs/credits (Authorization Bearer, User-Agent barbara/1.0); somma solo quelli non scaduti; sotto 25.000 avvisa; se non bastano, fermati e avvisa.
 
 PASSO 0 — IMPARA DAI RISULTATI
-a) python3 sistema/statistiche.py sistema/archivio.json.
+a) python3 sistema/statistiche.py sistema/archivio.json (aggiorna anche sistema/dati.json con la storia giornaliera dei nostri video); python3 sistema/dati.py riepilogo.
 b) Valuta gli esperimenti arrivati a 7 giorni (views 7g contro la mediana dei nostri video dello stesso formato) e scrivi l'esito in archivio.json → esperimenti.
 c) Aggiorna sistema/regole_apprese.md con data e prova (confermata solo con almeno 3 video a favore; correggi le regole smentite dai dati). Leggi i commenti degli ultimi video (yt-dlp --write-comments --skip-download, massimo 100 per video): le domande degli spettatori sono idee di prima scelta. Se un video preparato non risulta pubblicato, annotalo.
 d) Il lunedì: breve resoconto settimanale per Khadim (cosa ha funzionato, cosa no, cosa cambia).
 
 PASSO 1 — ARGOMENTO
-python3 sistema/idee.py --archivio sistema/archivio.json --out /tmp/idee.json e una WebSearch su dati italiani appena usciti con un angolo da mappa/classifica. UN argomento nella nicchia "geografia e classifiche" che non ripete storico_canale o video_pubblicati, con dati verificabili, che si racconta bene con mappe e foto. Privilegia i formati con peso alto e le regole apprese; circa un video su cinque esplora un formato nuovo. Segna in idee_usate i link d'ispirazione. Mai copiare.
+python3 sistema/idee.py --archivio sistema/archivio.json --out /tmp/idee.json (la ricerca resta salvata in sistema/dati.json: confronta con le ricerche dei giorni prima e preferisci gli outlier che continuano a crescere) e una WebSearch su dati italiani appena usciti con un angolo da mappa/classifica. UN argomento nella nicchia "geografia e classifiche" che non ripete storico_canale o video_pubblicati, con dati verificabili, che si racconta bene con mappe e foto. Privilegia i formati con peso alto e le regole apprese; circa un video su cinque esplora un formato nuovo. Segna in idee_usate i link d'ispirazione. Mai copiare.
 ESPERIMENTO: una sola variabile rispetto alla scelta di base (leva del titolo, intro, durata, numero di posizioni, quantità di foto), con ipotesi, in esperimenti.
 
 PASSO 2 — RICERCA E COPIONE
@@ -34,7 +34,7 @@ Skill titolo-per-video se disponibile. 3 titoli con leve diverse (40–70 caratt
 MINIATURE: python3 sistema/miniatura.py lavoro/AAAA-MM-GG/AAAA-MM-GG_lungo.mp4 lavoro/AAAA-MM-GG/miniature --testo "<2-3 parole>" --sopra "<parola piccola>" --t <sec mappa satellitare> --t <sec mappa con colori> --foto <foto più bella, file originale senza cartellino>. Testo diverso dal titolo (solo la parola chiave può ripetersi). Guarda le 3 miniature con Read prima di consegnarle; A = la più forte secondo le regole apprese.
 
 PASSO 6 — CONSEGNA
-a) Aggiorna archivio.json (video_pubblicati: data, formato, argomento, titolo scelto e scartati, leva, esperimento, durata) e regole_apprese.md; commit (Co-Authored-By: Claude) e push su main. Mai commit di video, audio o lavoro/.
+a) Aggiorna archivio.json (video_pubblicati: data, formato, argomento, titolo scelto e scartati, leva, esperimento, durata) e regole_apprese.md; commit (Co-Authored-By: Claude) di archivio.json, dati.json e regole_apprese.md e push su main. Mai commit di video, audio o lavoro/.
 b) CARTELLA DI CONSEGNA (regola di Khadim): consegna/AAAA-MM-GG_<argomento-breve>/ con dentro
    - video.mp4
    - miniatura_A.jpg, miniatura_B.jpg, miniatura_C.jpg
