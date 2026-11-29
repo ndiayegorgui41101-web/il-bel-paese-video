@@ -13,12 +13,14 @@ Non si toccano mai le regole fisse di CLAUDE.md (fatti verificati, niente numeri
 - [confermata - Khadim 29/11] Consegna in una cartella per video: video.mp4, 3 miniature (A/B/C), titoli.txt (3 titoli, il primo consigliato), descrizione.txt, tag.txt. Khadim pubblica da solo.
 - [confermata - Khadim 29/11] Intro di 30–45 secondi, poi si parte subito con la classifica. Niente sezioni di spiegazione del metodo ("come si misura"): se serve una precisazione sulla fonte, una frase sola dentro l'intro.
 - [confermata - Khadim 29/11] Le classifiche "di soldi" si fanno in cifra (euro), non in percentuale; la percentuale può comparire come dettaglio o nel finale.
+- [confermata - Khadim 29/11] Foto vere in TUTTE le sezioni (anche nelle posizioni veloci: almeno una foto per posizione).
+- [confermata - Khadim 29/11] Video lungo: almeno 10 minuti. Per stimare la durata: Tiziana legge circa 143 parole al minuto (misurato sul video delle tasse, 29/11), quindi servono almeno 1.450 parole di voce; ogni parola in più deve avere una fonte.
 - [ipotesi - storico 29/11] Nello storico del canale i video più visti sono classifiche di ricchezza (province, comuni) e "fatti sull'Italia": da verificare con i nostri dati.
 
 ## Esperimenti in corso
 (un esperimento per video: una sola variabile cambiata rispetto alla scelta di base; esito a 7 giorni rispetto alla mediana dei nostri video dello stesso formato)
 
-- [esperimento - Khadim 29/11] Ritmo "loading bar": le prime posizioni velocissime (10–15 s), poi ogni posizione dura di più fino al podio (Italia/primo posto 45–60 s). Ipotesi: lo spettatore sente che il video corre e resta fino in fondo. Misura: retention e views a 7 giorni contro la mediana delle nostre classifiche. Primo video: "IVA mancante in Europa" (copione 29/11).
+- [esperimento - Khadim 29/11] Ritmo "loading bar": le prime posizioni velocissime (circa 20 s), poi ogni posizione dura di più fino al podio (secondo e primo posto quasi 2 minuti ciascuno). Ipotesi: lo spettatore sente che il video corre e resta fino in fondo. Misura: retention e views a 7 giorni contro la mediana delle nostre classifiche. Primo video: "IVA mancante in Europa" (copione 29/11).
 
 ## Registro dei miglioramenti al codice
 - 29/11/2026: prima versione (geo_video.py: satellite/stradale/antica/foto, capitoli, effetti sonori sintetizzati, musica leggera; voce.py per scena; foto_commons.py; idee.py; statistiche.py).
