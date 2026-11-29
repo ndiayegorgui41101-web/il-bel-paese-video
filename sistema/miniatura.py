@@ -120,15 +120,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("video", help="mp4 del video, oppure un'immagine")
     ap.add_argument("out")
-    ap.add_argument("--testo", required=True, help="2-3 parole, diverse dal titolo")
+    ap.add_argument("--testo", required=True, help="2-4 parole, diverse dal titolo")
     ap.add_argument("--sopra", default="", help="parola piccola sopra/sotto (es. ITALIA)")
     ap.add_argument("--foto", help="foto originale (senza cartellino) per la variante C")
     ap.add_argument("--fuoco", help="x,y (0-1) del soggetto nei fotogrammi di A e B, es. 0.5,0.45 per l'Italia al centro")
     ap.add_argument("--zoom", type=float, default=1.6, help="ingrandimento quando si usa --fuoco")
     ap.add_argument("--t", type=float, action="append", help="secondi dei 3 fotogrammi (A, B, C)")
     a = ap.parse_args()
-    if len(a.testo.split()) > 3:
-        raise SystemExit("Testo troppo lungo: massimo 3 parole")
+    if len(a.testo.split()) > 4:
+        raise SystemExit("Testo troppo lungo: massimo 4 parole")
     os.makedirs(a.out, exist_ok=True)
     d = 0 if a.video.lower().endswith((".png", ".jpg", ".jpeg", ".webp")) else durata(a.video)
     ts = (a.t or []) + [d * x for x in (0.12, 0.45, 0.7)]

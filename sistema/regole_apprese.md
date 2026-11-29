@@ -20,6 +20,7 @@ Non si toccano mai le regole fisse di CLAUDE.md (fatti verificati, niente numeri
 - [confermata - Khadim 29/11] Nelle foto usare zoom in o zoom out (motion "in"/"out"), non lo scorrimento laterale (left/right).
 - [confermata - Khadim 29/11] Se si trovano video panoramici belli (B-roll di città e paesaggi, licenza commerciale), meglio ancora delle foto. DA FARE: aggiungere a geo_video.py uno stile di scena "video" (clip mp4/webm tagliata sulla durata della frase, cartellino col nome, crediti in descrizione) e cercare clip su Wikimedia Commons (video CC) o Pixabay/Coverr (servono le chiavi API, da chiedere a Khadim).
 - [confermata - Khadim 29/11] Miniatura: la mappa con i Paesi (o le regioni) citati nel video, metà in blu e metà in rosso (50-50); l'Italia sempre in blu. Come si fa: uno storyboard di una scena satellite con i fills (alpha 0.75), --preview per il fotogramma, poi miniatura.py sull'immagine con --fuoco per spostare la mappa a destra (esempio: lavoro del 29/11, video IVA).
+- [confermata - Khadim 29/11] Testo della miniatura: una sola frase-domanda grande (es. "CHI EVADE PIÙ TASSE?", fino a 4 parole), senza la scritta piccola sopra/sotto (--sopra vuoto).
 - [ipotesi - storico 29/11] Nello storico del canale i video più visti sono classifiche di ricchezza (province, comuni) e "fatti sull'Italia": da verificare con i nostri dati.
 
 ## Esperimenti in corso
