@@ -11,10 +11,14 @@ Non si toccano mai le regole fisse di CLAUDE.md (fatti verificati, niente numeri
 - [confermata - Khadim] Niente numeri indice (tipo "238 con media 100"): posizioni relative a parole. Numeri e anni scritti in lettere nel testo per la voce.
 - [confermata - Khadim] Gli iscritti amano l'Italia: anche sui temi esteri il titolo coinvolge l'Italia o gli italiani.
 - [confermata - Khadim 29/11] Consegna in una cartella per video: video.mp4, 3 miniature (A/B/C), titoli.txt (3 titoli, il primo consigliato), descrizione.txt, tag.txt. Khadim pubblica da solo.
+- [confermata - Khadim 29/11] Intro di 30–45 secondi, poi si parte subito con la classifica. Niente sezioni di spiegazione del metodo ("come si misura"): se serve una precisazione sulla fonte, una frase sola dentro l'intro.
+- [confermata - Khadim 29/11] Le classifiche "di soldi" si fanno in cifra (euro), non in percentuale; la percentuale può comparire come dettaglio o nel finale.
 - [ipotesi - storico 29/11] Nello storico del canale i video più visti sono classifiche di ricchezza (province, comuni) e "fatti sull'Italia": da verificare con i nostri dati.
 
 ## Esperimenti in corso
 (un esperimento per video: una sola variabile cambiata rispetto alla scelta di base; esito a 7 giorni rispetto alla mediana dei nostri video dello stesso formato)
+
+- [esperimento - Khadim 29/11] Ritmo "loading bar": le prime posizioni velocissime (10–15 s), poi ogni posizione dura di più fino al podio (Italia/primo posto 45–60 s). Ipotesi: lo spettatore sente che il video corre e resta fino in fondo. Misura: retention e views a 7 giorni contro la mediana delle nostre classifiche. Primo video: "IVA mancante in Europa" (copione 29/11).
 
 ## Registro dei miglioramenti al codice
 - 29/11/2026: prima versione (geo_video.py: satellite/stradale/antica/foto, capitoli, effetti sonori sintetizzati, musica leggera; voce.py per scena; foto_commons.py; idee.py; statistiche.py).
