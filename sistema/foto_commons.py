@@ -19,10 +19,48 @@ def get(url, raw=False):
             r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60).read()
             return r if raw else json.loads(r)
         except urllib.error.HTTPError as e:
+            if e.code == 429 and "api.php" in url:
+                raise RuntimeError(url)  # API limitata: si passa subito alla ricerca HTML
             time.sleep((20 if e.code == 429 else 3) * (k + 1))  # 429 = troppe richieste: aspetta di più
         except Exception:
             time.sleep(3 * (k + 1))
     raise RuntimeError(url)
+
+
+def pagine_html(q, n=12):
+    """Riserva quando l'API di Commons risponde 429 (indirizzi cloud condivisi): cerca dalla pagina HTML
+    e legge licenza, autore e dimensioni dalla scheda di ogni file. Restituisce pagine nel formato dell'API."""
+    s = get("https://commons.wikimedia.org/w/index.php?title=Special:MediaSearch&type=image&search="
+            + urllib.parse.quote(q + " filetype:bitmap"), raw=True).decode("utf-8", "replace")
+    nomi = []
+    for f in re.findall(r'File:([^"<>?#]+\.(?:jpg|jpeg|JPG|JPEG))', s):
+        f = urllib.parse.unquote(f).replace(" ", "_")
+        if f not in nomi:
+            nomi.append(f)
+    pagine = []
+    for i, f in enumerate(nomi[:n]):
+        url = "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(f)
+        try:
+            h = get(url, raw=True).decode("utf-8", "replace")
+        except RuntimeError:
+            continue
+        time.sleep(1)
+        orig = re.search(r'class="fullImageLink"[^>]*><a href="([^"?]+)', h)
+        dim = re.search(r"\((\d[\d,]*) × (\d[\d,]*) pixels, file size", h)
+        lic = re.search(r'class="licensetpl(?:&#95;|_)short"[^>]*>([^<]+)<', h)
+        aut = re.search(r'id="fileinfotpl(?:&#95;|_)aut"[^>]*>.*?</td>\s*<td[^>]*>(.*?)</td>', h, re.S)
+        perm = re.search(r'id="fileinfotpl(?:&#95;|_)perm"[^>]*>.*?</td>\s*<td[^>]*>(.*?)</td>', h, re.S)
+        if not (orig and dim and lic and aut):
+            continue  # senza autore non possiamo dare i crediti
+        if perm and re.search(r"social media|not in the public domain|send me a|contact me", clean(perm.group(1)), re.I):
+            continue  # condizioni extra dell'autore
+        w, hh = int(dim.group(1).replace(",", "")), int(dim.group(2).replace(",", ""))
+        o = orig.group(1)
+        thumb = o if w <= 1920 else o.replace("/wikipedia/commons/", "/wikipedia/commons/thumb/") + "/1920px-" + o.rsplit("/", 1)[1]
+        pagine.append({"title": "File:" + f, "index": i, "imageinfo": [{
+            "mime": "image/jpeg", "width": w, "height": hh, "thumburl": thumb, "descriptionurl": url,
+            "extmetadata": {"LicenseShortName": {"value": lic.group(1)}, "Artist": {"value": aut.group(1) if aut else ""}}}]})
+    return pagine
 
 
 def clean(s):
@@ -34,7 +72,11 @@ def main(q, out, mx=12):
     api = ("https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrlimit=40"
            "&prop=imageinfo&iiprop=url|size|extmetadata|mime&iiurlwidth=1920&format=json&gsrsearch="
            + urllib.parse.quote(q + " filetype:bitmap"))
-    pages = sorted(get(api).get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
+    try:
+        pages = sorted(get(api).get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
+    except RuntimeError:
+        print("API di Commons non disponibile (429): uso la ricerca dalla pagina HTML", flush=True)
+        pages = pagine_html(q)
     cred = json.load(open(os.path.join(out, "crediti.json"))) if os.path.exists(os.path.join(out, "crediti.json")) else []
     n = len(cred)
     for p in pages:
