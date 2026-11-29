@@ -20,8 +20,18 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "data")
 TILES = os.path.join(HERE, "..", ".cache", "tiles")
 GF = "/usr/share/fonts/truetype/google-fonts"
-F_LABEL = f"{GF}/Poppins-Bold.ttf"
-F_YEAR = f"{GF}/ofl/crimsontext/CrimsonText-Bold.ttf"
+FONTS_LOCAL = os.path.join(HERE, "..", ".cache", "fonts")  # scaricati da setup.sh
+
+
+def _font_path(*cands):
+    for c in cands:
+        if os.path.exists(c):
+            return c
+    raise SystemExit(f"Manca il font {os.path.basename(cands[0])}: lancia bash sistema/setup.sh")
+
+
+F_LABEL = _font_path(f"{GF}/Poppins-Bold.ttf", f"{GF}/ofl/poppins/Poppins-Bold.ttf", f"{FONTS_LOCAL}/Poppins-Bold.ttf")
+F_YEAR = _font_path(f"{GF}/ofl/crimsontext/CrimsonText-Bold.ttf", f"{FONTS_LOCAL}/CrimsonText-Bold.ttf")
 F_EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 UA = "IlBelPaeseShorts/1.0 (map shorts renderer)"
 

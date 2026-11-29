@@ -13,5 +13,10 @@ get admin1.geojson    $NE/ne_10m_admin_1_states_provinces.geojson
 get regioni.geojson   $OP/limits_IT_regions.geojson
 get province.geojson  $OP/limits_IT_provinces.geojson
 get comuni.geojson    $OP/limits_IT_municipalities.geojson
+# caratteri del motore (Google Fonts, licenza OFL)
+mkdir -p ../.cache/fonts
+GFR=https://raw.githubusercontent.com/google/fonts/main/ofl
+get ../.cache/fonts/Poppins-Bold.ttf     $GFR/poppins/Poppins-Bold.ttf
+get ../.cache/fonts/CrimsonText-Bold.ttf $GFR/crimsontext/CrimsonText-Bold.ttf
 command -v ffmpeg >/dev/null || echo "ATTENZIONE: manca ffmpeg"
 echo "setup ok"
