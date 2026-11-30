@@ -111,7 +111,7 @@ def quando(testo, parola):
 FOTO = {
     "APPENA FUORI DALLA TOP TEN": [("reggioemilia", "01", "Reggio Emilia"), ("bergamo", "01", "Bergamo, Città Alta")],
     "Verona": [("arena", "04", "Verona, Arena", "Arena"), ("verona", "01", "Verona, piazza delle Erbe"), ("arena", "06", "Arena di Verona")],
-    "Monza e della Brianza": [("villareale", "06", "Monza, Villa Reale", "Villa Reale"), ("monza", "04", "Duomo di Monza")],
+    "Monza e della Brianza": [("villareale", "06", "Monza, Villa Reale", "Villa Reale"), ("monza", "04", "Duomo di Monza", "Corona")],
     "Parma": [("parma", "03", "Parma, Duomo e Battistero"), ("parma", "01", "Battistero di Parma", "Battistero")],
     "Firenze": [("firenze", "01", "Firenze"), ("pontevecchio", "01", "Ponte Vecchio"), ("pontevecchio", "04", "Firenze, l'Arno")],
     "Rimini": [("tiberio", "01", "Rimini, Ponte di Tiberio"), ("rimini", "01", "Rimini"), ("tiberio", "05", "Ponte di Tiberio")],
@@ -127,8 +127,8 @@ FOTO = {
 }
 # scene da forzare su mappa o su foto (parole della frase)
 MAPPA = ["Tredicesima Pordenone", "Il Veneto, con Padova", "L'ultima, per i reati", "Con Trento, quinta", "La prima provincia del Sud",
-         "Bari è sessantottesima", "Parma è la prima delle tre", "Scrivilo nei commenti", "E le 21 province"]
-FOTO_SI = ["Dal 1982", "Battistero", "E il salto più grande"]
+         "Bari è sessantottesima", "Parma è la prima delle tre", "Un anno fa era quinta", "Scrivilo nei commenti", "E le 21 province"]
+FOTO_SI = ["Dal 1982", "Battistero", "E il salto più grande", "Corona Ferrea"]
 ETI = {}  # scena (numero 1-based) -> etichette scritte a mano, da etichette.json
 
 

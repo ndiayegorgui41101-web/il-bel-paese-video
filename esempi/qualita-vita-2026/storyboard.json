@@ -1265,15 +1265,30 @@
   {
    "text": "Un anno fa era quinta: è la provincia della top ten che perde più posizioni, quattro in un anno.",
    "tts": "Un anno fa era quinta: è la provincia della top ten che perde più posizioni, quattro in un anno.",
-   "style": "photo",
-   "photo": "foto/villareale/06.jpg",
-   "focus": [
-    0.5,
-    0.5
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.278,
+     45.639,
+     9.6
+    ],
+    [
+     0.1,
+     9.198,
+     45.639,
+     9.85,
+     1.4
+    ]
    ],
-   "motion": "in",
-   "credit": "Foto: Monica Rondoni / Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:LE_FONTANE_ALL%27INGRESSO_DELLA_VILLA_REALE_DI_MONZA.jpg)",
-   "tag": "Monza, Villa Reale"
+   "fills": [
+    {
+     "geom": "p_monza",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ]
   },
   {
    "text": "Ma nel portafoglio va bene: nell'ambito reddito e ricchezza è quarta in Italia. E per l'ambiente è settima.",
@@ -1282,9 +1297,9 @@
    "camera": [
     [
      0,
-     9.278,
+     9.198,
      45.639,
-     9.6
+     9.85
     ],
     [
      0.1,
@@ -1320,14 +1335,14 @@
    "text": "A Monza c'è la Villa Reale. E nel suo parco, dal 1922, c'è l'Autodromo nazionale: quello del Gran Premio d'Italia di Formula uno.",
    "tts": "A Monza c'è la Villa Reale. E nel suo parco, dal millenovecentoventidue, c'è l'Autodromo nazionale: quello del Gran Premio d'Italia di Formula uno.",
    "style": "photo",
-   "photo": "foto/monza/04.jpg",
+   "photo": "foto/villareale/06.jpg",
    "focus": [
     0.5,
     0.5
    ],
    "motion": "in",
-   "credit": "Foto: Carlo Dell'Orto / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Duomo_%28Monza%29_-_Interior_52.jpg)",
-   "tag": "Duomo di Monza",
+   "credit": "Foto: Monica Rondoni / Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:LE_FONTANE_ALL%27INGRESSO_DELLA_VILLA_REALE_DI_MONZA.jpg)",
+   "tag": "Monza, Villa Reale",
    "labels": [
     {
      "at": 0.8,
@@ -1352,30 +1367,15 @@
   {
    "text": "E nel Duomo di Monza si conserva la Corona Ferrea, usata per l'incoronazione di alcuni re d'Italia.",
    "tts": "E nel Duomo di Monza si conserva la Corona Ferrea, usata per l'incoronazione di alcuni re d'Italia.",
-   "style": "satellite",
-   "camera": [
-    [
-     0,
-     9.398,
-     45.689,
-     10.1
-    ],
-    [
-     0.1,
-     9.198,
-     45.689,
-     9.85,
-     1.4
-    ]
+   "style": "photo",
+   "photo": "foto/monza/04.jpg",
+   "focus": [
+    0.5,
+    0.5
    ],
-   "fills": [
-    {
-     "geom": "p_monza",
-     "color": "blue",
-     "at": 0,
-     "alpha": 0.5
-    }
-   ]
+   "motion": "out",
+   "credit": "Foto: Carlo Dell'Orto / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Duomo_%28Monza%29_-_Interior_52.jpg)",
+   "tag": "Duomo di Monza"
   },
   {
    "text": "Scendendo verso il Po, ottavo posto: Parma. Guadagna una posizione rispetto all'anno scorso.",
@@ -1386,9 +1386,9 @@
    "camera": [
     [
      0,
-     9.198,
+     9.398,
      45.689,
-     9.85
+     10.1
     ],
     [
      0.1,
