@@ -220,7 +220,8 @@ def timeline(sb, adir):
         if p and os.path.exists(p):
             sc["audio"] = p; sc["dur"] = audio_dur(p) + sb.get("gap", 0.05)
         else:
-            sc["audio"] = None; sc["dur"] = len(sc["text"].split()) / 2.9 + 0.2
+            # senza voce: stima con la velocità di Tiziana (circa 143 parole al minuto, misurata il 29/11)
+            sc["audio"] = None; sc["dur"] = len(sc.get("tts", sc["text"]).split()) / (143 / 60) + sb.get("gap", 0.05)
         sc["start"] = t; t += sc["dur"]
     return t + sb.get("tail", 0.6)
 

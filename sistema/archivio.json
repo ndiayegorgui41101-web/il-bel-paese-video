@@ -22,13 +22,13 @@
   {
    "titolo": "I 15 comuni più ricchi d’Italia (il primo è un paesino)",
    "link": "https://www.youtube.com/watch?v=3GYvrd51y4g",
-   "views": 166,
+   "views": 179,
    "durata": 688
   },
   {
    "titolo": "Le 15 Province Più Ricche D'Italia",
    "link": "https://www.youtube.com/watch?v=H4Yl7lhlIDI",
-   "views": 766,
+   "views": 840,
    "durata": 964
   },
   {
@@ -70,7 +70,7 @@
   {
    "titolo": "30 Fatti Incredibili Che Rendono L'Italia Straordinaria 🇮🇹",
    "link": "https://www.youtube.com/watch?v=-dqrwRrD46A",
-   "views": 466,
+   "views": 468,
    "durata": 1059
   },
   {
@@ -142,7 +142,7 @@
   {
    "titolo": "I 7 Paesi con Più Italiani al Mondo",
    "link": "https://www.youtube.com/watch?v=eEmAK_S0yLU",
-   "views": 163000,
+   "views": 164000,
    "durata": 694
   },
   {
@@ -232,7 +232,7 @@
   {
    "titolo": "10 Castelli Medievali Italiani Ancora Abitati",
    "link": "https://www.youtube.com/watch?v=a3p-B1Us0LU",
-   "views": 313,
+   "views": 315,
    "durata": 1264
   },
   {
@@ -374,9 +374,45 @@
    "fonti": [
     "Commissione europea, VAT gap in Europe – Report 2025"
    ]
+  },
+  {
+   "data": "2026-11-30",
+   "formato": "Classifica",
+   "argomento": "Le 10 province dove si vive meglio in Italia (ItaliaOggi / Ital Communications / Sapienza, Qualità della vita 2026, 28ª edizione)",
+   "titolo": "Le 10 Province Dove si Vive Meglio in Italia (Classifica 2026)",
+   "titoli_scartati": [
+    "Milano Perde il Primo Posto: Dove si Vive Meglio in Italia nel 2026",
+    "Si Vive Bene Solo in 60 Province su 107: la Classifica 2026"
+   ],
+   "leva": "parola chiave di ricerca + attualità (classifica uscita il 15/11/2026)",
+   "esperimento": "intro a contrasto: si parte dal fondo (Taranto, Crotone, Foggia) e dall'Italia divisa 60/47",
+   "durata": 612,
+   "durata_nota": "stima a 143 parole/min (1.447 parole): voce non ancora generata",
+   "stato": "copione e storyboard pronti; manca la voce (LUMENON_API_KEY assente nell'ambiente cloud il 30/11)",
+   "fonti": [
+    "ItaliaOggi / Ital Communications con l'Università La Sapienza, Qualità della vita 2026 (qualitadellavita.italiaoggi.it, 15/11/2026)",
+    "Affaritaliani, Open, SiViaggia, Studenti.it, greenMe (15-16/11/2026)",
+    "Wikipedia italiana (luoghi, date, coordinate)"
+   ]
   }
  ],
- "idee_usate": [],
+ "idee_usate": [
+  {
+   "data": "2026-11-30",
+   "link": "https://www.youtube.com/watch?v=oBSQHAoklY0",
+   "nota": "Operazione Casa, '10 città di montagna dove vivere con la pensione minima', 261.000 views, x23,7 la mediana del canale: il tema 'dove vivere in Italia' tira"
+  },
+  {
+   "data": "2026-11-30",
+   "link": "https://www.youtube.com/watch?v=Lv28Q1fY49s",
+   "nota": "Oltre le Città, '10 città costiere italiane più economiche in cui vivere', 86.000 views, x31,9"
+  },
+  {
+   "data": "2026-11-30",
+   "link": "https://qualitadellavita.italiaoggi.it/",
+   "nota": "dati appena usciti (15/11/2026): Qualità della vita 2026 ItaliaOggi"
+  }
+ ],
  "esperimenti": [
   {
    "data": "2026-11-29",
@@ -385,9 +421,23 @@
    "ipotesi": "le prime posizioni veloci fanno sentire il video rapido e la retention resta alta fino al podio",
    "misura": "views 7g vs mediana delle nostre classifiche; retention da YouTube Studio se Khadim la condivide",
    "esito": null
+  },
+  {
+   "data": "2026-11-30",
+   "video": "Le 10 Province Dove si Vive Meglio in Italia (Classifica 2026)",
+   "variabile": "tipo di intro: a contrasto (si parte dall'ultimo posto e dalla mappa divisa, il podio resta nascosto)",
+   "ipotesi": "mostrare subito il fondo della classifica e l'Italia divisa in due crea tensione e aumenta la retention dei primi 30 secondi",
+   "misura": "views 7g vs mediana delle nostre classifiche; retention a 30 s da YouTube Studio se Khadim la condivide",
+   "esito": null
   }
  ],
  "cosa_funziona": {
   "pesi_formati": {}
- }
+ },
+ "note_sistema": [
+  {
+   "data": "2026-11-30",
+   "nota": "I due video preparati il 29/11 (Irpef regioni, IVA in Europa) non risultano ancora sul canale: normale dopo 1 giorno; da ricontrollare."
+  }
+ ]
 }

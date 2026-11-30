@@ -1,0 +1,30 @@
+arena|Arena di Verona
+belluno|Belluno panorama
+bergamo|Bergamo Città Alta
+bologna|Bologna Piazza Maggiore
+bolzano|Piazza Walther Bolzano
+buonconsiglio|Castello del Buonconsiglio Trento
+dolomiti|Dolomiti Alto Adige Odle
+dolomiti2|Sassolungo Val Gardena
+firenze|Firenze Duomo cupola Brunelleschi
+galleria|Galleria Vittorio Emanuele II Milano
+milano|Duomo di Milano
+monza|Monza Duomo
+museoarch|Museo archeologico dell'Alto Adige
+napoli|Napoli panorama Vesuvio
+ortobot|Orto botanico di Padova
+parma|Parma Battistero Duomo
+pontevecchio|Ponte Vecchio Firenze
+portici|Portici di Bologna
+pratovalle|Prato della Valle Padova
+reggioemilia|Reggio Emilia Piazza Prampolini
+rimini|Rimini spiaggia
+rimini2|Rimini Arco d'Augusto
+roma|Roma Colosseo
+scrovegni|Cappella degli Scrovegni
+taranto|Taranto Castello Aragonese
+tiberio|Ponte di Tiberio Rimini
+torino|Torino Mole Antonelliana
+trento|Trento Piazza Duomo
+verona|Verona Piazza delle Erbe
+villareale|Villa Reale Monza

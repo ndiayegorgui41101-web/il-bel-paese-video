@@ -1,0 +1,4086 @@
+{
+ "format": "16:9",
+ "crf": 21,
+ "maxrate": "4500k",
+ "gap": 0.05,
+ "tail": 1.2,
+ "crossfade": 0.4,
+ "fonti": "ItaliaOggi / Ital Communications con l'Università La Sapienza, Qualità della vita 2026 (28ª edizione)",
+ "geoms": {
+  "italy": {
+   "country": "Italy"
+  },
+  "buone": {
+   "province": [
+    "Bolzano/Bozen",
+    "Milano",
+    "Bologna",
+    "Padova",
+    "Trento",
+    "Rimini",
+    "Firenze",
+    "Parma",
+    "Monza e della Brianza",
+    "Verona",
+    "Reggio nell'Emilia",
+    "Forlì-Cesena",
+    "Pordenone",
+    "Bergamo",
+    "Brescia",
+    "Modena",
+    "Ravenna",
+    "Venezia",
+    "Treviso",
+    "Pisa",
+    "Ascoli Piceno",
+    "Siena",
+    "Trieste",
+    "Prato",
+    "Valle d'Aosta/Vallée d'Aoste",
+    "Torino",
+    "Ancona",
+    "Lecco",
+    "Vicenza",
+    "Roma",
+    "Belluno",
+    "Macerata",
+    "Ferrara",
+    "Livorno",
+    "Udine",
+    "Varese",
+    "Arezzo",
+    "Mantova",
+    "Pistoia",
+    "Perugia",
+    "Como",
+    "Pesaro e Urbino",
+    "Cuneo",
+    "Piacenza",
+    "Novara",
+    "Fermo",
+    "Verbano-Cusio-Ossola",
+    "Terni",
+    "Lucca",
+    "Sondrio",
+    "Grosseto",
+    "Genova",
+    "La Spezia",
+    "Gorizia",
+    "Cremona",
+    "Lodi",
+    "Pavia",
+    "Pescara",
+    "Rovigo",
+    "Massa-Carrara"
+   ]
+  },
+  "scarse": {
+   "province": [
+    "L'Aquila",
+    "Savona",
+    "Cagliari",
+    "Biella",
+    "Imperia",
+    "Chieti",
+    "Isernia",
+    "Bari",
+    "Asti",
+    "Vercelli",
+    "Viterbo",
+    "Alessandria",
+    "Avellino",
+    "Salerno",
+    "Matera",
+    "Rieti",
+    "Potenza",
+    "Lecce",
+    "Benevento",
+    "Teramo",
+    "Campobasso",
+    "Ragusa",
+    "Frosinone",
+    "Latina",
+    "Vibo Valentia",
+    "Brindisi",
+    "Nuoro",
+    "Sassari",
+    "Catanzaro",
+    "Cosenza",
+    "Caserta",
+    "Barletta-Andria-Trani",
+    "Messina",
+    "Trapani",
+    "Siracusa",
+    "Oristano",
+    "Napoli",
+    "Catania",
+    "Enna",
+    "Reggio Calabria",
+    "Palermo",
+    "Agrigento",
+    "Caltanissetta",
+    "Foggia",
+    "Crotone",
+    "Taranto",
+    "Gallura Nord-Est Sardegna",
+    "Ogliastra",
+    "Medio Campidano",
+    "Sulcis Iglesiente"
+   ]
+  },
+  "fondo3": {
+   "province": [
+    "Taranto",
+    "Crotone",
+    "Foggia"
+   ]
+  },
+  "nordest": {
+   "region": [
+    "Veneto",
+    "Friuli-Venezia Giulia",
+    "Trentino-Alto Adige/Südtirol",
+    "Emilia-Romagna"
+   ]
+  },
+  "fuori": {
+   "province": [
+    "Reggio nell'Emilia",
+    "Forlì-Cesena",
+    "Pordenone",
+    "Bergamo",
+    "Brescia"
+   ]
+  },
+  "top10": {
+   "province": [
+    "Bolzano/Bozen",
+    "Milano",
+    "Bologna",
+    "Padova",
+    "Trento",
+    "Rimini",
+    "Firenze",
+    "Parma",
+    "Monza e della Brianza",
+    "Verona"
+   ]
+  },
+  "reati_citta": {
+   "province": [
+    "Milano",
+    "Firenze",
+    "Roma",
+    "Bologna"
+   ]
+  },
+  "trieste": {
+   "province": [
+    "Trieste"
+   ]
+  },
+  "belluno": {
+   "province": [
+    "Belluno"
+   ]
+  },
+  "potenza": {
+   "province": [
+    "Potenza"
+   ]
+  },
+  "p_taranto": {
+   "province": [
+    "Taranto"
+   ]
+  },
+  "p_verona": {
+   "province": [
+    "Verona"
+   ]
+  },
+  "p_monza": {
+   "province": [
+    "Monza e della Brianza"
+   ]
+  },
+  "p_parma": {
+   "province": [
+    "Parma"
+   ]
+  },
+  "p_firenze": {
+   "province": [
+    "Firenze"
+   ]
+  },
+  "p_rimini": {
+   "province": [
+    "Rimini"
+   ]
+  },
+  "p_trento": {
+   "province": [
+    "Trento"
+   ]
+  },
+  "p_padova": {
+   "province": [
+    "Padova"
+   ]
+  },
+  "p_bologna": {
+   "province": [
+    "Bologna"
+   ]
+  },
+  "p_milano": {
+   "province": [
+    "Milano"
+   ]
+  },
+  "p_bolzano": {
+   "province": [
+    "Bolzano/Bozen"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "Centosette province.",
+   "tts": "Centosette province.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.6,
+     44.0,
+     3.4
+    ],
+    [
+     0.05,
+     12.6,
+     42.2,
+     5.75,
+     1.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "buone",
+     "color": "blue",
+     "at": 0.6,
+     "alpha": 0.45
+    },
+    {
+     "geom": "scarse",
+     "color": "blue",
+     "at": 0.9,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.5,
+     "text": "107 PROVINCE",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      230
+     ],
+     "size": 78
+    }
+   ],
+   "sfx": [
+    [
+     0.05,
+     "riser",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Nove ambiti, dal lavoro alla salute, dalla sicurezza al tempo libero.",
+   "tts": "Nove ambiti, dal lavoro alla salute, dalla sicurezza al tempo libero.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/pratovalle/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: AnatolyPm / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Prato_della_Valle_in_Padua.JPG)",
+     "tag": "Padova"
+    },
+    {
+     "photo": "foto/tiberio/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Terragio67 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Rimini_-_Ponte_di_Tiberio_e_centro_storico_-_2024-09-28_20-34-19_001.jpg)",
+     "tag": "Rimini"
+    },
+    {
+     "photo": "foto/bologna/05.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Vanni Lazzari / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:FnMBK_Piazza_Maggiore_-_Bologna_-.jpg)",
+     "tag": "Bologna"
+    },
+    {
+     "photo": "foto/arena/04.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Kiban / Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Arena_di_Verona_esterno.jpg)",
+     "tag": "Verona"
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "9 AMBITI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      230
+     ],
+     "size": 78
+    }
+   ],
+   "fills": []
+  },
+  {
+   "text": "Ogni anno ItaliaOggi, insieme all'Università La Sapienza di Roma, mette in fila tutto il nostro Paese: da dove si vive meglio a dove si vive peggio.",
+   "tts": "Ogni anno ItaliaOggi, insieme all'Università La Sapienza di Roma, mette in fila tutto il nostro Paese: da dove si vive meglio a dove si vive peggio.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/firenze/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Petar Milošević / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Florence_Duomo_from_Michelangelo_hill.jpg)",
+     "tag": "Firenze"
+    },
+    {
+     "photo": "foto/trento/06.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Zairon / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Trento_Piazza_del_Duomo_9.jpg)",
+     "tag": "Trento"
+    },
+    {
+     "photo": "foto/parma/03.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Filippo Aneli / Wikimedia Commons, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Piazza_Duomo_Parma_2009-08.jpg)",
+     "tag": "Parma"
+    },
+    {
+     "photo": "foto/reggioemilia/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Giorgio Galeotti from Reggio Emilia, Italia / Wikimedia Commons, CC BY-SA 2.0 (https://commons.wikimedia.org/wiki/File:Piazza_Prampolini_(del_Duomo)_-_Reggio_Emilia,_Italia_-_2_Febbraio_2012.jpg)",
+     "tag": "Reggio Emilia"
+    },
+    {
+     "photo": "foto/bergamo/03.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Ввласенко / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:The_Upper_City_of_Bergamo._View_from_Via_al_Castello._Italy.jpg)",
+     "tag": "Bergamo"
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.6,
+     "text": "QUALITÀ DELLA VITA 2026",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      960,
+      200
+     ],
+     "size": 70
+    }
+   ],
+   "fills": []
+  },
+  {
+   "text": "E quest'anno partiamo dal fondo.",
+   "tts": "E quest'anno partiamo dal fondo.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.6,
+     42.2,
+     5.75
+    ],
+    [
+     0.05,
+     16.3,
+     40.3,
+     6.9,
+     1.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "scarse",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    }
+   ]
+  },
+  {
+   "text": "All'ultimo posto c'è Taranto.",
+   "tts": "All'ultimo posto c'è Taranto.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.3,
+     40.3,
+     6.9
+    ],
+    [
+     0.05,
+     16.5,
+     40.2,
+     7.2,
+     1.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "scarse",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "p_taranto",
+     "color": "red",
+     "at": 1.22,
+     "alpha": 0.7
+    }
+   ],
+   "rings": [
+    {
+     "at": 1.22,
+     "lonlat": [
+      17.2431,
+      40.4711
+     ],
+     "r": 50,
+     "pulse": true
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.22,
+     "text": "107ª TARANTO",
+     "tag": true,
+     "bg": "red",
+     "lonlat": [
+      17.2431,
+      40.4711
+     ],
+     "dy": -70,
+     "size": 50
+    }
+   ],
+   "sfx": [
+    [
+     1.22,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Subito sopra, Crotone e Foggia.",
+   "tts": "Subito sopra, Crotone e Foggia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.5,
+     40.2,
+     7.2
+    ],
+    [
+     0.05,
+     16.3,
+     40.5,
+     7.0,
+     1.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "scarse",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "fondo3",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.7
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "107ª TARANTO",
+     "tag": true,
+     "bg": "red",
+     "lonlat": [
+      17.2431,
+      40.4711
+     ],
+     "dy": -70,
+     "size": 42
+    },
+    {
+     "at": 0.95,
+     "text": "106ª CROTONE",
+     "tag": true,
+     "bg": "red",
+     "lonlat": [
+      17.1167,
+      39.0833
+     ],
+     "dy": -60,
+     "size": 42
+    },
+    {
+     "at": 1.62,
+     "text": "105ª FOGGIA",
+     "tag": true,
+     "bg": "red",
+     "lonlat": [
+      15.5519,
+      41.4585
+     ],
+     "dy": -60,
+     "size": 42
+    }
+   ]
+  },
+  {
+   "text": "Numeri alla mano, solo 60 province su 107 hanno una qualità della vita buona o accettabile.",
+   "tts": "Numeri alla mano, solo sessanta province su centosette hanno una qualità della vita buona o accettabile.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.3,
+     40.5,
+     7.0
+    ],
+    [
+     0.05,
+     12.6,
+     42.2,
+     5.75,
+     1.3
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "buone",
+     "color": "blue",
+     "at": 1.7,
+     "alpha": 0.55
+    },
+    {
+     "geom": "scarse",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.7,
+     "text": "60 SU 107",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      230
+     ],
+     "size": 84
+    },
+    {
+     "at": 5.24,
+     "text": "BUONA O ACCETTABILE",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 52
+    }
+   ]
+  },
+  {
+   "text": "E in cima?",
+   "tts": "E in cima?",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.6,
+     42.2,
+     5.75
+    ],
+    [
+     0.05,
+     11.0,
+     45.6,
+     6.4,
+     1.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "buone",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.4
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "❓",
+     "lonlat": [
+      10.6,
+      46.5
+     ],
+     "size": 130
+    }
+   ],
+   "sfx": [
+    [
+     0.5,
+     "ding",
+     -6
+    ]
+   ]
+  },
+  {
+   "text": "Dopo due anni, c'è un nuovo primo posto.",
+   "tts": "Dopo due anni, c'è un nuovo primo posto.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/milano/04.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Terragio67 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Milano_-_Duomo_di_Milano_-_Monumento_a_Vittorio_Emanuele_II_-_Museo_del_Novecento_-_2023-09-12_18-18-40_001.jpg)",
+     "tag": "Milano"
+    },
+    {
+     "photo": "foto/buonconsiglio/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Jumk18 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Trento_-_Castello_del_Buonconsiglio_-_202209092322.jpg)",
+     "tag": "Trento"
+    },
+    {
+     "photo": "foto/scrovegni/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Andrea Piroddi / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:La_Cappella_degli_Scrovegni.JPG)",
+     "tag": "Padova"
+    },
+    {
+     "photo": "foto/parma/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Palickap / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Parma%2C_battistero_e_Palazzo_Vescovile.jpg)",
+     "tag": "Parma"
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.85,
+     "text": "NUOVO 1° POSTO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      230
+     ],
+     "size": 72
+    }
+   ],
+   "fills": []
+  },
+  {
+   "text": "Oggi vediamo le dieci province dove si vive meglio in Italia, dalla decima alla prima.",
+   "tts": "Oggi vediamo le dieci province dove si vive meglio in Italia, dalla decima alla prima.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.0,
+     45.6,
+     6.4
+    ],
+    [
+     0.05,
+     11.0,
+     45.2,
+     6.7,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "top10",
+     "color": "blue",
+     "at": 0.6,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.17,
+     "text": "TOP 10",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      230
+     ],
+     "size": 96
+    }
+   ],
+   "sfx": [
+    [
+     1.17,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Prima di entrare nella top ten, un'occhiata a chi è rimasto appena fuori. Undicesima Reggio Emilia, dodicesima Forlì-Cesena.",
+   "tts": "Prima di entrare nella top ten, un'occhiata a chi è rimasto appena fuori. Undicesima Reggio Emilia, dodicesima Forlì-Cesena.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.0,
+     45.2,
+     6.7
+    ],
+    [
+     0.1,
+     10.6,
+     45.3,
+     6.9,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "fuori",
+     "color": "red",
+     "at": 0.4,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.18,
+     "text": "11ª REGGIO EMILIA",
+     "lonlat": [
+      10.594,
+      44.608
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 40,
+     "dy": 0,
+     "dx": 0
+    },
+    {
+     "at": 6.76,
+     "text": "12ª FORLÌ-CESENA",
+     "lonlat": [
+      12.039,
+      44.036
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 40,
+     "dy": 0,
+     "dx": 0
+    }
+   ]
+  },
+  {
+   "text": "Due province emiliano-romagnole, e non saranno le ultime di questa regione. Tredicesima Pordenone, che in un anno guadagna dieci posizioni.",
+   "tts": "Due province emiliano-romagnole, e non saranno le ultime di questa regione. Tredicesima Pordenone, che in un anno guadagna dieci posizioni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.6,
+     45.3,
+     6.9
+    ],
+    [
+     0.1,
+     10.9,
+     45.3,
+     7.0,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "fuori",
+     "color": "red",
+     "at": 0.4,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.31,
+     "text": "13ª PORDENONE",
+     "lonlat": [
+      12.705,
+      46.103
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 40,
+     "dy": 0,
+     "dx": 0
+    }
+   ]
+  },
+  {
+   "text": "E per reati e sicurezza è sesta in Italia. Poi due lombarde: Bergamo, quattordicesima, e Brescia, quindicesima.",
+   "tts": "E per reati e sicurezza è sesta in Italia. Poi due lombarde: Bergamo, quattordicesima, e Brescia, quindicesima.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.9,
+     45.3,
+     7.0
+    ],
+    [
+     0.1,
+     11.2,
+     45.3,
+     7.1000000000000005,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "fuori",
+     "color": "red",
+     "at": 0.4,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.92,
+     "text": "14ª BERGAMO",
+     "lonlat": [
+      9.754,
+      45.756
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 40,
+     "dy": -70,
+     "dx": -60
+    },
+    {
+     "at": 5.72,
+     "text": "15ª BRESCIA",
+     "lonlat": [
+      10.427,
+      45.78
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 40,
+     "dy": 60,
+     "dx": 60
+    }
+   ]
+  },
+  {
+   "text": "Bergamo, per l'ambiente, è terza in Italia.",
+   "tts": "Bergamo, per l'ambiente, è terza in Italia.",
+   "style": "photo",
+   "photo": "foto/reggioemilia/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Giorgio Galeotti from Reggio Emilia, Italia / Wikimedia Commons, CC BY-SA 2.0 (https://commons.wikimedia.org/wiki/File:Piazza_Prampolini_(del_Duomo)_-_Reggio_Emilia,_Italia_-_2_Febbraio_2012.jpg)",
+   "tag": "Reggio Emilia"
+  },
+  {
+   "text": "Decimo posto: Verona. Un anno fa era ottava, quest'anno scende di due posizioni, ma resta tra le prime dieci d'Italia.",
+   "tts": "Decimo posto: Verona. Un anno fa era ottava, quest'anno scende di due posizioni, ma resta tra le prime dieci d'Italia.",
+   "style": "satellite",
+   "chapter": "Posizione 10",
+   "chapter_sub": "Verona",
+   "camera": [
+    [
+     0,
+     11.2,
+     45.3,
+     7.1000000000000005
+    ],
+    [
+     0.1,
+     10.986,
+     45.443,
+     8.6,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_verona",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "VERONA",
+     "lonlat": [
+      10.986,
+      45.443
+     ],
+     "size": 66
+    },
+    {
+     "at": 3.4,
+     "text": "10ª · ERA 8ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      250
+     ],
+     "size": 66
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      10.9928,
+      45.4386
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      10.9928,
+      45.4386
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Verona va forte in due ambiti. Nel sistema salute è quinta in Italia.",
+   "tts": "Verona va forte in due ambiti. Nel sistema salute è quinta in Italia.",
+   "style": "photo",
+   "photo": "foto/arena/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Kiban / Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Arena_di_Verona_esterno.jpg)",
+   "tag": "Verona, Arena",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "SALUTE 5ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E nel turismo, intrattenimento e cultura è quarta. Tra le dieci province di oggi, è quella con il sistema salute migliore.",
+   "tts": "E nel turismo, intrattenimento e cultura è quarta. Tra le dieci province di oggi, è quella con il sistema salute migliore.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.986,
+     45.443,
+     8.6
+    ],
+    [
+     0.1,
+     11.106,
+     45.492999999999995,
+     9.1,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_verona",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "TURISMO 4ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      250
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Del resto, dal 2000 la città è patrimonio dell'umanità Unesco. E nella sua Arena, ogni estate, va in scena la stagione lirica: dal 1913, salvo gli anni delle due guerre mondiali.",
+   "tts": "Del resto, dal duemila la città è patrimonio dell'umanità Unesco. E nella sua Arena, ogni estate, va in scena la stagione lirica: dal millenovecentotredici, salvo gli anni delle due guerre mondiali.",
+   "style": "photo",
+   "photo": "foto/verona/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Didier Descouens / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Piazza_delle_Erbe_-_Palazzo_Maffei_%28Verona%29.jpg)",
+   "tag": "Verona, piazza delle Erbe",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "UNESCO DAL 2000",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E nel mondo, Verona è conosciuta anche per Romeo e Giulietta di Shakespeare.",
+   "tts": "E nel mondo, Verona è conosciuta anche per Romeo e Giulietta di Shakespeare.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.106,
+     45.492999999999995,
+     9.1
+    ],
+    [
+     0.1,
+     10.906,
+     45.492999999999995,
+     8.85,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_verona",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Spostandoci poco più a ovest, appena sopra Milano, al nono posto troviamo Monza e della Brianza.",
+   "tts": "Spostandoci poco più a ovest, appena sopra Milano, al nono posto troviamo Monza e della Brianza.",
+   "style": "satellite",
+   "chapter": "Posizione 9",
+   "chapter_sub": "Monza e Brianza",
+   "camera": [
+    [
+     0,
+     10.906,
+     45.492999999999995,
+     8.85
+    ],
+    [
+     0.1,
+     9.278,
+     45.639,
+     9.6,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_monza",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "MONZA E BRIANZA",
+     "lonlat": [
+      9.278,
+      45.639
+     ],
+     "size": 66
+    },
+    {
+     "at": 3.4,
+     "text": "9ª · ERA 5ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      250
+     ],
+     "size": 66
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      9.2736,
+      45.5836
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      9.2736,
+      45.5836
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Un anno fa era quinta: è la provincia della top ten che perde più posizioni, quattro in un anno.",
+   "tts": "Un anno fa era quinta: è la provincia della top ten che perde più posizioni, quattro in un anno.",
+   "style": "photo",
+   "photo": "foto/villareale/06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Monica Rondoni / Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:LE_FONTANE_ALL%27INGRESSO_DELLA_VILLA_REALE_DI_MONZA.jpg)",
+   "tag": "Monza, Villa Reale"
+  },
+  {
+   "text": "Ma nel portafoglio va bene: nell'ambito reddito e ricchezza è quarta in Italia. E per l'ambiente è settima.",
+   "tts": "Ma nel portafoglio va bene: nell'ambito reddito e ricchezza è quarta in Italia. E per l'ambiente è settima.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.278,
+     45.639,
+     9.6
+    ],
+    [
+     0.1,
+     9.398,
+     45.689,
+     10.1,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_monza",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "REDDITO 4ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      250
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "A Monza c'è la Villa Reale. E nel suo parco, dal 1922, c'è l'Autodromo nazionale: quello del Gran Premio d'Italia di Formula uno.",
+   "tts": "A Monza c'è la Villa Reale. E nel suo parco, dal millenovecentoventidue, c'è l'Autodromo nazionale: quello del Gran Premio d'Italia di Formula uno.",
+   "style": "photo",
+   "photo": "foto/monza/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Carlo Dell'Orto / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Duomo_%28Monza%29_-_Interior_52.jpg)",
+   "tag": "Duomo di Monza",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "AUTODROMO · 1922",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E nel Duomo di Monza si conserva la Corona Ferrea, usata per l'incoronazione di alcuni re d'Italia.",
+   "tts": "E nel Duomo di Monza si conserva la Corona Ferrea, usata per l'incoronazione di alcuni re d'Italia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.398,
+     45.689,
+     10.1
+    ],
+    [
+     0.1,
+     9.198,
+     45.689,
+     9.85,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_monza",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Scendendo verso il Po, ottavo posto: Parma. Guadagna una posizione rispetto all'anno scorso.",
+   "tts": "Scendendo verso il Po, ottavo posto: Parma. Guadagna una posizione rispetto all'anno scorso.",
+   "style": "satellite",
+   "chapter": "Posizione 8",
+   "chapter_sub": "Parma",
+   "camera": [
+    [
+     0,
+     9.198,
+     45.689,
+     9.85
+    ],
+    [
+     0.1,
+     10.098,
+     44.699,
+     8.6,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_parma",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "PARMA",
+     "lonlat": [
+      10.098,
+      44.699
+     ],
+     "size": 66
+    },
+    {
+     "at": 3.4,
+     "text": "8ª · ERA 9ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      250
+     ],
+     "size": 66
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      10.328,
+      44.8015
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      10.328,
+      44.8015
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Qui la forza è l'equilibrio: Parma è tra le prime venti d'Italia in sei ambiti su nove.",
+   "tts": "Qui la forza è l'equilibrio: Parma è tra le prime venti d'Italia in sei ambiti su nove.",
+   "style": "photo",
+   "photo": "foto/parma/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Filippo Aneli / Wikimedia Commons, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Piazza_Duomo_Parma_2009-08.jpg)",
+   "tag": "Parma, Duomo e Battistero",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "TOP 20 IN 6 AMBITI SU 9",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1349,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Il suo risultato migliore è nella sicurezza sociale: ottavo posto. E siamo in Emilia-Romagna, la regione che in questa top ten ha più province di tutte.",
+   "tts": "Il suo risultato migliore è nella sicurezza sociale: ottavo posto. E siamo in Emilia-Romagna, la regione che in questa top ten ha più province di tutte.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.098,
+     44.699,
+     8.6
+    ],
+    [
+     0.1,
+     10.218,
+     44.748999999999995,
+     9.1,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_parma",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "SICUREZZA SOCIALE 8ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1414,
+      250
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Parma è la prima delle tre. Nel dicembre del 2015 l'Unesco l'ha nominata Città creativa per la gastronomia.",
+   "tts": "Parma è la prima delle tre. Nel dicembre del duemilaquindici l'Unesco l'ha nominata Città creativa per la gastronomia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.218,
+     44.748999999999995,
+     9.1
+    ],
+    [
+     0.1,
+     10.018,
+     44.699,
+     8.6,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_parma",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "CITTÀ CREATIVA UNESCO · 2015",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1240,
+      250
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "E per il 2020 è stata capitale italiana della cultura. Nel centro c'è il Battistero dell'Antelami, consacrato nel 1270 e rivestito di marmo rosa di Verona.",
+   "tts": "E per il duemilaventi è stata capitale italiana della cultura. Nel centro c'è il Battistero dell'Antelami, consacrato nel milleduecentosettanta e rivestito di marmo rosa di Verona.",
+   "style": "photo",
+   "photo": "foto/parma/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Palickap / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Parma%2C_battistero_e_Palazzo_Vescovile.jpg)",
+   "tag": "Battistero di Parma"
+  },
+  {
+   "text": "Settimo posto: Firenze. Un anno fa era quarta, quest'anno perde tre posizioni.",
+   "tts": "Settimo posto: Firenze. Un anno fa era quarta, quest'anno perde tre posizioni.",
+   "style": "satellite",
+   "chapter": "Posizione 7",
+   "chapter_sub": "Firenze",
+   "camera": [
+    [
+     0,
+     10.018,
+     44.699,
+     8.6
+    ],
+    [
+     0.1,
+     11.374,
+     43.845,
+     8.5,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_firenze",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "FIRENZE",
+     "lonlat": [
+      11.374,
+      43.845
+     ],
+     "size": 66
+    },
+    {
+     "at": 3.4,
+     "text": "7ª · ERA 4ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      250
+     ],
+     "size": 66
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      11.2542,
+      43.7714
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      11.2542,
+      43.7714
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Resta però la prima provincia del Centro Italia. E da queste parti il Centro va bene: 18 province su 22 hanno una qualità della vita buona o accettabile.",
+   "tts": "Resta però la prima provincia del Centro Italia. E da queste parti il Centro va bene: diciotto province su ventidue hanno una qualità della vita buona o accettabile.",
+   "style": "photo",
+   "photo": "foto/firenze/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Dllu / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Florence_Cathedral_seen_from_Piazzale_Michelangelo_night_dllu.jpg)",
+   "tag": "Firenze",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "CENTRO: 18 SU 22",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Firenze è sesta in Italia per istruzione e formazione, e decima per reddito e ricchezza, e per il turismo.",
+   "tts": "Firenze è sesta in Italia per istruzione e formazione, e decima per reddito e ricchezza, e per il turismo.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.374,
+     43.845,
+     8.5
+    ],
+    [
+     0.1,
+     11.494,
+     43.894999999999996,
+     9.0,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_firenze",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "ISTRUZIONE 6ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      250
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Il suo punto debole è la sicurezza. Nell'ambito reati e sicurezza è centocinquesima: terzultima in Italia.",
+   "tts": "Il suo punto debole è la sicurezza. Nell'ambito reati e sicurezza è centocinquesima: terzultima in Italia.",
+   "style": "photo",
+   "photo": "foto/pontevecchio/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Thomas Oboe Lee / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_%40_Firenze_01.jpg)",
+   "tag": "Firenze, l'Arno",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "REATI E SICUREZZA 105ª",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1370,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Dal 1982 il centro storico è patrimonio Unesco. E sopra i tetti c'è la cupola del Brunelleschi, completata nel 1436.",
+   "tts": "Dal millenovecentottantadue il centro storico è patrimonio Unesco. E sopra i tetti c'è la cupola del Brunelleschi, completata nel millequattrocentotrentasei.",
+   "style": "photo",
+   "photo": "foto/firenze/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Petar Milošević / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Florence_Duomo_from_Michelangelo_hill.jpg)",
+   "tag": "Firenze, Santa Maria del Fiore",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "UNESCO DAL 1982",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Poco più in là, sull'Arno, il Ponte Vecchio: durante la Seconda guerra mondiale i ponti della città sull'Arno furono distrutti, tutti tranne lui.",
+   "tts": "Poco più in là, sull'Arno, il Ponte Vecchio: durante la Seconda guerra mondiale i ponti della città sull'Arno furono distrutti, tutti tranne lui.",
+   "style": "photo",
+   "photo": "foto/pontevecchio/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Jebulon / Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_Arno_Florence.jpg)",
+   "tag": "Ponte Vecchio"
+  },
+  {
+   "text": "Sesto posto, e qui c'è il salto più bello della top ten: Rimini. Un anno fa era dodicesima.",
+   "tts": "Sesto posto, e qui c'è il salto più bello della top ten: Rimini. Un anno fa era dodicesima.",
+   "style": "satellite",
+   "chapter": "Posizione 6",
+   "chapter_sub": "Rimini",
+   "camera": [
+    [
+     0,
+     11.494,
+     43.894999999999996,
+     9.0
+    ],
+    [
+     0.1,
+     12.63,
+     43.948,
+     9.4,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_rimini",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "RIMINI",
+     "lonlat": [
+      12.63,
+      43.948
+     ],
+     "size": 66
+    },
+    {
+     "at": 3.4,
+     "text": "6ª · ERA 12ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      250
+     ],
+     "size": 66
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      12.5683,
+      44.0594
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      12.5683,
+      44.0594
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Oggi guadagna sei posizioni. La spinta arriva da dove ci si aspetta: nel turismo, intrattenimento e cultura, Rimini è terza in Italia.",
+   "tts": "Oggi guadagna sei posizioni. La spinta arriva da dove ci si aspetta: nel turismo, intrattenimento e cultura, Rimini è terza in Italia.",
+   "style": "photo",
+   "photo": "foto/rimini/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Cicciotto / Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:Spiaggia_di_Rimini_(2013).jpg)",
+   "tag": "Rimini",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "TURISMO 3ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Va bene anche la sicurezza sociale, dodicesima, e la popolazione, decima. Una volta città romana, oggi città di riviera.",
+   "tts": "Va bene anche la sicurezza sociale, dodicesima, e la popolazione, decima. Una volta città romana, oggi città di riviera.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.63,
+     43.948,
+     9.4
+    ],
+    [
+     0.1,
+     12.75,
+     43.998,
+     9.9,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_rimini",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "SICUREZZA SOCIALE 12ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1392,
+      250
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Della Rimini romana restano l'Arco d'Augusto e il Ponte di Tiberio. Il ponte è stato iniziato nel 14 dopo Cristo, sotto Augusto, e finito nel 21, sotto Tiberio.",
+   "tts": "Della Rimini romana restano l'Arco d'Augusto e il Ponte di Tiberio. Il ponte è stato iniziato nel quattordici dopo Cristo, sotto Augusto, e finito nel ventuno, sotto Tiberio.",
+   "style": "photo",
+   "photo": "foto/tiberio/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Terragio67 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Rimini_-_Ponte_di_Tiberio_e_centro_storico_-_2024-09-28_20-34-19_001.jpg)",
+   "tag": "Rimini, Ponte di Tiberio",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "14–21 DOPO CRISTO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1479,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E proprio a Rimini, nel 1920, è nato Federico Fellini.",
+   "tts": "E proprio a Rimini, nel millenovecentoventi, è nato Federico Fellini.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.75,
+     43.998,
+     9.9
+    ],
+    [
+     0.1,
+     12.55,
+     43.998,
+     9.65,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_rimini",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "FELLINI · 1920",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      250
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Saliamo verso le Alpi. Quinto posto: Trento.",
+   "tts": "Saliamo verso le Alpi. Quinto posto: Trento.",
+   "style": "satellite",
+   "chapter": "Posizione 5",
+   "chapter_sub": "Trento",
+   "camera": [
+    [
+     0,
+     12.55,
+     43.998,
+     9.65
+    ],
+    [
+     0.1,
+     11.129,
+     46.103,
+     8.2,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_trento",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "TRENTO",
+     "lonlat": [
+      11.129,
+      46.103
+     ],
+     "size": 66
+    },
+    {
+     "at": 3.4,
+     "text": "5ª · ERA 6ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      250
+     ],
+     "size": 66
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      11.1167,
+      46.0667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      11.1167,
+      46.0667
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Un anno fa era sesta, quest'anno guadagna un gradino. Nel lavoro, Trento è seconda in Italia: nell'ambito affari e lavoro, solo una provincia fa meglio.",
+   "tts": "Un anno fa era sesta, quest'anno guadagna un gradino. Nel lavoro, Trento è seconda in Italia: nell'ambito affari e lavoro, solo una provincia fa meglio.",
+   "style": "photo",
+   "photo": "foto/trento/06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Zairon / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Trento_Piazza_del_Duomo_9.jpg)",
+   "tag": "Trento, piazza Duomo",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "LAVORO 2ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E la ritroveremo più avanti. È seconda anche nell'ambito popolazione, e ottava per reddito e ricchezza.",
+   "tts": "E la ritroveremo più avanti. È seconda anche nell'ambito popolazione, e ottava per reddito e ricchezza.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.129,
+     46.103,
+     8.2
+    ],
+    [
+     0.1,
+     11.248999999999999,
+     46.153,
+     8.7,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_trento",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "POPOLAZIONE 2ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      250
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "E c'è un altro dettaglio. Per reati e sicurezza è ventisettesima: tra le dieci province di oggi, è il risultato migliore in questo ambito.",
+   "tts": "E c'è un altro dettaglio. Per reati e sicurezza è ventisettesima: tra le dieci province di oggi, è il risultato migliore in questo ambito.",
+   "style": "photo",
+   "photo": "foto/buonconsiglio/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Jumk18 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Trento_-_Castello_del_Buonconsiglio_-_202209092322.jpg)",
+   "tag": "Castello del Buonconsiglio",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "REATI E SICUREZZA 27ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1392,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Trento ha anche un posto nei libri di storia. Qui, tra il 1545 e il 1563, si è tenuto il Concilio di Trento, uno dei concili più importanti della storia della Chiesa.",
+   "tts": "Trento ha anche un posto nei libri di storia. Qui, tra il millecinquecentoquarantacinque e il millecinquecentosessantatré, si è tenuto il Concilio di Trento, uno dei concili più importanti della storia della Chiesa.",
+   "style": "vintage",
+   "camera": [
+    [
+     0,
+     11.1,
+     46.1,
+     7.0,
+     0.6
+    ],
+    [
+     2.0,
+     11.12,
+     46.07,
+     7.8,
+     2.5
+    ]
+   ],
+   "vintage_land": [
+    "europe"
+   ],
+   "year": {
+    "at": 0.15,
+    "text": "1545",
+    "y": 170,
+    "size": 130
+   },
+   "fills": [],
+   "labels": [
+    {
+     "at": 1.4,
+     "text": "Trento",
+     "lonlat": [
+      11.1167,
+      46.0667
+     ],
+     "dy": -60,
+     "size": 56,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      40,
+      30,
+      20
+     ]
+    }
+   ],
+   "dots": [
+    {
+     "at": 1.2,
+     "lonlat": [
+      11.1167,
+      46.0667
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "text": "Quarto posto, appena fuori dal podio: Padova. Un anno fa era settima: sale di tre posizioni.",
+   "tts": "Quarto posto, appena fuori dal podio: Padova. Un anno fa era settima: sale di tre posizioni.",
+   "style": "satellite",
+   "chapter": "Posizione 4",
+   "chapter_sub": "Padova",
+   "camera": [
+    [
+     0,
+     11.12,
+     46.07,
+     7.8
+    ],
+    [
+     0.1,
+     11.807,
+     45.392,
+     8.9,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_padova",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "PADOVA",
+     "lonlat": [
+      11.807,
+      45.392
+     ],
+     "size": 66
+    },
+    {
+     "at": 3.4,
+     "text": "4ª · ERA 7ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      250
+     ],
+     "size": 66
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      11.8733,
+      45.4078
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      11.8733,
+      45.4078
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Padova è quarta per affari e lavoro, quinta per l'ambiente e settima per istruzione e formazione.",
+   "tts": "Padova è quarta per affari e lavoro, quinta per l'ambiente e settima per istruzione e formazione.",
+   "style": "photo",
+   "photo": "foto/pratovalle/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: AnatolyPm / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Prato_della_Valle_in_Padua.JPG)",
+   "tag": "Padova, Prato della Valle",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "LAVORO 4ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Un risultato regolare, senza grandi cadute. E qui la cartina racconta una cosa.",
+   "tts": "Un risultato regolare, senza grandi cadute. E qui la cartina racconta una cosa.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.807,
+     45.392,
+     8.9
+    ],
+    [
+     0.1,
+     11.927,
+     45.442,
+     9.4,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_padova",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Il Veneto, con Padova e Verona, ha due province in questa top ten. E il Nord-Est è l'unica parte d'Italia dove tutte le province, 22 su 22, hanno una qualità della vita buona o accettabile.",
+   "tts": "Il Veneto, con Padova e Verona, ha due province in questa top ten. E il Nord-Est è l'unica parte d'Italia dove tutte le province, ventidue su ventidue, hanno una qualità della vita buona o accettabile.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.727,
+     45.392,
+     8.9
+    ],
+    [
+     0.1,
+     11.6,
+     45.6,
+     6.9,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "nordest",
+     "color": "blue",
+     "at": 5.59,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 10.1,
+     "text": "NORD-EST: 22 SU 22",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1434,
+      230
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Padova ha due patrimoni Unesco. L'Orto botanico, fondato nel 1545: è il più antico del mondo ancora nella sua sede originaria.",
+   "tts": "Padova ha due patrimoni Unesco. L'Orto botanico, fondato nel millecinquecentoquarantacinque: è il più antico del mondo ancora nella sua sede originaria.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.6,
+     45.6,
+     6.9
+    ],
+    [
+     0.1,
+     11.727,
+     45.442,
+     9.15,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_padova",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "ORTO BOTANICO · 1545",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1414,
+      250
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "E, dal 2021, i cicli di affreschi del Trecento, con la Cappella degli Scrovegni dipinta da Giotto.",
+   "tts": "E, dal duemilaventuno, i cicli di affreschi del Trecento, con la Cappella degli Scrovegni dipinta da Giotto.",
+   "style": "photo",
+   "photo": "foto/scrovegni/06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Zairon / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Padova_Cappella_degli_Scrovegni_Innen_Langhaus_West_5.jpg)",
+   "tag": "Cappella degli Scrovegni",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "UNESCO DAL 2021",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ed eccoci al podio. Terzo posto: Bologna.",
+   "tts": "Ed eccoci al podio. Terzo posto: Bologna.",
+   "style": "satellite",
+   "chapter": "Posizione 3",
+   "chapter_sub": "Bologna",
+   "camera": [
+    [
+     0,
+     11.727,
+     45.442,
+     9.15
+    ],
+    [
+     0.1,
+     11.39,
+     44.435,
+     8.5,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_bologna",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "BOLOGNA",
+     "lonlat": [
+      11.39,
+      44.435
+     ],
+     "size": 66
+    },
+    {
+     "at": 3.4,
+     "text": "3ª · COME NEL 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1457,
+      250
+     ],
+     "size": 66
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      11.3428,
+      44.4939
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      11.3428,
+      44.4939
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Era terza anche un anno fa: nessun cambiamento. Bologna è sul podio in quattro ambiti su nove.",
+   "tts": "Era terza anche un anno fa: nessun cambiamento. Bologna è sul podio in quattro ambiti su nove.",
+   "style": "photo",
+   "photo": "foto/bologna/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Ingo Mehling / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Bologna_-_Piazza_Maggiore_from_Palazzo_Comunale.jpg)",
+   "tag": "Bologna, piazza Maggiore",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "PODIO IN 4 AMBITI SU 9",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1370,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Nell'istruzione e formazione è prima in Italia, e lo è per il quarto anno di fila.",
+   "tts": "Nell'istruzione e formazione è prima in Italia, e lo è per il quarto anno di fila.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.39,
+     44.435,
+     8.5
+    ],
+    [
+     0.1,
+     11.51,
+     44.485,
+     9.0,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_bologna",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "ISTRUZIONE 1ª · 4° ANNO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1349,
+      250
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Nell'ambiente è seconda. E nel lavoro e nel reddito è terza.",
+   "tts": "Nell'ambiente è seconda. E nel lavoro e nel reddito è terza.",
+   "style": "photo",
+   "photo": "foto/portici/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: FrancescoLama / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Bologna_Portici_di_Via_dei_Mille.jpg)",
+   "tag": "Portici di Bologna",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "AMBIENTE 2ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Anche nel sistema salute va bene: nona. Qui c'è un'università che, secondo la tradizione, è nata nel 1088.",
+   "tts": "Anche nel sistema salute va bene: nona. Qui c'è un'università che, secondo la tradizione, è nata nel milleottantotto.",
+   "style": "vintage",
+   "camera": [
+    [
+     0,
+     11.3,
+     44.6,
+     7.0,
+     0.6
+    ],
+    [
+     2.0,
+     11.34,
+     44.5,
+     8.0,
+     2.5
+    ]
+   ],
+   "vintage_land": [
+    "europe"
+   ],
+   "year": {
+    "at": 0.15,
+    "text": "1088",
+    "y": 170,
+    "size": 130
+   },
+   "fills": [],
+   "labels": [
+    {
+     "at": 1.4,
+     "text": "Bologna",
+     "lonlat": [
+      11.3428,
+      44.4939
+     ],
+     "dy": -60,
+     "size": 56,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      40,
+      30,
+      20
+     ]
+    }
+   ],
+   "dots": [
+    {
+     "at": 1.2,
+     "lonlat": [
+      11.3428,
+      44.4939
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "text": "E dal 2021 i suoi portici sono patrimonio dell'umanità Unesco. Ma anche Bologna ha il suo punto debole: nell'ambito reati e sicurezza è centotreesima.",
+   "tts": "E dal duemilaventuno i suoi portici sono patrimonio dell'umanità Unesco. Ma anche Bologna ha il suo punto debole: nell'ambito reati e sicurezza è centotreesima.",
+   "style": "photo",
+   "photo": "foto/bologna/05.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Vanni Lazzari / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:FnMBK_Piazza_Maggiore_-_Bologna_-.jpg)",
+   "tag": "Bologna",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "REATI E SICUREZZA 103ª",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1370,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ci torneremo tra poco, perché non è l'unica.",
+   "tts": "Ci torneremo tra poco, perché non è l'unica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.34,
+     44.5,
+     8.0
+    ],
+    [
+     0.1,
+     11.51,
+     44.485,
+     8.5,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_bologna",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Secondo posto: Milano. Ed ecco il cambio al vertice di cui parlavamo all'inizio.",
+   "tts": "Secondo posto: Milano. Ed ecco il cambio al vertice di cui parlavamo all'inizio.",
+   "style": "satellite",
+   "chapter": "Posizione 2",
+   "chapter_sub": "Milano",
+   "camera": [
+    [
+     0,
+     11.51,
+     44.485,
+     8.5
+    ],
+    [
+     0.1,
+     9.112,
+     45.454,
+     9.2,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_milano",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "MILANO",
+     "lonlat": [
+      9.112,
+      45.454
+     ],
+     "size": 66
+    },
+    {
+     "at": 3.4,
+     "text": "2ª · ERA 1ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      250
+     ],
+     "size": 66
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      9.19,
+      45.4669
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      9.19,
+      45.4669
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "La sua cattedrale, il Duomo, è stata iniziata nel 1386. E per due anni di fila Milano è stata la provincia dove si vive meglio in Italia.",
+   "tts": "La sua cattedrale, il Duomo, è stata iniziata nel milletrecentottantasei. E per due anni di fila Milano è stata la provincia dove si vive meglio in Italia.",
+   "style": "photo",
+   "photo": "foto/milano/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Steffen Schmitz / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Milano%2C_Duomo%2C_2016-06_CN-04.jpg)",
+   "tag": "Duomo di Milano",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "DUOMO · 1386",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Quest'anno scende al secondo posto, per una sola posizione. Ma resta tra le primissime in molti ambiti: seconda per reddito e ricchezza, seconda per istruzione e formazione, quarta per popolazione, e decima per il sistema salute.",
+   "tts": "Quest'anno scende al secondo posto, per una sola posizione. Ma resta tra le primissime in molti ambiti: seconda per reddito e ricchezza, seconda per istruzione e formazione, quarta per popolazione, e decima per il sistema salute.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.112,
+     45.454,
+     9.2
+    ],
+    [
+     0.1,
+     9.232,
+     45.504,
+     9.7,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_milano",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "REDDITO 2ª · ISTRUZIONE 2ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1283,
+      250
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Il punto debole, invece, è lo stesso di Bologna. Nell'ambito reati e sicurezza Milano è centoseiesima: penultima in Italia.",
+   "tts": "Il punto debole, invece, è lo stesso di Bologna. Nell'ambito reati e sicurezza Milano è centoseiesima: penultima in Italia.",
+   "style": "photo",
+   "photo": "foto/galleria/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Steffen Schmitz / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Milano,_Duomo_with_Milan_Cathedral_and_Galleria_Vittorio_Emanuele_II,_2016.jpg)",
+   "tag": "Milano, piazza del Duomo",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "REATI E SICUREZZA 106ª",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1370,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E guardando la cartina, in questa classifica molte grandi città stanno in fondo: Firenze è centocinquesima, Roma centoquattresima, Bologna centotreesima.",
+   "tts": "E guardando la cartina, in questa classifica molte grandi città stanno in fondo: Firenze è centocinquesima, Roma centoquattresima, Bologna centotreesima.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.032,
+     45.504,
+     9.45
+    ],
+    [
+     0.1,
+     11.6,
+     43.6,
+     6.6,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "reati_citta",
+     "color": "red",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.5,
+     "text": "REATI E SICUREZZA",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      200
+     ],
+     "size": 56
+    },
+    {
+     "at": 0.6,
+     "text": "106ª",
+     "lonlat": [
+      9.19,
+      45.4669
+     ],
+     "dy": -50,
+     "tag": true,
+     "bg": "red",
+     "size": 40
+    },
+    {
+     "at": 4.44,
+     "text": "105ª",
+     "lonlat": [
+      11.2542,
+      43.7714
+     ],
+     "dy": -50,
+     "tag": true,
+     "bg": "red",
+     "size": 40
+    },
+    {
+     "at": 5.92,
+     "text": "104ª",
+     "lonlat": [
+      12.4828,
+      41.8931
+     ],
+     "dy": -50,
+     "tag": true,
+     "bg": "red",
+     "size": 40
+    },
+    {
+     "at": 7.18,
+     "text": "103ª",
+     "lonlat": [
+      11.3428,
+      44.4939
+     ],
+     "dy": -50,
+     "tag": true,
+     "bg": "red",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "text": "L'ultima, per i reati, è Trieste. E la prima? Una provincia del Sud: Potenza.",
+   "tts": "L'ultima, per i reati, è Trieste. E la prima? Una provincia del Sud: Potenza.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.6,
+     43.6,
+     6.6
+    ],
+    [
+     0.1,
+     13.6,
+     42.6,
+     6.5,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "reati_citta",
+     "color": "red",
+     "at": 0.5,
+     "alpha": 0.55
+    },
+    {
+     "geom": "potenza",
+     "color": "blue",
+     "at": 5.26,
+     "alpha": 0.6
+    },
+    {
+     "geom": "trieste",
+     "color": "red",
+     "at": 1.91,
+     "alpha": 0.7
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.91,
+     "text": "TRIESTE 107ª",
+     "tag": true,
+     "bg": "red",
+     "lonlat": [
+      13.7703,
+      45.6503
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 5.26,
+     "text": "POTENZA 1ª",
+     "tag": true,
+     "bg": "blue",
+     "lonlat": [
+      15.8,
+      40.6333
+     ],
+     "dy": -60,
+     "size": 48
+    }
+   ]
+  },
+  {
+   "text": "E al primo posto... Bolzano.",
+   "tts": "E al primo posto... Bolzano.",
+   "style": "satellite",
+   "chapter": "Posizione 1",
+   "chapter_sub": "Bolzano",
+   "camera": [
+    [
+     0,
+     13.6,
+     42.6,
+     6.5
+    ],
+    [
+     0.1,
+     11.23,
+     46.658,
+     7.9,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_bolzano",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "BOLZANO",
+     "lonlat": [
+      11.23,
+      46.658
+     ],
+     "size": 66
+    },
+    {
+     "at": 3.4,
+     "text": "1ª · ERA 2ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      250
+     ],
+     "size": 66
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      11.3548,
+      46.4981
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      11.3548,
+      46.4981
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Secondo la ventottesima edizione dell'indagine, è la provincia dove si vive meglio in Italia.",
+   "tts": "Secondo la ventottesima edizione dell'indagine, è la provincia dove si vive meglio in Italia.",
+   "style": "photo",
+   "photo": "foto/bolzano/06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Palickap / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Bolzano%2C_Waltherplatz_%282%29.JPG)",
+   "tag": "Bolzano",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "28ª EDIZIONE",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Un anno fa era seconda, dietro Milano. Ed era già stata prima nel 2022 e nel 2023.",
+   "tts": "Un anno fa era seconda, dietro Milano. Ed era già stata prima nel duemilaventidue e nel duemilaventitré.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.23,
+     46.658,
+     7.9
+    ],
+    [
+     0.1,
+     11.35,
+     46.708,
+     8.4,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_bolzano",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "1ª NEL 2022 E NEL 2023",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1370,
+      250
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Bolzano è prima in Italia in cinque ambiti su nove. Prima per affari e lavoro.",
+   "tts": "Bolzano è prima in Italia in cinque ambiti su nove. Prima per affari e lavoro.",
+   "style": "photo",
+   "photo": "foto/dolomiti2/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Geir Hval (www.MacWhale.eu) / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Sassolungo_Langkofel_Val_Gardena_S%C3%BCdtirol_Alto_Adige_Italia_Italy_%282010.10.20%29.jpg)",
+   "tag": "Dolomiti, il Sassolungo",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "LAVORO 1ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Prima per l'ambiente. Prima per reddito e ricchezza.",
+   "tts": "Prima per l'ambiente. Prima per reddito e ricchezza.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.35,
+     46.708,
+     8.4
+    ],
+    [
+     0.1,
+     11.15,
+     46.708,
+     8.15,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_bolzano",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "AMBIENTE 1ª · REDDITO 1ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1327,
+      250
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Prima per turismo, intrattenimento e cultura. E prima per la popolazione: in questo ambito è in testa per il dodicesimo anno di fila.",
+   "tts": "Prima per turismo, intrattenimento e cultura. E prima per la popolazione: in questo ambito è in testa per il dodicesimo anno di fila.",
+   "style": "photo",
+   "photo": "foto/dolomiti/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Tobia Maio / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Geislergruppe_-_Gruppo_delle_Odle..jpg)",
+   "tag": "Dolomiti, le Odle",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "TURISMO 1ª · POPOLAZIONE 1ª",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1261,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Non è perfetta in tutto. Per istruzione e formazione è settantunesima, e per il sistema salute sessantasettesima.",
+   "tts": "Non è perfetta in tutto. Per istruzione e formazione è settantunesima, e per il sistema salute sessantasettesima.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.15,
+     46.708,
+     8.15
+    ],
+    [
+     0.1,
+     11.35,
+     46.708,
+     7.9,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_bolzano",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "ISTRUZIONE 71ª · SALUTE 67ª",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1261,
+      250
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Con Trento, quinta, il Trentino-Alto Adige porta tutte e due le sue province tra le prime cinque.",
+   "tts": "Con Trento, quinta, il Trentino-Alto Adige porta tutte e due le sue province tra le prime cinque.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.15,
+     46.658,
+     8.15
+    ],
+    [
+     0.1,
+     11.4,
+     46.4,
+     7.6,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_bolzano",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "p_trento",
+     "color": "blue",
+     "at": 0.6,
+     "alpha": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Bolzano è una provincia autonoma, e la città è bilingue: a Bolzano le lingue ufficiali sono l'italiano e il tedesco.",
+   "tts": "Bolzano è una provincia autonoma, e la città è bilingue: a Bolzano le lingue ufficiali sono l'italiano e il tedesco.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.4,
+     46.4,
+     7.6
+    ],
+    [
+     0.1,
+     11.15,
+     46.708,
+     8.4,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_bolzano",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "ITALIANO · TEDESCO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1457,
+      250
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Nel cuore della città c'è piazza Walther, con il monumento al poeta Walther von der Vogelweide, del 1889.",
+   "tts": "Nel cuore della città c'è piazza Walther, con il monumento al poeta Walther von der Vogelweide, del milleottocentottantanove.",
+   "style": "photo",
+   "photo": "foto/bolzano/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Hiroki Ogawa / Wikimedia Commons, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Piazza_Walther_Bolzano_Italy_-_panoramio.jpg)",
+   "tag": "Bolzano, piazza Walther"
+  },
+  {
+   "text": "Tutto intorno ci sono le Dolomiti, patrimonio dell'umanità Unesco dal 2009. E in città, al Museo archeologico dell'Alto Adige, riposa Ötzi, l'uomo venuto dal ghiaccio, ritrovato nel 1991.",
+   "tts": "Tutto intorno ci sono le Dolomiti, patrimonio dell'umanità Unesco dal duemilanove. E in città, al Museo archeologico dell'Alto Adige, riposa Ötzi, l'uomo venuto dal ghiaccio, ritrovato nel millenovecentonovantuno.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/dolomiti2/06.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Geir Hval (www.MacWhale.eu) / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Seiser_Alm_Alpe_di_Siusi_Sassolungo_Langkofel_Val_Gardena_S%C3%BCdtirol_Alto_Adige_Italia_Italy_%282017.09.21%29.jpg)",
+     "tag": "Dolomiti"
+    },
+    {
+     "photo": "foto/museoarch/04.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Thomas Ledl / Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Arch%C3%A4ologiemuseum,_Bozen.jpg)",
+     "tag": "Museo archeologico dell'Alto Adige"
+    }
+   ]
+  },
+  {
+   "text": "E il resto d'Italia? Spostandoci verso Sud, la cartina cambia colore.",
+   "tts": "E il resto d'Italia? Spostandoci verso Sud, la cartina cambia colore.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.15,
+     46.708,
+     8.4
+    ],
+    [
+     0.1,
+     12.4,
+     42.3,
+     6.15,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "buone",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "scarse",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ]
+  },
+  {
+   "text": "La prima provincia del Sud è Pescara, cinquantottesima: l'unica del Mezzogiorno nella parte buona della classifica.",
+   "tts": "La prima provincia del Sud è Pescara, cinquantottesima: l'unica del Mezzogiorno nella parte buona della classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.4,
+     42.3,
+     6.15
+    ],
+    [
+     0.1,
+     12.700000000000001,
+     42.099999999999994,
+     6.2,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "buone",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "scarse",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.69,
+     "text": "58ª PESCARA",
+     "lonlat": [
+      14.2142,
+      42.4643
+     ],
+     "dy": -60,
+     "tag": true,
+     "bg": "blue",
+     "size": 44
+    },
+    {
+     "at": 0.6,
+     "text": "72ª ALESSANDRIA",
+     "lonlat": [
+      8.62,
+      44.9133
+     ],
+     "dy": -60,
+     "tag": true,
+     "bg": "red",
+     "size": 44
+    }
+   ]
+  },
+  {
+   "text": "L'ultima del Nord, invece, è Alessandria, settantaduesima. Nel Nord-Ovest sono 19 su 25 le province con una qualità della vita buona o accettabile.",
+   "tts": "L'ultima del Nord, invece, è Alessandria, settantaduesima. Nel Nord-Ovest sono diciannove su venticinque le province con una qualità della vita buona o accettabile.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.700000000000001,
+     42.099999999999994,
+     6.2
+    ],
+    [
+     0.1,
+     12.4,
+     41.9,
+     6.25,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "buone",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "scarse",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ]
+  },
+  {
+   "text": "E le 21 province con una qualità della vita insufficiente sono tutte del Sud e delle Isole.",
+   "tts": "E le ventuno province con una qualità della vita insufficiente sono tutte del Sud e delle Isole.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.4,
+     41.9,
+     6.25
+    ],
+    [
+     0.1,
+     12.700000000000001,
+     42.3,
+     6.300000000000001,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "buone",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "scarse",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.39,
+     "text": "21 INSUFFICIENTI: TUTTE AL SUD",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1315,
+      200
+     ],
+     "size": 54
+    }
+   ]
+  },
+  {
+   "text": "E le altre grandi città? Torino è ventiseiesima, Roma trentesima, Genova cinquantaduesima.",
+   "tts": "E le altre grandi città? Torino è ventiseiesima, Roma trentesima, Genova cinquantaduesima.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/torino/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Abbrey82 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Mole_Antonelliana_di_sera.jpg)",
+     "tag": "Torino"
+    },
+    {
+     "photo": "foto/roma/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Wilfredor / Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:View_of_Colosseo_from_Ponte_degli_Annibaldi.jpg)",
+     "tag": "Roma"
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.4,
+     "text": "26ª TORINO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      230
+     ],
+     "size": 66
+    },
+    {
+     "at": 2.74,
+     "text": "30ª ROMA",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      340
+     ],
+     "size": 66
+    },
+    {
+     "at": 3.69,
+     "text": "52ª GENOVA",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      450
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Bari è sessantottesima, Napoli novantottesima. Ma il Sud ha anche i suoi primati.",
+   "tts": "Bari è sessantottesima, Napoli novantottesima. Ma il Sud ha anche i suoi primati.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.700000000000001,
+     42.3,
+     6.300000000000001
+    ],
+    [
+     0.1,
+     12.700000000000001,
+     41.9,
+     6.4,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "buone",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "scarse",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "68ª BARI",
+     "lonlat": [
+      16.8667,
+      41.1253
+     ],
+     "dy": -55,
+     "tag": true,
+     "bg": "red",
+     "size": 42
+    },
+    {
+     "at": 1.62,
+     "text": "98ª NAPOLI",
+     "lonlat": [
+      14.2486,
+      40.8358
+     ],
+     "dy": 55,
+     "tag": true,
+     "bg": "red",
+     "size": 42
+    }
+   ]
+  },
+  {
+   "text": "Potenza è prima per reati e sicurezza, Benevento per la sicurezza sociale. E nel sistema salute, sul podio, c'è Catanzaro, dietro Ancona e Siena.",
+   "tts": "Potenza è prima per reati e sicurezza, Benevento per la sicurezza sociale. E nel sistema salute, sul podio, c'è Catanzaro, dietro Ancona e Siena.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.4,
+     42.3,
+     6.45
+    ],
+    [
+     0.1,
+     15.6,
+     40.4,
+     6.9,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "buone",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "scarse",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "POTENZA: REATI 1ª",
+     "lonlat": [
+      15.8,
+      40.6333
+     ],
+     "dy": -60,
+     "tag": true,
+     "bg": "blue",
+     "size": 40
+    },
+    {
+     "at": 2.71,
+     "text": "BENEVENTO: SICUREZZA SOCIALE 1ª",
+     "lonlat": [
+      14.7833,
+      41.1333
+     ],
+     "dy": -130,
+     "tag": true,
+     "bg": "blue",
+     "size": 36
+    },
+    {
+     "at": 7.78,
+     "text": "CATANZARO: SALUTE 3ª",
+     "lonlat": [
+      16.5875,
+      38.91
+     ],
+     "dy": -60,
+     "tag": true,
+     "bg": "blue",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "text": "E il salto più grande dell'anno? Belluno: ventinove posizioni in su, in un anno solo.",
+   "tts": "E il salto più grande dell'anno? Belluno: ventinove posizioni in su, in un anno solo.",
+   "style": "photo",
+   "photo": "foto/belluno/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Jacobus / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Belluno_-_panorama.jpg)",
+   "tag": "Belluno",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "+29 POSIZIONI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E tu, in quale provincia vivi? Ti ritrovi in questa classifica?",
+   "tts": "E tu, in quale provincia vivi? Ti ritrovi in questa classifica?",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/bolzano/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Hiroki Ogawa / Wikimedia Commons, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Piazza_Walther_Bolzano_Italy_-_panoramio.jpg)",
+     "tag": "Bolzano"
+    },
+    {
+     "photo": "foto/milano/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Steffen Schmitz / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Milano%2C_Duomo%2C_2016-06_CN-04.jpg)",
+     "tag": "Milano"
+    },
+    {
+     "photo": "foto/bologna/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Ingo Mehling / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Bologna_-_Piazza_Maggiore_from_Palazzo_Comunale.jpg)",
+     "tag": "Bologna"
+    },
+    {
+     "photo": "foto/pratovalle/04.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Threecharlie / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Prato_della_Valle_e_Basilica_di_Santa_Giustina,_settembre_2022_(Padova)_01.jpg)",
+     "tag": "Padova"
+    },
+    {
+     "photo": "foto/trento/05.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Zairon / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Trento_Piazza_del_Duomo_8.jpg)",
+     "tag": "Trento"
+    }
+   ]
+  },
+  {
+   "text": "Scrivilo nei commenti. Ci vediamo alla prossima classifica.",
+   "tts": "Scrivilo nei commenti. Ci vediamo alla prossima classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     15.6,
+     40.4,
+     6.9
+    ],
+    [
+     0.1,
+     12.700000000000001,
+     42.3,
+     6.6000000000000005,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "buone",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "scarse",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.31,
+     "text": "IL BEL PAESE",
+     "xy": [
+      960,
+      170
+     ],
+     "size": 92
+    },
+    {
+     "at": 1.81,
+     "text": "L'Italia e il mondo, mappa per mappa",
+     "xy": [
+      960,
+      270
+     ],
+     "size": 46,
+     "serif": true
+    }
+   ]
+  }
+ ]
+}

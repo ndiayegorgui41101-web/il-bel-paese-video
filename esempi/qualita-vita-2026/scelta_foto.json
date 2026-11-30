@@ -1,0 +1,139 @@
+{
+ "APPENA FUORI DALLA TOP TEN": [
+  [
+   "reggioemilia",
+   "01",
+   "Reggio Emilia"
+  ],
+  [
+   "bergamo",
+   "03",
+   "Bergamo, Città Alta"
+  ]
+ ],
+ "Milano": [
+  [
+   "galleria",
+   "01",
+   "Milano, piazza del Duomo"
+  ],
+  [
+   "milano",
+   "02",
+   "Duomo di Milano",
+   "Duomo"
+  ],
+  [
+   "galleria",
+   "05",
+   "Galleria Vittorio Emanuele II"
+  ],
+  [
+   "milano",
+   "04",
+   "Milano"
+  ]
+ ],
+ "Bologna": [
+  [
+   "bologna",
+   "01",
+   "Bologna, piazza Maggiore"
+  ],
+  [
+   "portici",
+   "02",
+   "Portici di Bologna",
+   "portici"
+  ],
+  [
+   "bologna",
+   "05",
+   "Bologna"
+  ],
+  [
+   "bologna",
+   "03",
+   "Palazzo d'Accursio"
+  ]
+ ],
+ "Bolzano": [
+  [
+   "bolzano",
+   "06",
+   "Bolzano"
+  ],
+  [
+   "dolomiti2",
+   "03",
+   "Dolomiti, il Sassolungo"
+  ],
+  [
+   "dolomiti",
+   "01",
+   "Dolomiti, le Odle"
+  ],
+  [
+   "bolzano",
+   "01",
+   "Bolzano, piazza Walther",
+   "Walther"
+  ],
+  [
+   "museoarch",
+   "04",
+   "Museo archeologico dell'Alto Adige"
+  ]
+ ],
+ "Rimini": [
+  [
+   "tiberio",
+   "01",
+   "Rimini, Ponte di Tiberio",
+   "Tiberio"
+  ],
+  [
+   "rimini",
+   "01",
+   "Rimini",
+   "turismo"
+  ],
+  [
+   "tiberio",
+   "05",
+   "Ponte di Tiberio"
+  ]
+ ],
+ "E IL RESTO D'ITALIA? + CHIUSURA": [
+  [
+   "belluno",
+   "02",
+   "Belluno",
+   "Belluno"
+  ]
+ ],
+ "Firenze": [
+  [
+   "firenze",
+   "03",
+   "Firenze"
+  ],
+  [
+   "pontevecchio",
+   "04",
+   "Firenze, l'Arno"
+  ],
+  [
+   "firenze",
+   "02",
+   "Firenze, Santa Maria del Fiore",
+   "1982"
+  ],
+  [
+   "pontevecchio",
+   "01",
+   "Ponte Vecchio",
+   "Ponte Vecchio"
+  ]
+ ]
+}
