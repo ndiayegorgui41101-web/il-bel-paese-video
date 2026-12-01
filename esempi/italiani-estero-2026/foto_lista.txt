@@ -1,0 +1,31 @@
+firenze|Firenze panorama Duomo
+siena|Siena Piazza del Campo
+bologna|Bologna Piazza Maggiore
+parma|Parma Duomo Battistero
+bari|Bari vecchia lungomare
+alberobello|Alberobello trulli
+polignano|Polignano a Mare
+torino|Torino Mole Antonelliana
+langhe|Langhe vigneti
+reggiocal|Reggio Calabria lungomare
+tropea|Tropea
+roma|Colosseo Roma
+trevi|Fontana di Trevi
+napoli|Napoli Vesuvio golfo
+amalfi|Amalfi costiera
+venezia|Venezia Canal Grande
+verona|Verona Arena
+treviso|Treviso
+milano|Duomo di Milano
+bergamo|Bergamo Città Alta
+como|Lago di Como Bellagio
+palermo|Palermo Cattedrale
+cefalu|Cefalù
+taormina|Taormina teatro antico
+agrigento|Valle dei Templi Agrigento
+emigranti|Italian emigrants 1900s ship
+ellis|Ellis Island Italian immigrants
+laboca|La Boca Buenos Aires Caminito
+termoli|Termoli borgo
+molise|Molise paesaggio borgo
+matera|Matera Sassi

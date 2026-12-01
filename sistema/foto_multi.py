@@ -12,6 +12,7 @@ def main():
     lista, base = sys.argv[1], sys.argv[2]
     par = int(sys.argv[3]) if len(sys.argv) > 3 else 4
     n = sys.argv[4] if len(sys.argv) > 4 else "6"
+    os.makedirs(base, exist_ok=True)  # prima: FileNotFoundError se la cartella delle foto non esisteva
     jobs = [l.split("|", 1) for l in open(lista, encoding="utf-8").read().strip().split("\n") if "|" in l]
 
     def run(j):

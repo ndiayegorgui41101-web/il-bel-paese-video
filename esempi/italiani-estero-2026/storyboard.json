@@ -1,0 +1,5241 @@
+{
+ "format": "16:9",
+ "crf": 21,
+ "maxrate": "4500k",
+ "gap": 0.05,
+ "tail": 1.2,
+ "crossfade": 0.4,
+ "fonti": "Fondazione Migrantes, Rapporto Italiani nel Mondo 2026 (dati AIRE al 1/1/2026 e ISTAT 2025)",
+ "geoms": {
+  "italy": {
+   "country": "Italy"
+  },
+  "spain": {
+   "country": "Spain"
+  },
+  "germany": {
+   "country": "Germany"
+  },
+  "switzerland": {
+   "country": "Switzerland"
+  },
+  "argentina": {
+   "country": "Argentina"
+  },
+  "brazil": {
+   "country": "Brazil"
+  },
+  "usa": {
+   "country": "United States of America"
+  },
+  "top10": {
+   "region": [
+    "Toscana",
+    "Emilia-Romagna",
+    "Puglia",
+    "Piemonte",
+    "Calabria",
+    "Lazio",
+    "Campania",
+    "Veneto",
+    "Lombardia",
+    "Sicilia"
+   ]
+  },
+  "nordest": {
+   "region": [
+    "Veneto",
+    "Friuli-Venezia Giulia",
+    "Trentino-Alto Adige/Südtirol",
+    "Emilia-Romagna"
+   ]
+  },
+  "sud4": {
+   "region": [
+    "Calabria",
+    "Campania",
+    "Puglia",
+    "Sicilia"
+   ]
+  },
+  "ottocento3": {
+   "region": [
+    "Veneto",
+    "Friuli-Venezia Giulia",
+    "Piemonte"
+   ]
+  },
+  "trentino": {
+   "region": [
+    "Trentino-Alto Adige/Südtirol"
+   ]
+  },
+  "mezzogiorno": {
+   "region": [
+    "Abruzzo",
+    "Molise",
+    "Campania",
+    "Puglia",
+    "Basilicata",
+    "Calabria",
+    "Sicilia",
+    "Sardegna"
+   ]
+  },
+  "molise": {
+   "region": [
+    "Molise"
+   ]
+  },
+  "basilicata": {
+   "region": [
+    "Basilicata"
+   ]
+  },
+  "p_cosenza": {
+   "province": [
+    "Cosenza"
+   ]
+  },
+  "p_foggia": {
+   "province": [
+    "Foggia"
+   ]
+  },
+  "p_napoli": {
+   "province": [
+    "Napoli"
+   ]
+  },
+  "p_milano": {
+   "province": [
+    "Milano"
+   ]
+  },
+  "p_bologna": {
+   "province": [
+    "Bologna"
+   ]
+  },
+  "p_roma": {
+   "province": [
+    "Roma"
+   ]
+  },
+  "p_sei": {
+   "province": [
+    "Milano",
+    "Roma",
+    "Torino",
+    "Napoli",
+    "Treviso",
+    "Bergamo"
+   ]
+  },
+  "mondo": {
+   "file": "countries.geojson"
+  },
+  "r_toscana": {
+   "region": [
+    "Toscana"
+   ]
+  },
+  "r_emilia": {
+   "region": [
+    "Emilia-Romagna"
+   ]
+  },
+  "r_puglia": {
+   "region": [
+    "Puglia"
+   ]
+  },
+  "r_piemonte": {
+   "region": [
+    "Piemonte"
+   ]
+  },
+  "r_calabria": {
+   "region": [
+    "Calabria"
+   ]
+  },
+  "r_lazio": {
+   "region": [
+    "Lazio"
+   ]
+  },
+  "r_campania": {
+   "region": [
+    "Campania"
+   ]
+  },
+  "r_veneto": {
+   "region": [
+    "Veneto"
+   ]
+  },
+  "r_lombardia": {
+   "region": [
+    "Lombardia"
+   ]
+  },
+  "r_sicilia": {
+   "region": [
+    "Sicilia"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "Più di 6 milioni e 600 mila. Tanti sono, all'inizio del 2026, i cittadini italiani che vivono all'estero.",
+   "tts": "Più di sei milioni e seicento mila. Tanti sono, all'inizio del duemilaventisei, i cittadini italiani che vivono all'estero.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.0,
+     44.0,
+     3.0
+    ],
+    [
+     0.05,
+     12.6,
+     42.0,
+     5.75,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.8,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.37,
+     "text": "6.630.284",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      230
+     ],
+     "size": 96
+    },
+    {
+     "at": 6.76,
+     "text": "ITALIANI ALL'ESTERO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      360
+     ],
+     "size": 50
+    }
+   ],
+   "sfx": [
+    [
+     0.05,
+     "riser",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Sono più dei cittadini stranieri che vivono in Italia: 5 milioni e 560 mila.",
+   "tts": "Sono più dei cittadini stranieri che vivono in Italia: cinque milioni e cinquecentosessanta mila.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/napoli/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Paolo Villa / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:05_2023_Napoli_ITA_Golfo_di_Napoli_Vesuvio_-_photo_Paolo_Villa_FO231785.jpg)",
+     "tag": "Napoli, il golfo"
+    },
+    {
+     "photo": "foto/venezia/05.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Marc Ryckaert (MJJR) / Wikimedia Commons, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Venezia_Canal_Grande_R01.jpg)",
+     "tag": "Venezia, Canal Grande"
+    },
+    {
+     "photo": "foto/palermo/05.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Carlo Pelagalli / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Cattedrale_di_Palermo._-_panoramio.jpg)",
+     "tag": "Palermo, la Cattedrale"
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.25,
+     "text": "STRANIERI IN ITALIA: 5.560.000",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1295,
+      230
+     ],
+     "size": 56
+    }
+   ]
+  },
+  {
+   "text": "E in vent'anni sono più che raddoppiati. Nel 2006 erano poco più di 3 milioni.",
+   "tts": "E in vent'anni sono più che raddoppiati. Nel duemilasei erano poco più di tre milioni.",
+   "style": "vintage",
+   "vintage_land": [
+    "europe"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2006",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     12.4,
+     42.4,
+     5.4,
+     0.5
+    ],
+    [
+     0.6,
+     12.6,
+     42.0,
+     5.75,
+     2.5
+    ]
+   ],
+   "labels": [
+    {
+     "at": 5.49,
+     "text": "3.106.000",
+     "xy": [
+      960,
+      330
+     ],
+     "size": 80,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      40,
+      30,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Ma da dove sono partiti? Secondo il Rapporto Italiani nel Mondo 2026 della Fondazione Migrantes, ogni regione ha la sua storia.",
+   "tts": "Ma da dove sono partiti? Secondo il Rapporto Italiani nel Mondo duemilaventisei della Fondazione Migrantes, ogni regione ha la sua storia.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/milano/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Jakub Hałun / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:20110724_Milan_Cathedral_5266.jpg)",
+     "tag": "Milano"
+    },
+    {
+     "photo": "foto/roma/03.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Wilfredor / Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:View_of_Colosseo_from_Ponte_degli_Annibaldi.jpg)",
+     "tag": "Roma, il Colosseo"
+    },
+    {
+     "photo": "foto/tropea/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Norbert Nagel / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Santa_Maria_dell%27Isola_-_Tropea_-_Calabria_-_Italy_-_July_25th_2013_-_03.jpg)",
+     "tag": "Tropea"
+    },
+    {
+     "photo": "foto/firenze/03.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Lauramcr92 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Panorama_di_Firenze.jpg)",
+     "tag": "Firenze"
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.5,
+     "text": "RAPPORTO ITALIANI NEL MONDO 2026",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      960,
+      200
+     ],
+     "size": 58
+    }
+   ]
+  },
+  {
+   "text": "Oggi vediamo le dieci regioni con più cittadini all'estero, dalla decima alla prima. E alla fine, la cartina si ribalta.",
+   "tts": "Oggi vediamo le dieci regioni con più cittadini all'estero, dalla decima alla prima. E alla fine, la cartina si ribalta.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.6,
+     42.0,
+     5.75
+    ],
+    [
+     0.05,
+     12.4,
+     41.8,
+     5.9,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "top10",
+     "color": "blue",
+     "at": 1.12,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.12,
+     "text": "TOP 10",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      230
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 7.83,
+     "emoji": "❓",
+     "xy": [
+      1500,
+      420
+     ],
+     "size": 120
+    }
+   ],
+   "sfx": [
+    [
+     1.12,
+     "boom",
+     -8
+    ],
+    [
+     7.83,
+     "ding",
+     -6
+    ]
+   ]
+  },
+  {
+   "text": "Decimo posto: la Toscana, con 254.111 cittadini iscritti all'AIRE, l'anagrafe degli italiani residenti all'estero.",
+   "tts": "Decimo posto: la Toscana, con duecentocinquantaquattromilacentoundici cittadini iscritti all'AIRE, l'anagrafe degli italiani residenti all'estero.",
+   "style": "satellite",
+   "chapter": "Posizione 10",
+   "chapter_sub": "Toscana",
+   "camera": [
+    [
+     0,
+     12.4,
+     41.8,
+     5.9
+    ],
+    [
+     0.1,
+     11.214,
+     43.417,
+     7.3,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "TOSCANA",
+     "lonlat": [
+      11.214,
+      43.417
+     ],
+     "size": 64
+    },
+    {
+     "at": 1.75,
+     "text": "254.111",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      230
+     ],
+     "size": 84
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      11.254167,
+      43.771389
+     ],
+     "size": 76
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      11.254167,
+      43.771389
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     1.75,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "È una regione che cresce in fretta: più 5,2% in un solo anno. Solo il Veneto e la Lombardia sono cresciuti di più.",
+   "tts": "È una regione che cresce in fretta: più cinque virgola due per cento in un solo anno. Solo il Veneto e la Lombardia sono cresciuti di più.",
+   "style": "photo",
+   "photo": "foto/firenze/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: PROPOLI87 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Firenze_Panorama_del_Centro_con_il_Duomo_e_Palazzo_Vecchio.jpg)",
+   "tag": "Firenze",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "+5,2% IN UN ANNO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E nel 2025, secondo i dati ISTAT, dalla Toscana sono partiti in 7.631. Quinta regione d'Italia per espatri.",
+   "tts": "E nel duemilaventicinque, secondo i dati ISTAT, dalla Toscana sono partiti in settemilaseicentotrentuno. Quinta regione d'Italia per espatri.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.214,
+     43.417,
+     7.3
+    ],
+    [
+     0.1,
+     11.364,
+     43.477000000000004,
+     7.7,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "7.631 PARTITI NEL 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1414,
+      250
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "E tra chi rientra dall'estero, la Toscana ha una delle quote di donne più alte d'Italia: il 45,9%, seconda solo al Trentino-Alto Adige.",
+   "tts": "E tra chi rientra dall'estero, la Toscana ha una delle quote di donne più alte d'Italia: il quarantacinque virgola nove per cento, seconda solo al Trentino-Alto Adige.",
+   "style": "photo",
+   "photo": "foto/siena/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Giaccai / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Piazza_del_Campo_1_(Siena).jpg)",
+   "tag": "Siena, piazza del Campo",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "DONNE RIENTRATE: 45,9%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1370,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Spostandoci poco più in alto, nono posto: l'Emilia-Romagna, con 292.399 cittadini all'estero.",
+   "tts": "Spostandoci poco più in alto, nono posto: l'Emilia-Romagna, con duecentonovantaduemilatrecentonovantanove cittadini all'estero.",
+   "style": "satellite",
+   "chapter": "Posizione 9",
+   "chapter_sub": "Emilia-Romagna",
+   "camera": [
+    [
+     0,
+     11.364,
+     43.477000000000004,
+     7.7
+    ],
+    [
+     0.1,
+     11.153,
+     44.435,
+     7.3,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "EMILIA-ROMAGNA",
+     "lonlat": [
+      11.153,
+      44.435
+     ],
+     "size": 64
+    },
+    {
+     "at": 3.66,
+     "text": "292.399",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      230
+     ],
+     "size": 84
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      11.342778,
+      44.493889
+     ],
+     "size": 76
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      11.342778,
+      44.493889
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.66,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Insieme a Veneto, Friuli-Venezia Giulia e Trentino-Alto Adige forma il Nord-Est. E il Nord-Est, da solo, conta quasi un italiano all'estero su cinque.",
+   "tts": "Insieme a Veneto, Friuli-Venezia Giulia e Trentino-Alto Adige forma il Nord-Est. E il Nord-Est, da solo, conta quasi un italiano all'estero su cinque.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.053,
+     44.435,
+     7.5
+    ],
+    [
+     0.1,
+     11.8,
+     45.6,
+     6.6,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "nordest",
+     "color": "blue",
+     "at": 0.4,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 7.14,
+     "text": "NORD-EST: 19,9%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      230
+     ],
+     "size": 72
+    }
+   ]
+  },
+  {
+   "text": "Bologna, però, è anche una calamita: tra il 2015 e il 2025 ha guadagnato circa 30 mila giovani laureati arrivati da altre province italiane.",
+   "tts": "Bologna, però, è anche una calamita: tra il duemilaquindici e il duemilaventicinque ha guadagnato circa trenta mila giovani laureati arrivati da altre province italiane.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.303,
+     44.495000000000005,
+     7.7
+    ],
+    [
+     0.1,
+     11.35,
+     44.45,
+     8.6,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_bologna",
+     "color": "blue",
+     "at": 0.3,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.68,
+     "text": "+30.000 GIOVANI LAUREATI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1374,
+      230
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Seconda in Italia, dopo Milano.",
+   "tts": "Seconda in Italia, dopo Milano.",
+   "style": "photo",
+   "photo": "foto/bologna/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Ingo Mehling / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Bologna_-_Piazza_Maggiore_from_Palazzo_Comunale.jpg)",
+   "tag": "Bologna, piazza Maggiore",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "2ª IN ITALIA",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ma attenzione: non tutti gli italiani all'estero sono partiti dall'Italia. Quasi 2 milioni e 767 mila sono iscritti all'AIRE perché sono nati all'estero, da famiglie italiane.",
+   "tts": "Ma attenzione: non tutti gli italiani all'estero sono partiti dall'Italia. Quasi due milioni e settecentosessantasette mila sono iscritti all'AIRE perché sono nati all'estero, da famiglie italiane.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.35,
+     44.45,
+     8.6
+    ],
+    [
+     0.1,
+     11.053,
+     44.495000000000005,
+     7.5,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "NATI ALL'ESTERO: 2.767.000",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1335,
+      250
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Quelli partiti per espatrio, invece, sono più di 3 milioni.",
+   "tts": "Quelli partiti per espatrio, invece, sono più di tre milioni.",
+   "style": "photo",
+   "photo": "foto/parma/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Carlo Ferrari. / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Duomo_e_Battistero_di_Parma.jpg)",
+   "tag": "Parma",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "PER ESPATRIO: OLTRE 3 MILIONI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1218,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ottavo posto: la Puglia, con 397.329 cittadini all'estero. Qui c'è un dettaglio curioso.",
+   "tts": "Ottavo posto: la Puglia, con trecentonovantasettemilatrecentoventinove cittadini all'estero. Qui c'è un dettaglio curioso.",
+   "style": "satellite",
+   "chapter": "Posizione 8",
+   "chapter_sub": "Puglia",
+   "camera": [
+    [
+     0,
+     11.053,
+     44.495000000000005,
+     7.5
+    ],
+    [
+     0.1,
+     16.82,
+     40.872,
+     7.0,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "PUGLIA",
+     "lonlat": [
+      16.82,
+      40.872
+     ],
+     "size": 64
+    },
+    {
+     "at": 2.0,
+     "text": "397.329",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      230
+     ],
+     "size": 84
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      16.866667,
+      41.125278
+     ],
+     "size": 76
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      16.866667,
+      41.125278
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.0,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Tra chi è partito nel 2025, le donne in Puglia erano il 42,7%: la quota più bassa d'Italia.",
+   "tts": "Tra chi è partito nel duemilaventicinque, le donne in Puglia erano il quarantadue virgola sette per cento: la quota più bassa d'Italia.",
+   "style": "photo",
+   "photo": "foto/polignano/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Pasquale Alberto Carone / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Chiesa_Matrice_nel_cuore_di_Polignano_a_Mare_all%27alba.jpg)",
+   "tag": "Polignano a Mare",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "DONNE 42,7%: LA QUOTA PIÙ BASSA",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1174,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "All'opposto ci sono le province autonome di Trento e Bolzano, dove le donne sono quasi la metà di chi parte.",
+   "tts": "All'opposto ci sono le province autonome di Trento e Bolzano, dove le donne sono quasi la metà di chi parte.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.97,
+     40.932,
+     7.4
+    ],
+    [
+     0.1,
+     11.3,
+     46.4,
+     7.4,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "trentino",
+     "color": "blue",
+     "at": 0.3,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "TRENTO 48,5% · BOLZANO 48,4%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1295,
+      250
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "E in tutta Italia le donne partono sempre di più. Dal 2006 a oggi, le cittadine italiane all'estero sono cresciute del 123,4%, gli uomini del 104,8%.",
+   "tts": "E in tutta Italia le donne partono sempre di più. Dal duemilasei a oggi, le cittadine italiane all'estero sono cresciute del centoventitré virgola quattro per cento, gli uomini del centoquattro virgola otto per cento.",
+   "style": "photo",
+   "photo": "foto/alberobello/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Berthold Werner / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Alberobello_BW_2016-10-16_13-44-51.jpg)",
+   "tag": "Alberobello, i trulli",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "DONNE +123,4% DAL 2006",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1370,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Oggi sono 3,2 milioni: il 48,4% degli italiani all'estero.",
+   "tts": "Oggi sono tre virgola due milioni: il quarantotto virgola quattro per cento degli italiani all'estero.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.3,
+     46.4,
+     7.4
+    ],
+    [
+     0.1,
+     16.72,
+     40.932,
+     7.2,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "3,2 MILIONI DI DONNE · 48,4%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1295,
+      250
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "E spostandoci verso il Gargano, la provincia di Foggia, in dieci anni, ha perso circa 12 mila giovani laureati, trasferiti in altre province italiane.",
+   "tts": "E spostandoci verso il Gargano, la provincia di Foggia, in dieci anni, ha perso circa dodici mila giovani laureati, trasferiti in altre province italiane.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.72,
+     40.872,
+     7.4
+    ],
+    [
+     0.1,
+     15.6,
+     41.5,
+     8.3,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_foggia",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.77,
+     "text": "-12.000 GIOVANI LAUREATI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1374,
+      230
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Settimo posto, per pochissimo: il Piemonte, con 401.301 cittadini all'estero. Appena 3.972 più della Puglia.",
+   "tts": "Settimo posto, per pochissimo: il Piemonte, con quattrocentounomilatrecentouno cittadini all'estero. Appena tremilanovecentosettantadue più della Puglia.",
+   "style": "satellite",
+   "chapter": "Posizione 7",
+   "chapter_sub": "Piemonte",
+   "camera": [
+    [
+     0,
+     7.835,
+     45.263,
+     7.2
+    ],
+    [
+     0.1,
+     12.4,
+     43.2,
+     6.3,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "r_puglia",
+     "color": "red",
+     "at": 5.89,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "401.301",
+     "lonlat": [
+      7.835,
+      45.263
+     ],
+     "tag": true,
+     "bg": "blue",
+     "size": 48
+    },
+    {
+     "at": 5.89,
+     "text": "397.329",
+     "lonlat": [
+      16.82,
+      40.872
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 48
+    },
+    {
+     "at": 4.95,
+     "text": "+3.972",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      230
+     ],
+     "size": 84
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      7.676111,
+      45.079167
+     ],
+     "size": 76
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      7.676111,
+      45.079167
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.0,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Una volta, il Piemonte era tra le terre da cui si partiva di più.",
+   "tts": "Una volta, il Piemonte era tra le terre da cui si partiva di più.",
+   "style": "photo",
+   "photo": "foto/torino/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Abbrey82 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Mole_Antonelliana_di_sera.jpg)",
+   "tag": "Torino"
+  },
+  {
+   "text": "Tra il 1876 e il 1900, più di un emigrante italiano su otto era piemontese.",
+   "tts": "Tra il milleottocentosettantasei e il millenovecento, più di un emigrante italiano su otto era piemontese.",
+   "style": "vintage",
+   "camera": [
+    [
+     0,
+     12.299999999999999,
+     42.6,
+     5.4,
+     0.6
+    ],
+    [
+     0.6,
+     12.6,
+     42.4,
+     5.9,
+     2.6
+    ]
+   ],
+   "vintage_land": [
+    "europe"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "1876 – 1900",
+    "y": 170,
+    "size": 120
+   },
+   "fills": [
+    {
+     "geom": "ottocento3",
+     "color": "red",
+     "at": 0.8,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.36,
+     "text": "PIEMONTE 13,5%",
+     "lonlat": [
+      7.835,
+      45.263
+     ],
+     "size": 54,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      40,
+      30,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Oggi invece si parte con la valigia e il computer. Nel 2025 dal Piemonte sono partiti in 8.020: quarta regione d'Italia.",
+   "tts": "Oggi invece si parte con la valigia e il computer. Nel duemilaventicinque dal Piemonte sono partiti in ottomilaventi: quarta regione d'Italia.",
+   "style": "photo",
+   "photo": "foto/langhe/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Alessandra Cimatti / Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Vineyards_in_Langhe.jpg)",
+   "tag": "Langhe",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "8.020 PARTITI NEL 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1370,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Chi parte ha di solito intorno ai 30 anni: l'età mediana è 31 anni per gli uomini, 30 per le donne.",
+   "tts": "Chi parte ha di solito intorno ai trenta anni: l'età mediana è trentuno anni per gli uomini, trenta per le donne.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.6,
+     42.4,
+     5.9
+    ],
+    [
+     0.1,
+     7.735,
+     45.323,
+     7.4,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "ETÀ MEDIANA: 31 E 30 ANNI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1355,
+      250
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "E circa due su tre hanno almeno il diploma. E Torino è tra le prime sei province italiane per partenze verso l'estero.",
+   "tts": "E circa due su tre hanno almeno il diploma. E Torino è tra le prime sei province italiane per partenze verso l'estero.",
+   "style": "photo",
+   "photo": "foto/torino/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Zairon / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Torino_Mole_Antonelliana_Esterno_9.jpg)",
+   "tag": "Torino, Mole Antonelliana",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "TORINO: TRA LE PRIME 6",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1370,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Sesto posto: la Calabria, con 475.159 cittadini all'estero. Su questa regione torneremo alla fine, perché nasconde un numero importante.",
+   "tts": "Sesto posto: la Calabria, con quattrocentosettantacinquemilacentocinquantanove cittadini all'estero. Su questa regione torneremo alla fine, perché nasconde un numero importante.",
+   "style": "satellite",
+   "chapter": "Posizione 6",
+   "chapter_sub": "Calabria",
+   "camera": [
+    [
+     0,
+     7.735,
+     45.323,
+     7.4
+    ],
+    [
+     0.1,
+     16.643,
+     39.03,
+     7.4,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_calabria",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "CALABRIA",
+     "lonlat": [
+      16.643,
+      39.03
+     ],
+     "size": 64
+    },
+    {
+     "at": 1.96,
+     "text": "475.159",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      230
+     ],
+     "size": 84
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      15.65,
+      38.114439
+     ],
+     "size": 76
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      15.65,
+      38.114439
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     1.96,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Nei primi anni del Novecento, il primato dell'emigrazione passò al Sud. Quasi 3 milioni di persone partirono soltanto da Calabria, Campania, Puglia e Sicilia.",
+   "tts": "Nei primi anni del Novecento, il primato dell'emigrazione passò al Sud. Quasi tre milioni di persone partirono soltanto da Calabria, Campania, Puglia e Sicilia.",
+   "style": "vintage",
+   "camera": [
+    [
+     0,
+     12.299999999999999,
+     42.6,
+     5.4,
+     0.6
+    ],
+    [
+     0.6,
+     12.6,
+     42.4,
+     5.9,
+     2.6
+    ]
+   ],
+   "vintage_land": [
+    "europe"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "1900 – 1920",
+    "y": 170,
+    "size": 120
+   },
+   "fills": [
+    {
+     "geom": "sud4",
+     "color": "red",
+     "at": 0.8,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.97,
+     "text": "QUASI 3 MILIONI",
+     "xy": [
+      960,
+      320
+     ],
+     "size": 70,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      40,
+      30,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Le navi andavano soprattutto verso le Americhe: Argentina, Stati Uniti e Brasile. E oggi?",
+   "tts": "Le navi andavano soprattutto verso le Americhe: Argentina, Stati Uniti e Brasile. E oggi?",
+   "style": "vintage",
+   "camera": [
+    [
+     0,
+     0.0,
+     30.0,
+     3.2,
+     0.6
+    ],
+    [
+     0.6,
+     -25.0,
+     5.0,
+     2.6,
+     3.0
+    ]
+   ],
+   "vintage_land": [
+    "mondo"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "1900",
+    "y": 170,
+    "size": 120
+   },
+   "fills": [
+    {
+     "geom": "argentina",
+     "color": "red",
+     "at": 3.17,
+     "alpha": 0.5
+    },
+    {
+     "geom": "usa",
+     "color": "red",
+     "at": 3.89,
+     "alpha": 0.5
+    },
+    {
+     "geom": "brazil",
+     "color": "red",
+     "at": 4.82,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.17,
+     "text": "Argentina",
+     "lonlat": [
+      -58.4,
+      -34.6
+     ],
+     "dy": -55,
+     "size": 46,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      40,
+      30,
+      20
+     ]
+    },
+    {
+     "at": 3.89,
+     "text": "Stati Uniti",
+     "lonlat": [
+      -74.0,
+      40.7
+     ],
+     "dy": -55,
+     "size": 46,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      40,
+      30,
+      20
+     ]
+    },
+    {
+     "at": 4.82,
+     "text": "Brasile",
+     "lonlat": [
+      -46.3,
+      -23.9
+     ],
+     "dy": -55,
+     "size": 46,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      40,
+      30,
+      20
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "id": "nave0",
+     "at": 0.8,
+     "dur": 3.0,
+     "pts": [
+      [
+       12.0,
+       40.5
+      ],
+      [
+       5.0,
+       38.0
+      ],
+      [
+       -6.0,
+       36.0
+      ],
+      [
+       -20.0,
+       25.0
+      ],
+      [
+       -58.4,
+       -34.6
+      ]
+     ]
+    },
+    {
+     "id": "nave1",
+     "at": 1.2000000000000002,
+     "dur": 3.0,
+     "pts": [
+      [
+       12.0,
+       40.5
+      ],
+      [
+       5.0,
+       38.0
+      ],
+      [
+       -6.0,
+       36.0
+      ],
+      [
+       -20.0,
+       25.0
+      ],
+      [
+       -74.0,
+       40.7
+      ]
+     ]
+    },
+    {
+     "id": "nave2",
+     "at": 1.6,
+     "dur": 3.0,
+     "pts": [
+      [
+       12.0,
+       40.5
+      ],
+      [
+       5.0,
+       38.0
+      ],
+      [
+       -6.0,
+       36.0
+      ],
+      [
+       -20.0,
+       25.0
+      ],
+      [
+       -46.3,
+       -23.9
+      ]
+     ]
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.8,
+     "emoji": "🚢",
+     "follow": "nave0",
+     "size": 60
+    },
+    {
+     "at": 1.2000000000000002,
+     "emoji": "🚢",
+     "follow": "nave1",
+     "size": 60
+    },
+    {
+     "at": 1.6,
+     "emoji": "🚢",
+     "follow": "nave2",
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Si parte ancora, ma spesso senza lasciare l'Italia.",
+   "tts": "Si parte ancora, ma spesso senza lasciare l'Italia.",
+   "style": "photo",
+   "photo": "foto/tropea/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto:  / Wikimedia Commons, CC BY-SA 2.5 (https://commons.wikimedia.org/wiki/File:Cliff_at_Tropea,_Italy,_Sep_2005.jpg)",
+   "tag": "Tropea"
+  },
+  {
+   "text": "Tra il 2015 e il 2025, più di un milione di persone si sono trasferite dal Mezzogiorno al Centro-Nord.",
+   "tts": "Tra il duemilaquindici e il duemilaventicinque, più di un milione di persone si sono trasferite dal Mezzogiorno al Centro-Nord.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.543,
+     39.09,
+     7.6000000000000005
+    ],
+    [
+     0.1,
+     13.0,
+     42.0,
+     5.9,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "mezzogiorno",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.8,
+     "text": "OLTRE 1.000.000 VERSO IL CENTRO-NORD",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1200,
+      200
+     ],
+     "size": 50
+    }
+   ],
+   "routes": [
+    {
+     "id": "nord",
+     "at": 0.8,
+     "dur": 2.5,
+     "pts": [
+      [
+       15.8,
+       39.6
+      ],
+      [
+       14.6,
+       41.0
+      ],
+      [
+       12.6,
+       42.6
+      ],
+      [
+       11.0,
+       44.5
+      ],
+      [
+       9.4,
+       45.4
+      ]
+     ]
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.8,
+     "emoji": "🚗",
+     "follow": "nord",
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Meno di 590 mila hanno fatto il percorso inverso.",
+   "tts": "Meno di cinquecentonovanta mila hanno fatto il percorso inverso.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.543,
+     39.03,
+     7.800000000000001
+    ],
+    [
+     0.1,
+     13.0,
+     42.0,
+     5.9,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "mezzogiorno",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.4,
+     "text": "MENO DI 590.000 VERSO SUD",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1300,
+      200
+     ],
+     "size": 54
+    }
+   ],
+   "routes": [
+    {
+     "id": "sud",
+     "at": 0.5,
+     "dur": 2.5,
+     "pts": [
+      [
+       9.4,
+       45.4
+      ],
+      [
+       11.0,
+       44.5
+      ],
+      [
+       12.6,
+       42.6
+      ],
+      [
+       14.6,
+       41.0
+      ],
+      [
+       15.8,
+       39.6
+      ]
+     ]
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "🚗",
+     "follow": "sud",
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "La provincia di Cosenza, in quei dieci anni, ha perso circa 11 mila giovani laureati, trasferiti in altre province italiane.",
+   "tts": "La provincia di Cosenza, in quei dieci anni, ha perso circa undici mila giovani laureati, trasferiti in altre province italiane.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.793,
+     39.09,
+     7.4
+    ],
+    [
+     0.1,
+     16.3,
+     39.5,
+     8.2,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_cosenza",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.06,
+     "text": "-11.000 GIOVANI LAUREATI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1374,
+      230
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Quinto posto: il Lazio, con 529.405 cittadini all'estero. Roma è la seconda provincia d'Italia per partenze verso l'estero, subito dopo Milano.",
+   "tts": "Quinto posto: il Lazio, con cinquecentoventinovemilaquattrocentocinque cittadini all'estero. Roma è la seconda provincia d'Italia per partenze verso l'estero, subito dopo Milano.",
+   "style": "satellite",
+   "chapter": "Posizione 5",
+   "chapter_sub": "Lazio",
+   "camera": [
+    [
+     0,
+     16.3,
+     39.5,
+     8.2
+    ],
+    [
+     0.1,
+     12.501,
+     42.02,
+     7.5,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_calabria",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lazio",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "LAZIO",
+     "lonlat": [
+      12.501,
+      42.02
+     ],
+     "size": 64
+    },
+    {
+     "at": 1.93,
+     "text": "529.405",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      230
+     ],
+     "size": 84
+    },
+    {
+     "at": 3.4,
+     "text": "ROMA: 2ª PER PARTENZE",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1434,
+      360
+     ],
+     "size": 60
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      12.482778,
+      41.893056
+     ],
+     "size": 76
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      12.482778,
+      41.893056
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     1.93,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ma il Lazio è anche una regione dove si torna. Nel 2025 i rimpatri sono stati 4.938: terzo posto in Italia.",
+   "tts": "Ma il Lazio è anche una regione dove si torna. Nel duemilaventicinque i rimpatri sono stati quattromilanovecentotrentotto: terzo posto in Italia.",
+   "style": "photo",
+   "photo": "foto/roma/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Wilfredor / Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:View_of_Colosseo_from_Ponte_degli_Annibaldi.jpg)",
+   "tag": "Roma, il Colosseo",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "4.938 RIMPATRI NEL 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1349,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E Roma attira giovani da tutto il Paese: tra il 2015 e il 2025 ha guadagnato circa 27 mila giovani laureati da altre province.",
+   "tts": "E Roma attira giovani da tutto il Paese: tra il duemilaquindici e il duemilaventicinque ha guadagnato circa ventisette mila giovani laureati da altre province.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.651,
+     42.080000000000005,
+     7.9
+    ],
+    [
+     0.1,
+     12.6,
+     41.9,
+     8.4,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_roma",
+     "color": "blue",
+     "at": 0.3,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.63,
+     "text": "+27.000 GIOVANI LAUREATI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1374,
+      230
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Terza in Italia, dopo Milano e Bologna.",
+   "tts": "Terza in Italia, dopo Milano e Bologna.",
+   "style": "photo",
+   "photo": "foto/trevi/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Wilfredor / Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:Fontaine_Trevi_-_Rome.jpg)",
+   "tag": "Roma, Fontana di Trevi"
+  },
+  {
+   "text": "Numeri alla mano, nel 2025 sono partiti dall'Italia 109.004 cittadini italiani. E ne sono rientrati 56.451.",
+   "tts": "Numeri alla mano, nel duemilaventicinque sono partiti dall'Italia centonovemilaquattro cittadini italiani. E ne sono rientrati cinquantaseimilaquattrocentocinquantuno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.6,
+     41.9,
+     8.4
+    ],
+    [
+     0.1,
+     12.401,
+     42.080000000000005,
+     7.7,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_calabria",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lazio",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "109.004 PARTITI · 56.451 RIENTRATI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1176,
+      250
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Per ogni due italiani che partono, insomma, più di uno fa il viaggio al contrario.",
+   "tts": "Per ogni due italiani che partono, insomma, più di uno fa il viaggio al contrario.",
+   "style": "photo",
+   "photo": "foto/roma/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Paolo Costa Baldi / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Colosseo_di_Roma_panoramic.jpg)",
+   "tag": "Colosseo"
+  },
+  {
+   "text": "Quarto posto: la Campania, con 600.358 cittadini all'estero. È una lunga storia.",
+   "tts": "Quarto posto: la Campania, con seicentomilatrecentocinquantotto cittadini all'estero. È una lunga storia.",
+   "style": "satellite",
+   "chapter": "Posizione 4",
+   "chapter_sub": "Campania",
+   "camera": [
+    [
+     0,
+     12.401,
+     42.080000000000005,
+     7.7
+    ],
+    [
+     0.1,
+     14.917,
+     40.748,
+     7.6,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_calabria",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lazio",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_campania",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "CAMPANIA",
+     "lonlat": [
+      14.917,
+      40.748
+     ],
+     "size": 64
+    },
+    {
+     "at": 2.15,
+     "text": "600.358",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      230
+     ],
+     "size": 84
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      14.248611,
+      40.835833
+     ],
+     "size": 76
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      14.248611,
+      40.835833
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.15,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Secondo le stime storiche, in un secolo, dal 1876 al 1976, dalla Campania partirono circa 2 milioni e mezzo di persone.",
+   "tts": "Secondo le stime storiche, in un secolo, dal milleottocentosettantasei al millenovecentosettantasei, dalla Campania partirono circa due milioni e mezzo di persone.",
+   "style": "vintage",
+   "camera": [
+    [
+     0,
+     14.616999999999999,
+     40.948,
+     6.5,
+     0.6
+    ],
+    [
+     0.6,
+     14.917,
+     40.748,
+     7.0,
+     2.6
+    ]
+   ],
+   "vintage_land": [
+    "europe"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "1876 – 1976",
+    "y": 170,
+    "size": 120
+   },
+   "fills": [
+    {
+     "geom": "r_campania",
+     "color": "red",
+     "at": 0.8,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.66,
+     "text": "CIRCA 2.500.000",
+     "xy": [
+      960,
+      320
+     ],
+     "size": 70,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      40,
+      30,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Napoli è quarta in Italia per partenze verso l'estero, dopo Milano, Roma e Torino.",
+   "tts": "Napoli è quarta in Italia per partenze verso l'estero, dopo Milano, Roma e Torino.",
+   "style": "photo",
+   "photo": "foto/napoli/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Paolo Villa / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:05_2023_Napoli_ITA_Golfo_di_Napoli_Vesuvio_-_photo_Paolo_Villa_FO231785.jpg)",
+   "tag": "Golfo di Napoli",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "NAPOLI: 4ª PER PARTENZE",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1349,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ma la provincia di Napoli è anche quella che perde più giovani laureati verso il resto d'Italia: circa 34 mila in dieci anni, dal 2015 al 2025.",
+   "tts": "Ma la provincia di Napoli è anche quella che perde più giovani laureati verso il resto d'Italia: circa trentaquattro mila in dieci anni, dal duemilaquindici al duemilaventicinque.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.817,
+     40.748,
+     7.6
+    ],
+    [
+     0.1,
+     14.3,
+     40.85,
+     9.0,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_napoli",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 8.16,
+     "text": "-34.000 GIOVANI LAUREATI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1374,
+      230
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Nessun'altra provincia, da Nord a Sud, ne ha persi tanti.",
+   "tts": "Nessun'altra provincia, da Nord a Sud, ne ha persi tanti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.817,
+     40.808,
+     7.8
+    ],
+    [
+     0.1,
+     14.3,
+     40.85,
+     9.0,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_napoli",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.6,
+     "text": "-34.000 GIOVANI LAUREATI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1374,
+      230
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "E siamo sul podio. Terzo posto: il Veneto, con 659.980 cittadini all'estero.",
+   "tts": "E siamo sul podio. Terzo posto: il Veneto, con seicentocinquantanovemilanovecentottanta cittadini all'estero.",
+   "style": "satellite",
+   "chapter": "Posizione 3",
+   "chapter_sub": "Veneto",
+   "camera": [
+    [
+     0,
+     14.3,
+     40.85,
+     9.0
+    ],
+    [
+     0.1,
+     12.097,
+     45.736,
+     7.4,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_calabria",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lazio",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_campania",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_veneto",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "VENETO",
+     "lonlat": [
+      12.097,
+      45.736
+     ],
+     "size": 64
+    },
+    {
+     "at": 3.31,
+     "text": "659.980",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      230
+     ],
+     "size": 84
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      12.331944,
+      45.439722
+     ],
+     "size": 76
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      12.331944,
+      45.439722
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.31,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ed è la regione che cresce più di tutte: più 7,5% in un anno.",
+   "tts": "Ed è la regione che cresce più di tutte: più sette virgola cinque per cento in un anno.",
+   "style": "photo",
+   "photo": "foto/venezia/05.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Marc Ryckaert (MJJR) / Wikimedia Commons, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Venezia_Canal_Grande_R01.jpg)",
+   "tag": "Venezia, Canal Grande",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "+7,5% IN UN ANNO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "In numeri, 46 mila iscritti in più. Non è una storia nuova.",
+   "tts": "In numeri, quarantasei mila iscritti in più. Non è una storia nuova.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.097,
+     45.736,
+     7.4
+    ],
+    [
+     0.1,
+     12.247,
+     45.796,
+     7.800000000000001,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_calabria",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lazio",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_campania",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_veneto",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "+46.000 ISCRITTI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      250
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Secondo le stime storiche, dal 1876 al 1976 dal Veneto partirono circa 3 milioni e 300 mila persone: la regione italiana con più emigrazione di quel secolo.",
+   "tts": "Secondo le stime storiche, dal milleottocentosettantasei al millenovecentosettantasei dal Veneto partirono circa tre milioni e trecento mila persone: la regione italiana con più emigrazione di quel secolo.",
+   "style": "vintage",
+   "camera": [
+    [
+     0,
+     11.796999999999999,
+     45.936,
+     6.300000000000001,
+     0.6
+    ],
+    [
+     0.6,
+     12.097,
+     45.736,
+     6.800000000000001,
+     2.6
+    ]
+   ],
+   "vintage_land": [
+    "europe"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "1876 – 1976",
+    "y": 170,
+    "size": 120
+   },
+   "fills": [
+    {
+     "geom": "r_veneto",
+     "color": "red",
+     "at": 0.8,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.16,
+     "text": "CIRCA 3.300.000",
+     "xy": [
+      960,
+      320
+     ],
+     "size": 70,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      40,
+      30,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Tra il 1876 e il 1900, quasi un emigrante italiano su cinque era veneto.",
+   "tts": "Tra il milleottocentosettantasei e il millenovecento, quasi un emigrante italiano su cinque era veneto.",
+   "style": "vintage",
+   "camera": [
+    [
+     0,
+     12.299999999999999,
+     42.6,
+     5.4,
+     0.6
+    ],
+    [
+     0.6,
+     12.6,
+     42.4,
+     5.9,
+     2.6
+    ]
+   ],
+   "vintage_land": [
+    "europe"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "1876 – 1900",
+    "y": 170,
+    "size": 120
+   },
+   "fills": [
+    {
+     "geom": "ottocento3",
+     "color": "red",
+     "at": 0.8,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.16,
+     "text": "VENETO 17,9%",
+     "lonlat": [
+      12.097,
+      45.736
+     ],
+     "size": 54,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      40,
+      30,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Andavano soprattutto in America Latina, in Brasile e in Argentina.",
+   "tts": "Andavano soprattutto in America Latina, in Brasile e in Argentina.",
+   "style": "vintage",
+   "camera": [
+    [
+     0,
+     0.0,
+     30.0,
+     3.2,
+     0.6
+    ],
+    [
+     0.6,
+     -25.0,
+     5.0,
+     2.6,
+     3.0
+    ]
+   ],
+   "vintage_land": [
+    "mondo"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "1900",
+    "y": 170,
+    "size": 120
+   },
+   "fills": [
+    {
+     "geom": "argentina",
+     "color": "red",
+     "at": 3.56,
+     "alpha": 0.5
+    },
+    {
+     "geom": "brazil",
+     "color": "red",
+     "at": 2.73,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.56,
+     "text": "Argentina",
+     "lonlat": [
+      -58.4,
+      -34.6
+     ],
+     "dy": -55,
+     "size": 46,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      40,
+      30,
+      20
+     ]
+    },
+    {
+     "at": 2.73,
+     "text": "Brasile",
+     "lonlat": [
+      -46.3,
+      -23.9
+     ],
+     "dy": -55,
+     "size": 46,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      40,
+      30,
+      20
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "id": "nave0",
+     "at": 0.8,
+     "dur": 3.0,
+     "pts": [
+      [
+       12.0,
+       40.5
+      ],
+      [
+       5.0,
+       38.0
+      ],
+      [
+       -6.0,
+       36.0
+      ],
+      [
+       -20.0,
+       25.0
+      ],
+      [
+       -58.4,
+       -34.6
+      ]
+     ]
+    },
+    {
+     "id": "nave1",
+     "at": 1.2000000000000002,
+     "dur": 3.0,
+     "pts": [
+      [
+       12.0,
+       40.5
+      ],
+      [
+       5.0,
+       38.0
+      ],
+      [
+       -6.0,
+       36.0
+      ],
+      [
+       -20.0,
+       25.0
+      ],
+      [
+       -46.3,
+       -23.9
+      ]
+     ]
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.8,
+     "emoji": "🚢",
+     "follow": "nave0",
+     "size": 60
+    },
+    {
+     "at": 1.2000000000000002,
+     "emoji": "🚢",
+     "follow": "nave1",
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "E oggi il Brasile è il terzo Paese al mondo per cittadini italiani residenti: più di 760 mila.",
+   "tts": "E oggi il Brasile è il terzo Paese al mondo per cittadini italiani residenti: più di settecentosessanta mila.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.247,
+     45.796,
+     7.4
+    ],
+    [
+     0.1,
+     -22.0,
+     5.0,
+     3.0,
+     2.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "brazil",
+     "color": "red",
+     "at": 0.4,
+     "alpha": 0.5
+    },
+    {
+     "geom": "argentina",
+     "color": "red",
+     "at": 0.6,
+     "alpha": 0.5
+    },
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 0.6,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.5,
+     "text": "BRASILE 760.000+",
+     "lonlat": [
+      -50.0,
+      -10.0
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 44
+    },
+    {
+     "at": 0.6,
+     "text": "ARGENTINA 1.000.000+",
+     "lonlat": [
+      -64.0,
+      -36.0
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 44
+    },
+    {
+     "at": 0.6,
+     "text": "GERMANIA 855.000",
+     "lonlat": [
+      10.4,
+      53.0
+     ],
+     "dy": -40,
+     "tag": true,
+     "bg": "red",
+     "size": 44
+    }
+   ]
+  },
+  {
+   "text": "Dopo l'Argentina, con più di un milione, e la Germania.",
+   "tts": "Dopo l'Argentina, con più di un milione, e la Germania.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.997,
+     45.736,
+     7.6000000000000005
+    ],
+    [
+     0.1,
+     -22.0,
+     5.0,
+     3.0,
+     2.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "brazil",
+     "color": "red",
+     "at": 0.4,
+     "alpha": 0.5
+    },
+    {
+     "geom": "argentina",
+     "color": "red",
+     "at": 0.53,
+     "alpha": 0.5
+    },
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 3.51,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.5,
+     "text": "BRASILE 760.000+",
+     "lonlat": [
+      -50.0,
+      -10.0
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 44
+    },
+    {
+     "at": 0.53,
+     "text": "ARGENTINA 1.000.000+",
+     "lonlat": [
+      -64.0,
+      -36.0
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 44
+    },
+    {
+     "at": 3.51,
+     "text": "GERMANIA 855.000",
+     "lonlat": [
+      10.4,
+      53.0
+     ],
+     "dy": -40,
+     "tag": true,
+     "bg": "red",
+     "size": 44
+    }
+   ]
+  },
+  {
+   "text": "Poi, dagli anni Settanta, l'industria ha trasformato il Veneto da terra di emigrazione a terra di immigrazione.",
+   "tts": "Poi, dagli anni Settanta, l'industria ha trasformato il Veneto da terra di emigrazione a terra di immigrazione.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -22.0,
+     5.0,
+     3.0
+    ],
+    [
+     0.1,
+     11.997,
+     45.796,
+     7.800000000000001,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_calabria",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lazio",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_campania",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_veneto",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Ma si continua a partire. Nel 2025 dal Veneto sono partiti in 10.982: secondo posto in Italia.",
+   "tts": "Ma si continua a partire. Nel duemilaventicinque dal Veneto sono partiti in diecimilanovecentottantadue: secondo posto in Italia.",
+   "style": "photo",
+   "photo": "foto/verona/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: FedeJ12 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Verona_Arena_Photo.jpg)",
+   "tag": "Verona, l'Arena",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "10.982 PARTITI NEL 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1349,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E Treviso è tra le prime sei province per partenze.",
+   "tts": "E Treviso è tra le prime sei province per partenze.",
+   "style": "photo",
+   "photo": "foto/treviso/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Didier Descouens / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Piazza_dei_Signori_e_Palazzo_dei_Trecento.jpg)",
+   "tag": "Treviso, piazza dei Signori",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "TREVISO: TRA LE PRIME 6",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1349,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Secondo posto: la Lombardia, con 726.252 cittadini all'estero. Ma se guardiamo solo a chi è partito nell'ultimo anno, la Lombardia è prima.",
+   "tts": "Secondo posto: la Lombardia, con settecentoventiseimiladuecentocinquantadue cittadini all'estero. Ma se guardiamo solo a chi è partito nell'ultimo anno, la Lombardia è prima.",
+   "style": "satellite",
+   "chapter": "Posizione 2",
+   "chapter_sub": "Lombardia",
+   "camera": [
+    [
+     0,
+     11.997,
+     45.796,
+     7.800000000000001
+    ],
+    [
+     0.1,
+     9.679,
+     45.658,
+     7.3,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_calabria",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lazio",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_campania",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_veneto",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lombardia",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "LOMBARDIA",
+     "lonlat": [
+      9.679,
+      45.658
+     ],
+     "size": 64
+    },
+    {
+     "at": 2.39,
+     "text": "726.252",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      230
+     ],
+     "size": 84
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      9.19,
+      45.466944
+     ],
+     "size": 76
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      9.19,
+      45.466944
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.39,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E di molto. Nel 2025, secondo i dati ISTAT, dalla Lombardia sono partiti in 21.545.",
+   "tts": "E di molto. Nel duemilaventicinque, secondo i dati ISTAT, dalla Lombardia sono partiti in ventunomilacinquecentoquarantacinque.",
+   "style": "photo",
+   "photo": "foto/milano/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Jakub Hałun / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:20110724_Milan_Cathedral_5266.jpg)",
+   "tag": "Milano, il Duomo",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "21.545 PARTITI NEL 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1349,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Quasi un espatrio su cinque, in tutta Italia. È quasi il doppio del Veneto, che è secondo.",
+   "tts": "Quasi un espatrio su cinque, in tutta Italia. È quasi il doppio del Veneto, che è secondo.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.679,
+     45.658,
+     7.3
+    ],
+    [
+     0.1,
+     9.829,
+     45.718,
+     7.7,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_calabria",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lazio",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_campania",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_veneto",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lombardia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "QUASI 1 ESPATRIO SU 5",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1434,
+      250
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Milano è la prima provincia d'Italia per partenze verso l'estero. E anche Bergamo è tra le prime sei.",
+   "tts": "Milano è la prima provincia d'Italia per partenze verso l'estero. E anche Bergamo è tra le prime sei.",
+   "style": "photo",
+   "photo": "foto/bergamo/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Ввласенко / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:The_Upper_City_of_Bergamo._View_from_Via_al_Castello._Italy.jpg)",
+   "tag": "Bergamo",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "MILANO: 1ª PER PARTENZE",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1349,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Milano, Roma, Torino, Napoli, Treviso e Bergamo: queste sei province, insieme, fanno quasi un quarto di tutte le partenze.",
+   "tts": "Milano, Roma, Torino, Napoli, Treviso e Bergamo: queste sei province, insieme, fanno quasi un quarto di tutte le partenze.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.579,
+     45.718,
+     7.5
+    ],
+    [
+     0.1,
+     11.2,
+     43.3,
+     5.9,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_sei",
+     "color": "blue",
+     "at": 0.3,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.95,
+     "text": "QUASI 1 PARTENZA SU 4",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1406,
+      230
+     ],
+     "size": 64
+    }
+   ]
+  },
+  {
+   "text": "Eppure Milano attira anche chi arriva: tra il 2015 e il 2025 ha guadagnato circa 81 mila giovani laureati da altre province italiane.",
+   "tts": "Eppure Milano attira anche chi arriva: tra il duemilaquindici e il duemilaventicinque ha guadagnato circa ottantuno mila giovani laureati da altre province italiane.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.579,
+     45.658,
+     7.7
+    ],
+    [
+     0.1,
+     9.15,
+     45.45,
+     9.0,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "p_milano",
+     "color": "blue",
+     "at": 0.3,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.88,
+     "text": "+81.000 GIOVANI LAUREATI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1374,
+      230
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "E la Lombardia è anche la regione dove si torna di più: 10.415 rimpatri nel 2025.",
+   "tts": "E la Lombardia è anche la regione dove si torna di più: diecimilaquattrocentoquindici rimpatri nel duemilaventicinque.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.15,
+     45.45,
+     9.0
+    ],
+    [
+     0.1,
+     9.829,
+     45.718,
+     7.3,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_calabria",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lazio",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_campania",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_veneto",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lombardia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "10.415 RIMPATRI NEL 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1374,
+      250
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "E dove si va, oggi? Nel 2025 la prima meta è stata la Spagna, con 13.244 espatri.",
+   "tts": "E dove si va, oggi? Nel duemilaventicinque la prima meta è stata la Spagna, con tredicimiladuecentoquarantaquattro espatri.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.579,
+     45.658,
+     7.5
+    ],
+    [
+     0.1,
+     11.0,
+     45.0,
+     4.7,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 4.76,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.76,
+     "text": "1ª SPAGNA 13.244",
+     "lonlat": [
+      -3.7,
+      40.2
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 46
+    }
+   ]
+  },
+  {
+   "text": "Poi Germania e Svizzera. Chi parte, quasi sempre, è giovane.",
+   "tts": "Poi Germania e Svizzera. Chi parte, quasi sempre, è giovane.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.579,
+     45.718,
+     7.7
+    ],
+    [
+     0.1,
+     11.0,
+     45.0,
+     4.7,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 0.28,
+     "alpha": 0.45
+    },
+    {
+     "geom": "switzerland",
+     "color": "red",
+     "at": 1.05,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 0,
+     "text": "1ª SPAGNA 13.244",
+     "lonlat": [
+      -3.7,
+      40.2
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 46
+    },
+    {
+     "at": 0.28,
+     "text": "2ª GERMANIA 12.560",
+     "lonlat": [
+      10.4,
+      51.5
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 42
+    },
+    {
+     "at": 1.05,
+     "text": "3ª SVIZZERA 12.015",
+     "lonlat": [
+      8.2,
+      46.8
+     ],
+     "dy": -10,
+     "tag": true,
+     "bg": "red",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "text": "In Italia, quasi la metà di chi si è iscritto all'AIRE per espatrio nel 2025 aveva tra i 18 e i 34 anni.",
+   "tts": "In Italia, quasi la metà di chi si è iscritto all'AIRE per espatrio nel duemilaventicinque aveva tra i diciotto e i trentaquattro anni.",
+   "style": "photo",
+   "photo": "foto/como/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Zairon / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Vista_sul_Bellagio_%26_Lago_di_Como_4.jpg)",
+   "tag": "Lago di Como, Bellagio",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "18-34 ANNI: 47,5%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1479,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E al primo posto... la Sicilia, con 855.105 cittadini all'estero. Quasi 13 iscritti all'AIRE su 100 hanno origine in quest'isola.",
+   "tts": "E al primo posto... la Sicilia, con ottocentocinquantacinquemilacentocinque cittadini all'estero. Quasi tredici iscritti all'AIRE su cento hanno origine in quest'isola.",
+   "style": "satellite",
+   "chapter": "Posizione 1",
+   "chapter_sub": "Sicilia",
+   "camera": [
+    [
+     0,
+     11.0,
+     45.0,
+     4.7
+    ],
+    [
+     0.1,
+     14.138,
+     37.474,
+     7.2,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_calabria",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lazio",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_campania",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_veneto",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lombardia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_sicilia",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "SICILIA",
+     "lonlat": [
+      14.138,
+      37.474
+     ],
+     "size": 64
+    },
+    {
+     "at": 2.54,
+     "text": "855.105",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1480,
+      230
+     ],
+     "size": 84
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.4,
+     "emoji": "📍",
+     "lonlat": [
+      13.361262,
+      38.115658
+     ],
+     "size": 76
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.6,
+     "lonlat": [
+      13.361262,
+      38.115658
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.54,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Rispetto alla Lombardia, seconda, sono quasi 129 mila in più. E ogni anno la storia continua.",
+   "tts": "Rispetto alla Lombardia, seconda, sono quasi centoventinove mila in più. E ogni anno la storia continua.",
+   "style": "photo",
+   "photo": "foto/palermo/05.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Carlo Pelagalli / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Cattedrale_di_Palermo._-_panoramio.jpg)",
+   "tag": "Palermo, la Cattedrale",
+   "labels": [
+    {
+     "at": 0.8,
+     "text": "+128.853 SULLA LOMBARDIA",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1327,
+      260
+     ],
+     "size": 66
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Nel 2025 dalla Sicilia sono partiti in 8.754: terza regione d'Italia per espatri. Ma la Sicilia è anche seconda in Italia per chi torna: 5.694 rimpatri nel 2025, dietro solo alla Lombardia.",
+   "tts": "Nel duemilaventicinque dalla Sicilia sono partiti in ottomilasettecentocinquantaquattro: terza regione d'Italia per espatri. Ma la Sicilia è anche seconda in Italia per chi torna: cinquemilaseicentonovantaquattro rimpatri nel duemilaventicinque, dietro solo alla Lombardia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.138,
+     37.474,
+     7.2
+    ],
+    [
+     0.1,
+     14.288,
+     37.534,
+     7.6000000000000005,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_calabria",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lazio",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_campania",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_veneto",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lombardia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_sicilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "8.754 PARTITI · 5.694 RIENTRATI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1236,
+      250
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Per oltre un secolo, i siciliani sono partiti verso le Americhe e l'Europa, e hanno formato comunità in tanti Paesi.",
+   "tts": "Per oltre un secolo, i siciliani sono partiti verso le Americhe e l'Europa, e hanno formato comunità in tanti Paesi.",
+   "style": "photo",
+   "photo": "foto/cefalu/05.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Berthold Werner / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Cefal%C3%B9_BW_2025-05-01_13-53-35.jpg)",
+   "tag": "Cefalù"
+  },
+  {
+   "text": "Ed è anche per questo che la cucina siciliana oggi si trova in tutto il mondo.",
+   "tts": "Ed è anche per questo che la cucina siciliana oggi si trova in tutto il mondo.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.288,
+     37.534,
+     7.6000000000000005
+    ],
+    [
+     0.1,
+     14.038,
+     37.534,
+     7.4,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_calabria",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lazio",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_campania",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_veneto",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lombardia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_sicilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Allargando lo sguardo, il Sud e le Isole insieme contano quasi 2 milioni e 950 mila iscritti all'estero: il 44,5% del totale.",
+   "tts": "Allargando lo sguardo, il Sud e le Isole insieme contano quasi due milioni e novecentocinquanta mila iscritti all'estero: il quarantaquattro virgola cinque per cento del totale.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.038,
+     37.474,
+     7.6000000000000005
+    ],
+    [
+     0.1,
+     13.2,
+     40.6,
+     6.2,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "mezzogiorno",
+     "color": "blue",
+     "at": 0.3,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 9.43,
+     "text": "SUD E ISOLE: 44,5%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1434,
+      230
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Solo le due isole maggiori, Sicilia e Sardegna, ne contano quasi 989 mila. Il Nord è poco sotto il 40%, e il Centro intorno al 16%.",
+   "tts": "Solo le due isole maggiori, Sicilia e Sardegna, ne contano quasi novecentottantanove mila. Il Nord è poco sotto il quaranta per cento, e il Centro intorno al sedici per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     13.2,
+     40.6,
+     6.2
+    ],
+    [
+     0.1,
+     14.288,
+     37.534,
+     7.2,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_calabria",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lazio",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_campania",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_veneto",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lombardia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_sicilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "ISOLE: QUASI 989.000",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1454,
+      250
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "E dove vivono, oggi, gli italiani all'estero? Il 53,1% in Europa, il 41,8% nelle Americhe.",
+   "tts": "E dove vivono, oggi, gli italiani all'estero? Il cinquantatré virgola uno per cento in Europa, il quarantuno virgola otto per cento nelle Americhe.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.038,
+     37.474,
+     7.4
+    ],
+    [
+     0.1,
+     -22.0,
+     12.0,
+     3.0,
+     2.2
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.25,
+     "text": "EUROPA 53,1%",
+     "lonlat": [
+      15.0,
+      50.0
+     ],
+     "tag": true,
+     "bg": "blue",
+     "size": 50
+    },
+    {
+     "at": 7.4,
+     "text": "AMERICHE 41,8%",
+     "lonlat": [
+      -75.0,
+      5.0
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 50
+    }
+   ]
+  },
+  {
+   "text": "E più della metà è iscritta all'AIRE da oltre quindici anni.",
+   "tts": "E più della metà è iscritta all'AIRE da oltre quindici anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -22.0,
+     12.0,
+     3.0
+    ],
+    [
+     0.1,
+     14.038,
+     37.534,
+     7.6000000000000005,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "r_toscana",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_emilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_puglia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_piemonte",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_calabria",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lazio",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_campania",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_veneto",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_lombardia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.22
+    },
+    {
+     "geom": "r_sicilia",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.9,
+     "text": "OLTRE 15 ANNI: 50,5%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1454,
+      250
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Ma questa è la classifica in numeri assoluti. Se invece contiamo quanti cittadini vivono all'estero ogni cento residenti, la cartina si ribalta.",
+   "tts": "Ma questa è la classifica in numeri assoluti. Se invece contiamo quanti cittadini vivono all'estero ogni cento residenti, la cartina si ribalta.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.038,
+     37.534,
+     7.6000000000000005
+    ],
+    [
+     0.1,
+     13.2,
+     41.4,
+     6.3,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.35
+    }
+   ]
+  },
+  {
+   "text": "In media, in Italia, sono 11 ogni cento. Se contiamo solo i residenti con cittadinanza italiana, 12.",
+   "tts": "In media, in Italia, sono undici ogni cento. Se contiamo solo i residenti con cittadinanza italiana, dodici.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     13.2,
+     41.4,
+     6.3
+    ],
+    [
+     0.1,
+     13.399999999999999,
+     41.25,
+     6.35,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.85,
+     "text": "ITALIA: 11 SU 100",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1446,
+      230
+     ],
+     "size": 72
+    }
+   ]
+  },
+  {
+   "text": "In Calabria sono 26: più del doppio della media. In Basilicata, 30.",
+   "tts": "In Calabria sono ventisei: più del doppio della media. In Basilicata, trenta.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     13.2,
+     41.1,
+     6.3999999999999995
+    ],
+    [
+     0.1,
+     15.4,
+     40.3,
+     6.9,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.35
+    },
+    {
+     "geom": "r_calabria",
+     "color": "red",
+     "at": 0.2,
+     "alpha": 0.6
+    },
+    {
+     "geom": "basilicata",
+     "color": "red",
+     "at": 0.2,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "CALABRIA 26",
+     "lonlat": [
+      16.643,
+      39.03
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 40
+    },
+    {
+     "at": 4.81,
+     "text": "BASILICATA 30",
+     "lonlat": [
+      16.6,
+      40.666667
+     ],
+     "dy": -60,
+     "tag": true,
+     "bg": "red",
+     "size": 44
+    }
+   ]
+  },
+  {
+   "text": "Sono 157.605 i lucani all'estero, per una regione che in Italia ha poco più di mezzo milione di abitanti.",
+   "tts": "Sono centocinquantasettemilaseicentocinque i lucani all'estero, per una regione che in Italia ha poco più di mezzo milione di abitanti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     13.399999999999999,
+     41.4,
+     6.45
+    ],
+    [
+     0.1,
+     15.4,
+     40.3,
+     6.9,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.35
+    },
+    {
+     "geom": "r_calabria",
+     "color": "red",
+     "at": 0.2,
+     "alpha": 0.6
+    },
+    {
+     "geom": "basilicata",
+     "color": "red",
+     "at": 0.2,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "CALABRIA 26",
+     "lonlat": [
+      16.643,
+      39.03
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 40
+    },
+    {
+     "at": 0.3,
+     "text": "BASILICATA 30",
+     "lonlat": [
+      16.6,
+      40.666667
+     ],
+     "dy": -60,
+     "tag": true,
+     "bg": "red",
+     "size": 44
+    },
+    {
+     "at": 0.38,
+     "text": "157.605",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      230
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "E al primo posto c'è il Molise: 37 cittadini all'estero ogni cento residenti. Più del triplo della media nazionale.",
+   "tts": "E al primo posto c'è il Molise: trentasette cittadini all'estero ogni cento residenti. Più del triplo della media nazionale.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     13.2,
+     41.25,
+     6.5
+    ],
+    [
+     0.1,
+     15.4,
+     40.3,
+     6.9,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.35
+    },
+    {
+     "geom": "r_calabria",
+     "color": "red",
+     "at": 0.2,
+     "alpha": 0.6
+    },
+    {
+     "geom": "basilicata",
+     "color": "red",
+     "at": 0.2,
+     "alpha": 0.6
+    },
+    {
+     "geom": "molise",
+     "color": "red",
+     "at": 0.2,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "CALABRIA 26",
+     "lonlat": [
+      16.643,
+      39.03
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 38
+    },
+    {
+     "at": 0.2,
+     "text": "BASILICATA 30",
+     "lonlat": [
+      16.6,
+      40.666667
+     ],
+     "dy": -50,
+     "tag": true,
+     "bg": "red",
+     "size": 38
+    },
+    {
+     "at": 2.22,
+     "text": "1° MOLISE: 37 SU 100",
+     "lonlat": [
+      14.6684,
+      41.561
+     ],
+     "dy": -70,
+     "tag": true,
+     "bg": "red",
+     "size": 54
+    }
+   ],
+   "rings": [
+    {
+     "at": 1.66,
+     "lonlat": [
+      14.6684,
+      41.561
+     ],
+     "r": 50,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.22,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Una piccola regione con una grande comunità sparsa per il mondo: 105.951 persone.",
+   "tts": "Una piccola regione con una grande comunità sparsa per il mondo: centocinquemilanovecentocinquantuno persone.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     13.399999999999999,
+     41.1,
+     6.55
+    ],
+    [
+     0.1,
+     15.4,
+     40.3,
+     6.9,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.35
+    },
+    {
+     "geom": "r_calabria",
+     "color": "red",
+     "at": 0.2,
+     "alpha": 0.6
+    },
+    {
+     "geom": "basilicata",
+     "color": "red",
+     "at": 0.2,
+     "alpha": 0.6
+    },
+    {
+     "geom": "molise",
+     "color": "red",
+     "at": 0.2,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.38,
+     "text": "105.951",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      230
+     ],
+     "size": 84
+    }
+   ]
+  },
+  {
+   "text": "E tu, hai parenti all'estero? In quale Paese vivono, e da quale regione sono partiti?",
+   "tts": "E tu, hai parenti all'estero? In quale Paese vivono, e da quale regione sono partiti?",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/termoli/04.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: [Antonio Raspa] / Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:TERMOLI_Borgo_antico_con_trabucco.jpg)",
+     "tag": "Termoli"
+    },
+    {
+     "photo": "foto/matera/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Bönisch / Wikimedia Commons, CC BY-SA 2.0 de (https://commons.wikimedia.org/wiki/File:Matera_boenisch_nov_2005.jpg)",
+     "tag": "Matera"
+    },
+    {
+     "photo": "foto/termoli/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Paolo Rucci / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Termoli_-_Borgo_Vecchio.jpg)",
+     "tag": "Molise, Termoli"
+    },
+    {
+     "photo": "foto/matera/03.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Holger Uwe Schmitt / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:%221993_wurden_die_Sassi_di_Matera_als_einzigartiges_Zeugnis_der_Grottenkultur_zum_Weltkulturerbe_erkl%C3%A4rt%22_08.jpg)",
+     "tag": "Matera"
+    },
+    {
+     "photo": "foto/tropea/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Norbert Nagel / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Santa_Maria_dell%27Isola_-_Tropea_-_Calabria_-_Italy_-_July_25th_2013_-_03.jpg)",
+     "tag": "Tropea"
+    }
+   ]
+  },
+  {
+   "text": "Scrivilo nei commenti. Ci vediamo alla prossima classifica.",
+   "tts": "Scrivilo nei commenti. Ci vediamo alla prossima classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     13.2,
+     41.4,
+     6.6
+    ],
+    [
+     0.1,
+     13.399999999999999,
+     41.25,
+     6.6499999999999995,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "IL BEL PAESE",
+     "xy": [
+      960,
+      170
+     ],
+     "size": 92
+    },
+    {
+     "at": 0.8,
+     "text": "L'Italia e il mondo, mappa per mappa",
+     "xy": [
+      960,
+      270
+     ],
+     "size": 46,
+     "serif": true
+    }
+   ]
+  }
+ ]
+}

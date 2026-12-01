@@ -1,0 +1,15 @@
+{
+ "INTRO": [["napoli","01","Napoli, il golfo"],["venezia","05","Venezia, Canal Grande"],["palermo","05","Palermo, la Cattedrale"],
+           ["milano","02","Milano"],["roma","03","Roma, il Colosseo"],["tropea","01","Tropea"],["firenze","03","Firenze"]],
+ "Toscana": [["firenze","01","Firenze"],["siena","04","Siena, piazza del Campo"],["siena","02","Siena"],["firenze","03","Firenze, Santa Maria del Fiore"]],
+ "Emilia-Romagna": [["bologna","01","Bologna, piazza Maggiore"],["parma","03","Parma"],["bologna","05","Bologna"],["parma","04","Parma, Duomo e Battistero"]],
+ "Puglia": [["polignano","04","Polignano a Mare"],["alberobello","03","Alberobello, i trulli"],["bari","02","Bari"],["alberobello","06","Alberobello"]],
+ "Piemonte": [["torino","01","Torino"],["langhe","01","Langhe"],["torino","04","Torino, Mole Antonelliana","Torino è tra"]],
+ "Calabria": [["tropea","04","Tropea"],["reggiocal","06","Reggio Calabria, il Castello Aragonese"],["cosenza","02","Cosenza"],["tropea","01","Tropea"]],
+ "Lazio": [["roma","03","Roma, il Colosseo"],["trevi","01","Roma, Fontana di Trevi"],["roma","01","Colosseo"],["trevi","04","Fontana di Trevi"]],
+ "Campania": [["napoli","03","Napoli, il Vesuvio"],["amalfi","01","Costiera amalfitana"],["napoli","01","Golfo di Napoli","Napoli è quarta"],["amalfi","05","Amalfi"]],
+ "Veneto": [["venezia","05","Venezia, Canal Grande"],["verona","04","Verona, l'Arena"],["treviso","02","Treviso, piazza dei Signori","Treviso"],["venezia","06","Venezia"],["verona","03","Arena di Verona"],["treviso","03","Treviso"]],
+ "Lombardia": [["milano","02","Milano, il Duomo"],["bergamo","02","Bergamo","Bergamo"],["como","03","Lago di Como, Bellagio"],["milano","05","Milano"],["bergamo","05","Bergamo, Città Alta"],["como","01","Lago di Como"]],
+ "Sicilia": [["palermo","05","Palermo, la Cattedrale"],["cefalu","05","Cefalù"],["palermo","03","Palermo"],["cefalu","03","Cefalù"]],
+ "CHIUSURA": [["termoli","04","Termoli"],["matera","02","Matera"],["termoli","01","Molise, Termoli"],["matera","03","Matera"],["tropea","01","Tropea"]]
+}

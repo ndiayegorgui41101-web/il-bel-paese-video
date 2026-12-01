@@ -2,9 +2,15 @@
  "nota": "Memoria del sistema. storico_canale lo aggiorna statistiche.py; il resto il giro giornaliero.",
  "storico_canale": [
   {
+   "titolo": "I 10 Paesi Che Evadono Più Tasse in Europa.",
+   "link": "https://www.youtube.com/watch?v=4QCNWgrjJjs",
+   "views": 93,
+   "durata": 694
+  },
+  {
    "titolo": "45.000 anni di storia italiana in 33 minuti",
    "link": "https://www.youtube.com/watch?v=FovF7EQlsJs",
-   "views": 0,
+   "views": 1,
    "durata": 1995
   },
   {
@@ -16,25 +22,25 @@
   {
    "titolo": "Dalla più povera alla più ricca: l’Italia del boom economico",
    "link": "https://www.youtube.com/watch?v=4v97KErx_nM",
-   "views": 34,
+   "views": 35,
    "durata": 718
   },
   {
    "titolo": "I 15 comuni più ricchi d’Italia (il primo è un paesino)",
    "link": "https://www.youtube.com/watch?v=3GYvrd51y4g",
-   "views": 179,
+   "views": 188,
    "durata": 688
   },
   {
    "titolo": "Le 15 Province Più Ricche D'Italia",
    "link": "https://www.youtube.com/watch?v=H4Yl7lhlIDI",
-   "views": 840,
+   "views": 922,
    "durata": 964
   },
   {
    "titolo": "I 10 Fiumi Più Lunghi d'Italia",
    "link": "https://www.youtube.com/watch?v=xM_-AijO37A",
-   "views": 133,
+   "views": 134,
    "durata": 647
   },
   {
@@ -52,7 +58,7 @@
   {
    "titolo": "La Sicilia nasconde qualcosa di cui nessuno parla",
    "link": "https://www.youtube.com/watch?v=H9wcufemOIg",
-   "views": 115,
+   "views": 122,
    "durata": 768
   },
   {
@@ -76,7 +82,7 @@
   {
    "titolo": "I 25 Paesi Più Belli al Mondo - Classifica Siti Unesco",
    "link": "https://www.youtube.com/watch?v=ZOR9yuukGqw",
-   "views": 281,
+   "views": 283,
    "durata": 2661
   },
   {
@@ -334,7 +340,7 @@
   {
    "titolo": "Dove Vivere in Italia? L'Analisi Definitiva su Costi, Stipendi e Qualità della Vita",
    "link": "https://www.youtube.com/watch?v=Zsot_msIrdM",
-   "views": 363,
+   "views": 365,
    "durata": 486
   }
  ],
@@ -373,7 +379,13 @@
    "miniatura": "A (Germania rossa e Italia blu, 'CHI EVADE PIÙ?')",
    "fonti": [
     "Commissione europea, VAT gap in Europe – Report 2025"
-   ]
+   ],
+   "link": "https://www.youtube.com/watch?v=4QCNWgrjJjs",
+   "titolo_pubblicato": "I 10 Paesi Che Evadono Più Tasse in Europa.",
+   "pubblicato": "2026-11-30",
+   "views": {
+    "1g": 93
+   }
   },
   {
    "data": "2026-11-30",
@@ -394,6 +406,26 @@
     "Affaritaliani, Open, SiViaggia, Studenti.it, greenMe (15-16/11/2026)",
     "Wikipedia italiana (luoghi, date, coordinate)"
    ]
+  },
+  {
+   "data": "2026-12-01",
+   "formato": "Classifica",
+   "argomento": "Le 10 regioni con più cittadini italiani all'estero (Fondazione Migrantes, Rapporto Italiani nel Mondo 2026, dati AIRE al 1/1/2026)",
+   "titolo": "Le 10 Regioni con Più Italiani all'Estero (Classifica 2026)",
+   "titoli_scartati": [
+    "Da Quale Regione Partono Più Italiani? La Classifica 2026",
+    "6,6 Milioni di Italiani all'Estero: Da Quale Regione Vengono?"
+   ],
+   "leva": "parola chiave di ricerca + attualità (rapporto uscito il 12/11/2026); tema del nostro video più visto (I 7 Paesi con Più Italiani al Mondo, 164.000)",
+   "esperimento": "finale ribaltato: dopo il primo posto la classifica in proporzione agli abitanti (Molise 37 ogni 100), annunciato nell'intro",
+   "durata": 623,
+   "durata_nota": "stima a 143 parole/min (1.429 parole): voce non ancora generata",
+   "stato": "copione, foto e storyboard pronti (anteprime controllate); manca la voce (LUMENON_API_KEY assente nell'ambiente cloud l'1/12)",
+   "fonti": [
+    "Fondazione Migrantes, Rapporto Italiani nel Mondo 2026, Sintesi (migrantes.it, 12/11/2026): dati AIRE al 1/1/2026 e ISTAT 2025",
+    "Il Fatto Quotidiano, AgenSIR, Vatican News, Famiglia Cristiana (12-13/11/2026)",
+    "Wikipedia italiana: Emigrazione italiana, Veneto, Sicilia"
+   ]
   }
  ],
  "idee_usate": [
@@ -411,6 +443,21 @@
    "data": "2026-11-30",
    "link": "https://qualitadellavita.italiaoggi.it/",
    "nota": "dati appena usciti (15/11/2026): Qualità della vita 2026 ItaliaOggi"
+  },
+  {
+   "data": "2026-12-01",
+   "link": "https://www.migrantes.it/wp-content/uploads/sites/50/2026/11/RIM2026_Sintesi.pdf",
+   "nota": "Rapporto Italiani nel Mondo 2026, dati per regione"
+  },
+  {
+   "data": "2026-12-01",
+   "link": "https://www.youtube.com/watch?v=cAU7UvtgzzM",
+   "nota": "MONDO SEGRETO: 10 Paesi Dove Parlano Italiano, 239.000 views, x83,9 la mediana del canale (tema italiani nel mondo)"
+  },
+  {
+   "data": "2026-12-01",
+   "link": "nostro canale",
+   "nota": "I 7 Paesi con Più Italiani al Mondo: 164.000 views, il nostro video più visto"
   }
  ],
  "esperimenti": [
@@ -428,6 +475,14 @@
    "variabile": "tipo di intro: a contrasto (si parte dall'ultimo posto e dalla mappa divisa, il podio resta nascosto)",
    "ipotesi": "mostrare subito il fondo della classifica e l'Italia divisa in due crea tensione e aumenta la retention dei primi 30 secondi",
    "misura": "views 7g vs mediana delle nostre classifiche; retention a 30 s da YouTube Studio se Khadim la condivide",
+   "esito": null
+  },
+  {
+   "data": "2026-12-01",
+   "video": "Le 10 Regioni con Più Italiani all'Estero (Classifica 2026)",
+   "variabile": "finale: classifica ribaltata in proporzione agli abitanti dopo il primo posto (annunciata nell'intro)",
+   "ipotesi": "una promessa nell'intro ('alla fine la cartina si ribalta') tiene lo spettatore fino in fondo: più durata media di visualizzazione",
+   "misura": "views 7g vs mediana delle nostre classifiche; retention dell'ultimo minuto da YouTube Studio se Khadim la condivide",
    "esito": null
   }
  ],

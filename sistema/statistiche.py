@@ -18,6 +18,31 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
 
 
+def abbina(prep, vids):
+    """Trova sul canale il video preparato dal sistema anche se Khadim ha cambiato un po' il titolo
+    (es. "I 10 Paesi che Evadono più Tasse" -> "I 10 Paesi Che Evadono Più Tasse in Europa.").
+    Ordine: link già noto, titolo identico, titolo contenuto nell'altro, parole in comune + durata simile."""
+    if prep.get("link"):
+        for v in vids:
+            if v["link"] == prep["link"]:
+                return v
+    t = norm(prep.get("titolo"))
+    for v in vids:
+        if norm(v["titolo"]) == t:
+            return v
+    best, punti = None, 0
+    pw = set(t.split())
+    for v in vids:
+        vt = norm(v["titolo"])
+        vw = set(vt.split())
+        jac = len(pw & vw) / max(1, len(pw | vw))
+        dur_ok = prep.get("durata") and v.get("durata") and abs(int(prep["durata"]) - int(v["durata"])) <= 5
+        p = jac + (0.5 if dur_ok else 0) + (0.4 if (t and (t in vt or vt in t)) else 0)
+        if p > punti:
+            best, punti = v, p
+    return best if punti >= 0.9 else None
+
+
 def feed_rss():
     """Feed RSS pubblico del canale (ultimi 15 video, Shorts compresi): data di pubblicazione e like.
     yt-dlp sul singolo video da server cloud viene bloccato dal controllo anti-bot di YouTube; il feed no."""
@@ -64,19 +89,26 @@ def main(path):
         rss = feed_rss()
         for v in vids:
             v.update(rss.get(dati.vid_id(v["link"]), {}))
-        dati.registra_nostri(vids, [x.get("titolo") for x in A.get("video_pubblicati", [])])
+        dati.registra_nostri(vids, [x.get("titolo") for x in A.get("video_pubblicati", [])]
+                             + [x.get("titolo_pubblicato") for x in A.get("video_pubblicati", []) if x.get("titolo_pubblicato")]
+                             + [m["titolo"] for x in A.get("video_pubblicati", []) for m in [abbina(x, vids)] if m])
         for v in vids:  # archivio.json resta leggero
             for k in ("pubblicato", "like", "commenti"):
                 v.pop(k, None)
     oggi = date.today()
-    by_title = {norm(v["titolo"]): v for v in vids}
+    D = dati.carica()
     for v in A.get("video_pubblicati", []):
-        m = by_title.get(norm(v.get("titolo")))
+        m = abbina(v, vids)
         if not m:
             continue
         v.setdefault("link", m["link"])
-        try:
-            giorni = (oggi - datetime.strptime(v["data"], "%Y-%m-%d").date()).days
+        if norm(m["titolo"]) != norm(v.get("titolo")):
+            v["titolo_pubblicato"] = m["titolo"]  # titolo scelto da Khadim
+        dv = D.get("nostri_video", {}).get(dati.vid_id(m["link"]), {})
+        if dv.get("pubblicato"):
+            v["pubblicato"] = dv["pubblicato"]
+        try:  # i giorni si contano dalla PUBBLICAZIONE, non dal giorno in cui il video è stato preparato
+            giorni = (oggi - datetime.strptime(v.get("pubblicato") or v["data"], "%Y-%m-%d").date()).days
         except Exception:
             continue
         vv = v.setdefault("views", {})

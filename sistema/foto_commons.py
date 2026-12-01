@@ -107,7 +107,9 @@ def main(q, out, mx=12):
         if n >= mx:
             break
     json.dump(cred, open(os.path.join(out, "crediti.json"), "w"), ensure_ascii=False, indent=1)
-    # griglia
+    # griglia (nessuna foto valida: niente griglia, prima si fermava con "cannot write empty image")
+    if not cred:
+        print("0 foto: prova una query diversa"); return
     ims = [Image.open(c["file"]).convert("RGB") for c in cred]
     tw, th = 400, 250; cols = 4
     g = Image.new("RGB", (tw * cols, th * ((len(ims) + cols - 1) // cols)), "white")
