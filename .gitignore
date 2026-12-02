@@ -9,6 +9,7 @@ data/admin1.geojson
 data/regioni.geojson
 data/province.geojson
 data/comuni.geojson
+data/nuts2.geojson
 __pycache__/
 *_mix.wav
 prev_*.png

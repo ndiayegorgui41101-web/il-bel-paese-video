@@ -4,19 +4,19 @@
   {
    "titolo": "I 10 Paesi Che Evadono Più Tasse in Europa.",
    "link": "https://www.youtube.com/watch?v=4QCNWgrjJjs",
-   "views": 93,
+   "views": 123,
    "durata": 694
   },
   {
    "titolo": "45.000 anni di storia italiana in 33 minuti",
    "link": "https://www.youtube.com/watch?v=FovF7EQlsJs",
-   "views": 1,
+   "views": 2,
    "durata": 1995
   },
   {
    "titolo": "20 città italiane che erano comandate dalla mafia",
    "link": "https://www.youtube.com/watch?v=nVUBeb9R8to",
-   "views": 60,
+   "views": 61,
    "durata": 1242
   },
   {
@@ -28,25 +28,25 @@
   {
    "titolo": "I 15 comuni più ricchi d’Italia (il primo è un paesino)",
    "link": "https://www.youtube.com/watch?v=3GYvrd51y4g",
-   "views": 188,
+   "views": 201,
    "durata": 688
   },
   {
    "titolo": "Le 15 Province Più Ricche D'Italia",
    "link": "https://www.youtube.com/watch?v=H4Yl7lhlIDI",
-   "views": 922,
+   "views": 1000,
    "durata": 964
   },
   {
    "titolo": "I 10 Fiumi Più Lunghi d'Italia",
    "link": "https://www.youtube.com/watch?v=xM_-AijO37A",
-   "views": 134,
+   "views": 137,
    "durata": 647
   },
   {
    "titolo": "I 15 Paesi Che Amano di Più Visitare L'Italia",
    "link": "https://www.youtube.com/watch?v=ALE6ONJ9cUk",
-   "views": 156,
+   "views": 161,
    "durata": 991
   },
   {
@@ -58,7 +58,7 @@
   {
    "titolo": "La Sicilia nasconde qualcosa di cui nessuno parla",
    "link": "https://www.youtube.com/watch?v=H9wcufemOIg",
-   "views": 122,
+   "views": 130,
    "durata": 768
   },
   {
@@ -76,7 +76,7 @@
   {
    "titolo": "30 Fatti Incredibili Che Rendono L'Italia Straordinaria 🇮🇹",
    "link": "https://www.youtube.com/watch?v=-dqrwRrD46A",
-   "views": 468,
+   "views": 469,
    "durata": 1059
   },
   {
@@ -112,7 +112,7 @@
   {
    "titolo": "Qual è il Paese migliore d'Europa? La classifica completa",
    "link": "https://www.youtube.com/watch?v=FQE0t9NOjuM",
-   "views": 650,
+   "views": 651,
    "durata": 1688
   },
   {
@@ -130,7 +130,7 @@
   {
    "titolo": "I 10 migliori Paesi dove vivere e lavorare",
    "link": "https://www.youtube.com/watch?v=iIv9Y1BzX34",
-   "views": 498,
+   "views": 500,
    "durata": 2331
   },
   {
@@ -286,7 +286,7 @@
   {
    "titolo": "Vivere nel 1980 Era Davvero Meglio? Il Confronto con il 2026",
    "link": "https://www.youtube.com/watch?v=BEBmIcg0BjY",
-   "views": 266,
+   "views": 268,
    "durata": 810
   },
   {
@@ -426,6 +426,27 @@
     "Il Fatto Quotidiano, AgenSIR, Vatican News, Famiglia Cristiana (12-13/11/2026)",
     "Wikipedia italiana: Emigrazione italiana, Veneto, Sicilia"
    ]
+  },
+  {
+   "data": "2026-12-02",
+   "formato": "Classifica",
+   "argomento": "Le regioni d'Europa dove si vive più a lungo (Eurostat, speranza di vita alla nascita 2024 per regione NUTS 2, aggiornata il 13/11/2026)",
+   "titolo": "Le 12 Regioni d'Europa Dove si Vive più a Lungo (3 Sono Italiane)",
+   "titoli_scartati": [
+    "Si Vive più a Lungo in Italia che in Quasi Tutta Europa",
+    "Le Regioni d'Europa Dove si Vive più a Lungo (Dati Eurostat 2024)"
+   ],
+   "leva": "contesto (numero + '3 sono italiane') nel formato più forte del canale (classifiche Europa con l'Italia); dati appena usciti",
+   "esperimento": "numero di posizioni: classifica a gradini con i pari merito Eurostat (6 posizioni, 12 regioni) invece di 10 posizioni singole",
+   "durata": 606,
+   "durata_nota": "stima a 143 parole/min (1.349 parole, 1.424 per la voce): voce non ancora generata",
+   "stato": "copione, foto, storyboard, anteprime e miniature pronti; manca la voce (LUMENON_API_KEY assente nell'ambiente cloud il 2/12, terzo giorno)",
+   "fonti": [
+    "Eurostat demo_r_mlifexp (2024, agg. 13/11/2026)",
+    "Eurostat demo_mlexpec (2024, agg. 26/11/2026)",
+    "Eurostat demo_r_d2jan (1/1/2025, agg. 19/11/2026)",
+    "Wikipedia italiana (Canton Ticino, Provincia autonoma di Bolzano, Stoccolma, Castiglia e León, Trento, Bellinzona, Segovia...)"
+   ]
   }
  ],
  "idee_usate": [
@@ -458,6 +479,21 @@
    "data": "2026-12-01",
    "link": "nostro canale",
    "nota": "I 7 Paesi con Più Italiani al Mondo: 164.000 views, il nostro video più visto"
+  },
+  {
+   "data": "2026-12-02",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/demo_r_mlifexp/default/table",
+   "nota": "dati Eurostat appena aggiornati (13/11/2026): speranza di vita 2024 per regione, angolo da mappa Italia-Europa"
+  },
+  {
+   "data": "2026-12-02",
+   "link": "nostro canale",
+   "nota": "Classifica Dei Paesi Europei - Dalla Più Povera Alla Più Ricca (69.000) e I 10 Paesi Più Ricchi d'Europa (60.000): le classifiche europee con l'Italia sono il nostro formato più forte dopo 'italiani nel mondo'"
+  },
+  {
+   "data": "2026-12-02",
+   "link": "https://www.youtube.com/watch?v=i-X7XS8IdrY",
+   "nota": "MTGeo, Perché la regione più ricca della Spagna è diventata la più povera: 23.000 views, x21,9 la mediana (le regioni europee interessano)"
   }
  ],
  "esperimenti": [
@@ -484,6 +520,14 @@
    "ipotesi": "una promessa nell'intro ('alla fine la cartina si ribalta') tiene lo spettatore fino in fondo: più durata media di visualizzazione",
    "misura": "views 7g vs mediana delle nostre classifiche; retention dell'ultimo minuto da YouTube Studio se Khadim la condivide",
    "esito": null
+  },
+  {
+   "data": "2026-12-02",
+   "video": "Le 12 Regioni d'Europa Dove si Vive più a Lungo (3 Sono Italiane)",
+   "variabile": "numero di posizioni: 6 posizioni a gradini con i pari merito (12 regioni) invece di 10 posizioni singole",
+   "ipotesi": "i pari merito mettono a confronto Italia ed Europa nella stessa posizione (Veneto come Parigi e Ginevra; Trento e Bolzano come Stoccolma): più commenti e più durata media",
+   "misura": "views 7g vs mediana delle nostre classifiche; commenti",
+   "esito": null
   }
  ],
  "cosa_funziona": {
@@ -493,6 +537,10 @@
   {
    "data": "2026-11-30",
    "nota": "I due video preparati il 29/11 (Irpef regioni, IVA in Europa) non risultano ancora sul canale: normale dopo 1 giorno; da ricontrollare."
+  },
+  {
+   "data": "2026-12-02",
+   "nota": "Terzo giorno senza LUMENON_API_KEY nell'ambiente cloud: tre video (30/11, 1/12, 2/12) pronti senza voce. Avvisato Khadim. Commenti di YouTube ancora bloccati dal controllo anti-bot (yt-dlp). Nessun esperimento arrivato a 7 giorni (il video IVA, pubblicato il 30/11, arriva a 7 giorni il 7/12)."
   }
  ]
 }

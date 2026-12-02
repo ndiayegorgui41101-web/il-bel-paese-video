@@ -1,0 +1,6016 @@
+{
+ "format": "16:9",
+ "crf": 21,
+ "maxrate": "4500k",
+ "gap": 0.05,
+ "tail": 1.2,
+ "crossfade": 0.4,
+ "fonti": "Eurostat, speranza di vita alla nascita per regione NUTS 2 (demo_r_mlifexp, anno 2024, aggiornata il 13/11/2026)",
+ "geoms": {
+  "italy": {
+   "country": "Italy"
+  },
+  "spain": {
+   "country": "Spain"
+  },
+  "sweden": {
+   "country": "Sweden"
+  },
+  "switzerland": {
+   "country": "Switzerland"
+  },
+  "france": {
+   "country": "France"
+  },
+  "top12_it": {
+   "nuts": [
+    "ITH3",
+    "ITH2",
+    "ITH1"
+   ]
+  },
+  "top12_x": {
+   "nuts": [
+    "CH06",
+    "CH01",
+    "FR10",
+    "ES22",
+    "ES21",
+    "ES41",
+    "SE11",
+    "CH07",
+    "ES30"
+   ]
+  },
+  "top30_it": {
+   "nuts": [
+    "ITH1",
+    "ITH2",
+    "ITH3",
+    "ITC4",
+    "ITI3",
+    "ITH5",
+    "ITH4",
+    "ITI1",
+    "ITI2"
+   ]
+  },
+  "bg31": {
+   "nuts": [
+    "BG31"
+   ]
+  },
+  "n_CH06": {
+   "nuts": [
+    "CH06"
+   ]
+  },
+  "n_CH01": {
+   "nuts": [
+    "CH01"
+   ]
+  },
+  "n_FR10": {
+   "nuts": [
+    "FR10"
+   ]
+  },
+  "n_ITH3": {
+   "nuts": [
+    "ITH3"
+   ]
+  },
+  "n_ES22": {
+   "nuts": [
+    "ES22"
+   ]
+  },
+  "n_ES21": {
+   "nuts": [
+    "ES21"
+   ]
+  },
+  "n_ES41": {
+   "nuts": [
+    "ES41"
+   ]
+  },
+  "n_SE11": {
+   "nuts": [
+    "SE11"
+   ]
+  },
+  "n_ITH2": {
+   "nuts": [
+    "ITH2"
+   ]
+  },
+  "n_ITH1": {
+   "nuts": [
+    "ITH1"
+   ]
+  },
+  "n_CH07": {
+   "nuts": [
+    "CH07"
+   ]
+  },
+  "n_ES30": {
+   "nuts": [
+    "ES30"
+   ]
+  },
+  "n_ITC4": {
+   "nuts": [
+    "ITC4"
+   ]
+  },
+  "n_ITI3": {
+   "nuts": [
+    "ITI3"
+   ]
+  },
+  "n_ITH5": {
+   "nuts": [
+    "ITH5"
+   ]
+  },
+  "n_ITH4": {
+   "nuts": [
+    "ITH4"
+   ]
+  },
+  "n_ITI1": {
+   "nuts": [
+    "ITI1"
+   ]
+  },
+  "n_ITI2": {
+   "nuts": [
+    "ITI2"
+   ]
+  },
+  "n_ITF3": {
+   "nuts": [
+    "ITF3"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "Ottantuno anni e mezzo. Secondo la stima di Eurostat, è la speranza di vita alla nascita nell'Unione europea, per chi è nato nel 2024.",
+   "tts": "Ottantuno anni e mezzo. Secondo la stima di Eurostat, è la speranza di vita alla nascita nell'Unione europea, per chi è nato nel duemilaventiquattro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.0,
+     48.0,
+     2.6
+    ],
+    [
+     0.05,
+     8.0,
+     48.5,
+     4.3,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 1.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.99,
+     "text": "81,5 ANNI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 96
+    },
+    {
+     "at": 6.35,
+     "text": "MEDIA UE · NATI NEL 2024",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1485,
+      350
+     ],
+     "size": 46
+    }
+   ],
+   "sfx": [
+    [
+     0.05,
+     "riser",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ma sulla cartina le differenze sono grandi. Tra la regione più longeva d'Europa e l'ultima ci sono quasi dodici anni.",
+   "tts": "Ma sulla cartina le differenze sono grandi. Tra la regione più longeva d'Europa e l'ultima ci sono quasi dodici anni.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/venezia/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Martin Falbisoner / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg)",
+     "tag": "Venezia"
+    },
+    {
+     "photo": "foto/lucerna/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Ikiwaner / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Luzern_Kapellbruecke.jpg)",
+     "tag": "Lucerna"
+    },
+    {
+     "photo": "foto/parigi/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Getfunky Paris / Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg)",
+     "tag": "Parigi"
+    },
+    {
+     "photo": "foto/segovia/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: David Corral Gadea / Wikimedia Commons, CC BY-SA 3.0 es (https://commons.wikimedia.org/wiki/File:Acueducto_de_Segovia_01.jpg)",
+     "tag": "Segovia"
+    }
+   ],
+   "labels": [
+    {
+     "at": 7.1,
+     "text": "QUASI 12 ANNI DI DIFFERENZA",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      960,
+      200
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Eurostat ha appena aggiornato i dati di 267 regioni europee. E il nostro Paese, numeri alla mano, ne esce bene.",
+   "tts": "Eurostat ha appena aggiornato i dati di duecentosessantasette regioni europee. E il nostro Paese, numeri alla mano, ne esce bene.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     8.0,
+     48.5,
+     4.3
+    ],
+    [
+     0.1,
+     10.0,
+     49.0,
+     4.0,
+     2.5
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 5.27,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "267 REGIONI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 90
+    }
+   ],
+   "sfx": [
+    [
+     2.6,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Oggi vediamo le regioni d'Europa dove si vive più a lungo, dalla nona posizione alla prima. Con i pari merito, le regioni sono dodici.",
+   "tts": "Oggi vediamo le regioni d'Europa dove si vive più a lungo, dalla nona posizione alla prima. Con i pari merito, le regioni sono dodici.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.0,
+     49.0,
+     4.0
+    ],
+    [
+     0.1,
+     6.0,
+     47.5,
+     4.5,
+     2.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "top12_x",
+     "color": "red",
+     "at": 9.54,
+     "alpha": 0.6
+    },
+    {
+     "geom": "top12_it",
+     "color": "blue",
+     "at": 9.54,
+     "alpha": 0.65
+    }
+   ],
+   "labels": [
+    {
+     "at": 9.54,
+     "text": "TOP 12",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1560,
+      220
+     ],
+     "size": 96
+    }
+   ],
+   "sfx": [
+    [
+     9.54,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Tre sono italiane. E una regione dove si parla italiano arriva più in alto di tutte loro.",
+   "tts": "Tre sono italiane. E una regione dove si parla italiano arriva più in alto di tutte loro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     6.0,
+     47.5,
+     4.5
+    ],
+    [
+     0.1,
+     8.8,
+     46.4,
+     6.4,
+     2.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "top12_it",
+     "color": "blue",
+     "at": 0.3,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "3 ITALIANE",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 1.68,
+     "emoji": "❓",
+     "lonlat": [
+      8.9,
+      46.3
+     ],
+     "size": 110
+    }
+   ],
+   "sfx": [
+    [
+     1.68,
+     "ding",
+     -6
+    ]
+   ]
+  },
+  {
+   "text": "Partiamo dal nono posto, e partiamo subito con un pari merito a quattro. Tutte e quattro queste regioni arrivano a 84,6 anni.",
+   "tts": "Partiamo dal nono posto, e partiamo subito con un pari merito a quattro. Tutte e quattro queste regioni arrivano a ottantaquattro virgola sei anni.",
+   "style": "satellite",
+   "chapter": "Posizione 9",
+   "chapter_sub": "Svizzera centrale",
+   "camera": [
+    [
+     0,
+     8.8,
+     46.4,
+     6.4
+    ],
+    [
+     0.1,
+     8.604500000000002,
+     46.649,
+     4.800000000000001,
+     1.0
+    ],
+    [
+     1.2,
+     8.409,
+     46.898,
+     8.2,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "SVIZZERA CENTRALE",
+     "lonlat": [
+      8.409,
+      46.898
+     ],
+     "dy": 115,
+     "size": 60
+    },
+    {
+     "at": 8.08,
+     "text": "84,6 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 88
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      8.305833,
+      47.051944
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4,
+     "lonlat": [
+      8.305833,
+      47.051944
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     8.08,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "La prima è la Svizzera centrale: sei cantoni nel cuore delle Alpi, da Lucerna a Zugo, da Svitto a Uri.",
+   "tts": "La prima è la Svizzera centrale: sei cantoni nel cuore delle Alpi, da Lucerna a Zugo, da Svitto a Uri.",
+   "style": "photo",
+   "photo": "foto/lagolucerna/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Roy Egloff / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:CH.LU.Weggis.Bannholz_Lake-Lucerne_16K_16x9-R.jpg)",
+   "tag": "Lago dei Quattro Cantoni"
+  },
+  {
+   "text": "La città più grande è Lucerna, sull'omonimo lago. In tutto, secondo i dati di Eurostat del 2025, qui vivono circa 864 mila persone.",
+   "tts": "La città più grande è Lucerna, sull'omonimo lago. In tutto, secondo i dati di Eurostat del duemilaventicinque, qui vivono circa ottocentosessantaquattro mila persone.",
+   "style": "photo",
+   "photo": "foto/lucerna/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Godot13 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Chapel_Bridge_(Kapellbr%C3%BCcke),_Lucerne,_Switzerland_02.jpg)",
+   "tag": "Lucerna"
+  },
+  {
+   "text": "Le donne arrivano a 86,5 anni, gli uomini a 82,7. Una differenza di quasi quattro anni, che ritroveremo in quasi tutta la classifica.",
+   "tts": "Le donne arrivano a ottantasei virgola cinque anni, gli uomini a ottantadue virgola sette. Una differenza di quasi quattro anni, che ritroveremo in quasi tutta la classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     8.409,
+     46.898,
+     8.2
+    ],
+    [
+     0.1,
+     8.329,
+     46.898,
+     8.2,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.3,
+     "text": "DONNE 86,5",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 4.23,
+     "text": "UOMINI 82,7",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     4.23,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Spostandoci a ovest, sulle rive del lago di Ginevra, troviamo la seconda regione a pari merito: la regione del Lemano.",
+   "tts": "Spostandoci a ovest, sulle rive del lago di Ginevra, troviamo la seconda regione a pari merito: la regione del Lemano.",
+   "style": "satellite",
+   "chapter": "Posizione 9",
+   "chapter_sub": "Regione del Lemano",
+   "camera": [
+    [
+     0,
+     8.329,
+     46.898,
+     8.2
+    ],
+    [
+     0.1,
+     8.1325,
+     46.6515,
+     6.300000000000001,
+     1.0
+    ],
+    [
+     1.2,
+     7.936,
+     46.405,
+     7.9,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "REGIONE DEL LEMANO",
+     "lonlat": [
+      7.936,
+      46.405
+     ],
+     "dy": 115,
+     "size": 60
+    },
+    {
+     "at": 2.0,
+     "text": "84,6 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 88
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      6.15,
+      46.2
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4,
+     "lonlat": [
+      6.15,
+      46.2
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.0,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Sono tre cantoni: Ginevra, Vaud, con Losanna, e il Vallese.",
+   "tts": "Sono tre cantoni: Ginevra, Vaud, con Losanna, e il Vallese.",
+   "style": "photo",
+   "photo": "foto/losanna/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Terragio67 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Palais_de_Justice_de_Montbenon_-_Lausanne_-_Effet_fisheye_-_GT_August_2024.jpg)",
+   "tag": "Losanna"
+  },
+  {
+   "text": "A Ginevra c'è la sede europea delle Nazioni Unite. A Losanna, quella del Comitato Olimpico Internazionale.",
+   "tts": "A Ginevra c'è la sede europea delle Nazioni Unite. A Losanna, quella del Comitato Olimpico Internazionale.",
+   "style": "photo",
+   "photo": "foto/ginevra/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Terragio67 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Arc-en-ciel_sur_le_jet_d%27eau_de_Gen%C3%A8ve_-_GT_2025.jpg)",
+   "tag": "Ginevra"
+  },
+  {
+   "text": "Anche qui la speranza di vita è di 84,6 anni. Nel 2019 era di 84,2: in cinque anni è salita di quattro decimi.",
+   "tts": "Anche qui la speranza di vita è di ottantaquattro virgola sei anni. Nel duemiladiciannove era di ottantaquattro virgola due: in cinque anni è salita di quattro decimi.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     7.936,
+     46.405,
+     7.9
+    ],
+    [
+     0.1,
+     7.856,
+     46.405,
+     7.9,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.58,
+     "text": "2019: 84,2",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 9.63,
+     "text": "2024: 84,6",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     9.63,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "È una regione che cresce anche negli abitanti: più di un milione e 750 mila all'inizio del 2025.",
+   "tts": "È una regione che cresce anche negli abitanti: più di un milione e settecentocinquanta mila all'inizio del duemilaventicinque.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     7.856,
+     46.405,
+     7.9
+    ],
+    [
+     0.1,
+     7.856,
+     46.455,
+     8.15,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.24,
+     "text": "1.757.000 ABITANTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     3.24,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Salendo verso nord-ovest, la terza è l'Île-de-France, la regione di Parigi.",
+   "tts": "Salendo verso nord-ovest, la terza è l'Île-de-France, la regione di Parigi.",
+   "style": "satellite",
+   "chapter": "Posizione 9",
+   "chapter_sub": "Île-de-France",
+   "camera": [
+    [
+     0,
+     7.856,
+     46.455,
+     8.15
+    ],
+    [
+     0.1,
+     5.195,
+     47.5755,
+     6.4,
+     1.0
+    ],
+    [
+     1.2,
+     2.534,
+     48.696,
+     8.0,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "ÎLE-DE-FRANCE",
+     "lonlat": [
+      2.534,
+      48.696
+     ],
+     "dy": 115,
+     "size": 60
+    },
+    {
+     "at": 2.0,
+     "text": "84,6 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 88
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4,
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.0,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Con più di 12 milioni e mezzo di abitanti è la regione più popolosa di tutta questa classifica.",
+   "tts": "Con più di dodici milioni e mezzo di abitanti è la regione più popolosa di tutta questa classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.534,
+     48.696,
+     8.0
+    ],
+    [
+     0.1,
+     2.4539999999999997,
+     48.696,
+     8.25,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.84,
+     "text": "12.549.000 ABITANTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     0.84,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Ed è anche la regione francese dove si vive più a lungo. Il dato del 2024 è ancora provvisorio, ma per Eurostat siamo a 84,6 anni.",
+   "tts": "Ed è anche la regione francese dove si vive più a lungo. Il dato del duemilaventiquattro è ancora provvisorio, ma per Eurostat siamo a ottantaquattro virgola sei anni.",
+   "style": "photo",
+   "photo": "foto/parigi/06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: ThePromenader / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Eiffel_st-jacques_horz_jms.jpg)",
+   "tag": "Parigi",
+   "labels": [
+    {
+     "at": 9.5,
+     "text": "84,6 (PROVVISORIO)",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     9.5,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Le donne arrivano a 87 anni, gli uomini a 82,1.",
+   "tts": "Le donne arrivano a ottantasette anni, gli uomini a ottantadue virgola uno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.4539999999999997,
+     48.696,
+     8.25
+    ],
+    [
+     0.1,
+     2.4539999999999997,
+     48.696,
+     8.0,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.34,
+     "text": "DONNE 87",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 3.49,
+     "text": "UOMINI 82,1",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     3.49,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "E la quarta regione a pari merito è italiana: il Veneto. 84,6 anni, come Parigi e come Ginevra.",
+   "tts": "E la quarta regione a pari merito è italiana: il Veneto. ottantaquattro virgola sei anni, come Parigi e come Ginevra.",
+   "style": "satellite",
+   "chapter": "Posizione 9",
+   "chapter_sub": "Veneto",
+   "camera": [
+    [
+     0,
+     2.4539999999999997,
+     48.696,
+     8.0
+    ],
+    [
+     0.1,
+     7.273,
+     47.223,
+     6.0,
+     1.0
+    ],
+    [
+     1.2,
+     12.092,
+     45.75,
+     7.6,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "VENETO",
+     "lonlat": [
+      12.092,
+      45.75
+     ],
+     "dy": 115,
+     "size": 60
+    },
+    {
+     "at": 4.29,
+     "text": "84,6 ANNI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 88
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      12.331944,
+      45.439722
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4,
+     "lonlat": [
+      12.331944,
+      45.439722
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.29,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "È la prima regione italiana che incontriamo. Ma non sarà l'ultima.",
+   "tts": "È la prima regione italiana che incontriamo. Ma non sarà l'ultima.",
+   "style": "photo",
+   "photo": "foto/dolomiti/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: kallerna / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Lago_di_Misurina_Tre_Cime_di_Lavaredo_1.jpg)",
+   "tag": "Lago di Misurina"
+  },
+  {
+   "text": "Da Venezia alle Dolomiti, qui vivono quasi 4 milioni e 900 mila persone.",
+   "tts": "Da Venezia alle Dolomiti, qui vivono quasi quattro milioni e novecento mila persone.",
+   "style": "photo",
+   "photo": "foto/venezia/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Martin Falbisoner / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg)",
+   "tag": "Venezia, il Canal Grande"
+  },
+  {
+   "text": "Rispetto al 2019 la speranza di vita è salita di sei decimi, da 84 anni a 84,6.",
+   "tts": "Rispetto al duemiladiciannove la speranza di vita è salita di sei decimi, da ottantaquattro anni a ottantaquattro virgola sei.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.092,
+     45.75,
+     7.6
+    ],
+    [
+     0.1,
+     12.012,
+     45.75,
+     7.6,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.68,
+     "text": "2019: 84",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 6.14,
+     "text": "2024: 84,6",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     6.14,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Le donne venete arrivano a 86,5 anni, gli uomini a 82,5.",
+   "tts": "Le donne venete arrivano a ottantasei virgola cinque anni, gli uomini a ottantadue virgola cinque.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.012,
+     45.75,
+     7.6
+    ],
+    [
+     0.1,
+     12.012,
+     45.8,
+     7.85,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.73,
+     "text": "DONNE 86,5",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 4.62,
+     "text": "UOMINI 82,5",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     4.62,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Settimo posto, e un altro pari merito: 84,7 anni. Ci spostiamo in Spagna, ai piedi dei Pirenei, in Navarra.",
+   "tts": "Settimo posto, e un altro pari merito: ottantaquattro virgola sette anni. Ci spostiamo in Spagna, ai piedi dei Pirenei, in Navarra.",
+   "style": "satellite",
+   "chapter": "Posizione 7",
+   "chapter_sub": "Navarra",
+   "camera": [
+    [
+     0,
+     12.012,
+     45.8,
+     7.85
+    ],
+    [
+     0.1,
+     5.101,
+     44.2085,
+     6.25,
+     1.0
+    ],
+    [
+     1.2,
+     -1.81,
+     42.617,
+     8.0,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "NAVARRA",
+     "lonlat": [
+      -1.81,
+      42.617
+     ],
+     "dy": 115,
+     "size": 60
+    },
+    {
+     "at": 2.8200000000000003,
+     "text": "84,7 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 88
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -1.65,
+      42.8167
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4,
+     "lonlat": [
+      -1.65,
+      42.8167
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.8200000000000003,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Il capoluogo è Pamplona, conosciuta in tutto il mondo per la festa di San Fermín.",
+   "tts": "Il capoluogo è Pamplona, conosciuta in tutto il mondo per la festa di San Fermín.",
+   "style": "photo",
+   "photo": "foto/pamplona/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Anass Sedrati / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Plaza_del_Castillo_in_Pamplona_-_April_2024.jpg)",
+   "tag": "Pamplona, plaza del Castillo"
+  },
+  {
+   "text": "È una regione piccola: circa 684 mila abitanti.",
+   "tts": "È una regione piccola: circa seicentottantaquattro mila abitanti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -1.81,
+     42.617,
+     8.0
+    ],
+    [
+     0.1,
+     -1.69,
+     42.666999999999994,
+     8.5,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.5,
+     "text": "684.000 ABITANTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     1.5,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Ma le donne, in Navarra, arrivano a 87,3 anni. Più di un anno e mezzo oltre la media delle donne italiane, che è di 85,7.",
+   "tts": "Ma le donne, in Navarra, arrivano a ottantasette virgola tre anni. Più di un anno e mezzo oltre la media delle donne italiane, che è di ottantacinque virgola sette.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -1.69,
+     42.666999999999994,
+     8.5
+    ],
+    [
+     0.1,
+     -1.8900000000000001,
+     42.617,
+     8.0,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.67,
+     "text": "DONNE 87,3",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 10.09,
+     "text": "ITALIA, DONNE: 85,7",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     10.09,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Poco più a nord-ovest, sul golfo di Biscaglia, ci sono i Paesi Baschi. Stesso risultato: 84,7 anni.",
+   "tts": "Poco più a nord-ovest, sul golfo di Biscaglia, ci sono i Paesi Baschi. Stesso risultato: ottantaquattro virgola sette anni.",
+   "style": "satellite",
+   "chapter": "Posizione 7",
+   "chapter_sub": "Paesi Baschi",
+   "camera": [
+    [
+     0,
+     -1.8900000000000001,
+     42.617,
+     8.0
+    ],
+    [
+     0.1,
+     -2.2285000000000004,
+     42.788,
+     6.4,
+     1.0
+    ],
+    [
+     1.2,
+     -2.567,
+     42.959,
+     8.3,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "PAESI BASCHI",
+     "lonlat": [
+      -2.567,
+      42.959
+     ],
+     "dy": 115,
+     "size": 60
+    },
+    {
+     "at": 5.97,
+     "text": "84,7 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 88
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -2.933334,
+      43.266667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4,
+     "lonlat": [
+      -2.933334,
+      43.266667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     5.97,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Bilbao, con il museo Guggenheim, San Sebastián, Vitoria: in tutto circa 2 milioni e 240 mila abitanti.",
+   "tts": "Bilbao, con il museo Guggenheim, San Sebastián, Vitoria: in tutto circa due milioni e duecentoquaranta mila abitanti.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/bilbao/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: José Ligero Loarte / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Museo_Guggenheim_--_2021_--_Bilbao%2C_Euskadi%2C_Espa%C3%B1a.jpg)",
+     "tag": "Bilbao, museo Guggenheim"
+    },
+    {
+     "photo": "foto/sansebastian/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Mariordo (Mario Roberto Durán Ortiz) / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:San_Sebastian_Playa_de_La_Concha_06_2012_2505.jpg)",
+     "tag": "San Sebastián"
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.39,
+     "text": "2.242.000 ABITANTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     4.39,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Nel 2019 la speranza di vita era di 84 anni. Oggi è salita di sette decimi.",
+   "tts": "Nel duemiladiciannove la speranza di vita era di ottantaquattro anni. Oggi è salita di sette decimi.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -2.567,
+     42.959,
+     8.3
+    ],
+    [
+     0.1,
+     -2.447,
+     43.009,
+     8.8,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.29,
+     "text": "2019: 84",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 5.84,
+     "text": "2024: 84,7",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     5.84,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "E anche qui le donne arrivano a 87,3 anni, proprio come in Navarra. Gli uomini a 82.",
+   "tts": "E anche qui le donne arrivano a ottantasette virgola tre anni, proprio come in Navarra. Gli uomini a ottantadue.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -2.447,
+     43.009,
+     8.8
+    ],
+    [
+     0.1,
+     -2.6470000000000002,
+     42.959,
+     8.3,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.28,
+     "text": "DONNE 87,3",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 7.19,
+     "text": "UOMINI 82",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     7.19,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Sesto posto: la Castiglia e León, con 84,8 anni.",
+   "tts": "Sesto posto: la Castiglia e León, con ottantaquattro virgola otto anni.",
+   "style": "satellite",
+   "chapter": "Posizione 6",
+   "chapter_sub": "Castiglia e León",
+   "camera": [
+    [
+     0,
+     -2.6470000000000002,
+     42.959,
+     8.3
+    ],
+    [
+     0.1,
+     -3.3695,
+     42.2945,
+     5.300000000000001,
+     1.0
+    ],
+    [
+     1.2,
+     -4.092,
+     41.63,
+     6.9,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "CASTIGLIA E LEÓN",
+     "lonlat": [
+      -4.092,
+      41.63
+     ],
+     "dy": 115,
+     "size": 60
+    },
+    {
+     "at": 2.6700000000000004,
+     "text": "84,8 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 88
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -4.728561,
+      41.651981
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4,
+     "lonlat": [
+      -4.728561,
+      41.651981
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.6700000000000004,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "È la comunità autonoma più estesa della Spagna.",
+   "tts": "È la comunità autonoma più estesa della Spagna.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -4.092,
+     41.63,
+     6.9
+    ],
+    [
+     0.1,
+     -4.172,
+     41.63,
+     7.15,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Il capoluogo è Valladolid, ma le città più note sono altre due.",
+   "tts": "Il capoluogo è Valladolid, ma le città più note sono altre due.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -4.172,
+     41.63,
+     7.15
+    ],
+    [
+     0.1,
+     -3.9719999999999995,
+     41.68,
+     7.4,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Burgos, con la sua cattedrale gotica. E Segovia, con l'acquedotto romano: dal 1985 la città vecchia e l'acquedotto sono patrimonio dell'umanità Unesco.",
+   "tts": "Burgos, con la sua cattedrale gotica. E Segovia, con l'acquedotto romano: dal millenovecentottantacinque la città vecchia e l'acquedotto sono patrimonio dell'umanità Unesco.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/burgos/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Jebulon / Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:Burgos_cathedral_1.JPG)",
+     "tag": "Burgos, la cattedrale"
+    },
+    {
+     "photo": "foto/segovia/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: David Corral Gadea / Wikimedia Commons, CC BY-SA 3.0 es (https://commons.wikimedia.org/wiki/File:Acueducto_de_Segovia_01.jpg)",
+     "tag": "Segovia, l'acquedotto"
+    }
+   ]
+  },
+  {
+   "text": "Qui vivono circa 2 milioni e 400 mila persone.",
+   "tts": "Qui vivono circa due milioni e quattrocento mila persone.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.9719999999999995,
+     41.68,
+     7.4
+    ],
+    [
+     0.1,
+     -4.172,
+     41.68,
+     7.15,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.13,
+     "text": "2.401.000 ABITANTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     1.13,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "E qui troviamo un primato: le donne arrivano a 87,4 anni. In tutta Europa solo una regione fa meglio, e la vedremo alla fine.",
+   "tts": "E qui troviamo un primato: le donne arrivano a ottantasette virgola quattro anni. In tutta Europa solo una regione fa meglio, e la vedremo alla fine.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -4.172,
+     41.68,
+     7.15
+    ],
+    [
+     0.1,
+     -4.172,
+     41.63,
+     7.4,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.44,
+     "text": "DONNE 87,4",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 7.18,
+     "text": "2ª IN EUROPA",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     7.18,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Gli uomini, invece, si fermano a 82,1 anni: oltre cinque anni di distanza tra donne e uomini.",
+   "tts": "Gli uomini, invece, si fermano a ottantadue virgola uno anni: oltre cinque anni di distanza tra donne e uomini.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -4.172,
+     41.63,
+     7.4
+    ],
+    [
+     0.1,
+     -3.9719999999999995,
+     41.68,
+     6.9,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.37,
+     "text": "UOMINI 82,1",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     2.37,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "E ora il podio. Al terzo posto c'è un pari merito a tre: 85 anni esatti.",
+   "tts": "E ora il podio. Al terzo posto c'è un pari merito a tre: ottantacinque anni esatti.",
+   "style": "satellite",
+   "chapter": "Posizione 3",
+   "chapter_sub": "Stoccolma",
+   "camera": [
+    [
+     0,
+     -3.9719999999999995,
+     41.68,
+     6.9
+    ],
+    [
+     0.1,
+     7.0485,
+     50.584,
+     5.300000000000001,
+     1.0
+    ],
+    [
+     1.2,
+     18.069,
+     59.488,
+     7.8,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "STOCCOLMA",
+     "lonlat": [
+      18.069,
+      59.488
+     ],
+     "dy": 115,
+     "size": 60
+    },
+    {
+     "at": 4.8100000000000005,
+     "text": "85 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 88
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      18.068611,
+      59.329444
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4,
+     "lonlat": [
+      18.068611,
+      59.329444
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.8100000000000005,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "La prima delle tre è la più a nord di tutta la classifica: la regione di Stoccolma, in Svezia.",
+   "tts": "La prima delle tre è la più a nord di tutta la classifica: la regione di Stoccolma, in Svezia.",
+   "style": "photo",
+   "photo": "foto/stoccolma/05.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: OleNeitzel / Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Gamla_Stan_tunnelbanestation,_Centralbron,_Riddarfj%C3%A4rden,_Stadshus,_Riddarholmskyrkan_and_Norra_tornen,_Stockholm,_Sweden.jpg)",
+   "tag": "Stoccolma"
+  },
+  {
+   "text": "La città sorge su quattordici isole, collegate da ponti, dove il lago Mälaren incontra il mar Baltico.",
+   "tts": "La città sorge su quattordici isole, collegate da ponti, dove il lago Mälaren incontra il mar Baltico.",
+   "style": "photo",
+   "photo": "foto/stoccolma/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Julian Herzog (Website) / Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Skeppsbrokajen_Gamla_Stan_from_Skeppsholmen_Stockholm_2016_01.jpg)",
+   "tag": "Stoccolma"
+  },
+  {
+   "text": "Ed è la città dei premi Nobel: ogni anno, il 10 dicembre, qui si consegnano quelli per la letteratura, la fisica, la chimica e la medicina.",
+   "tts": "Ed è la città dei premi Nobel: ogni anno, il dieci dicembre, qui si consegnano quelli per la letteratura, la fisica, la chimica e la medicina.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     18.069,
+     59.488,
+     7.8
+    ],
+    [
+     0.1,
+     17.989,
+     59.488,
+     7.8,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.84,
+     "text": "PREMI NOBEL · 10 DICEMBRE",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1338,
+      220
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     1.84,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "E qui c'è un altro primato: gli uomini arrivano a 83,5 anni. È il valore più alto d'Europa per gli uomini.",
+   "tts": "E qui c'è un altro primato: gli uomini arrivano a ottantatré virgola cinque anni. È il valore più alto d'Europa per gli uomini.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     17.989,
+     59.488,
+     7.8
+    ],
+    [
+     0.1,
+     17.989,
+     59.538,
+     8.05,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.8,
+     "text": "UOMINI 83,5",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 7.14,
+     "text": "1° IN EUROPA",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     7.14,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Nel 2019 la regione era a 83,8 anni. In cinque anni ha guadagnato un anno e due decimi: nessuna regione del podio è cresciuta così tanto.",
+   "tts": "Nel duemiladiciannove la regione era a ottantatré virgola otto anni. In cinque anni ha guadagnato un anno e due decimi: nessuna regione del podio è cresciuta così tanto.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     17.989,
+     59.538,
+     8.05
+    ],
+    [
+     0.1,
+     17.989,
+     59.488,
+     8.3,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.71,
+     "text": "2019: 83,8",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 6.81,
+     "text": "+1,2 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     6.81,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Dal mar Baltico scendiamo verso le Alpi, e torniamo in Italia: la provincia autonoma di Trento. Anche qui, 85 anni.",
+   "tts": "Dal mar Baltico scendiamo verso le Alpi, e torniamo in Italia: la provincia autonoma di Trento. Anche qui, ottantacinque anni.",
+   "style": "satellite",
+   "chapter": "Posizione 3",
+   "chapter_sub": "Provincia di Trento",
+   "camera": [
+    [
+     0,
+     17.989,
+     59.488,
+     8.3
+    ],
+    [
+     0.1,
+     14.575500000000002,
+     52.797,
+     6.700000000000001,
+     1.0
+    ],
+    [
+     1.2,
+     11.162,
+     46.106,
+     8.4,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "TRENTO",
+     "lonlat": [
+      11.162,
+      46.106
+     ],
+     "dy": 115,
+     "size": 60
+    },
+    {
+     "at": 7.33,
+     "text": "85 ANNI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 88
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      11.116667,
+      46.066667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4,
+     "lonlat": [
+      11.116667,
+      46.066667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     7.33,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Per Eurostat, Trento e Bolzano contano come due regioni separate.",
+   "tts": "Per Eurostat, Trento e Bolzano contano come due regioni separate.",
+   "style": "photo",
+   "photo": "foto/dolomititn/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Marco Ober / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Brenta_Dolomites%2C_view_from_Ritorto_lodge_01.jpg)",
+   "tag": "Dolomiti di Brenta"
+  },
+  {
+   "text": "Ognuna ha poco più di mezzo milione di abitanti.",
+   "tts": "Ognuna ha poco più di mezzo milione di abitanti.",
+   "style": "photo",
+   "photo": "foto/trento/06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Zairon / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Trento_Piazza_del_Duomo_8.jpg)",
+   "tag": "Trento, piazza Duomo",
+   "labels": [
+    {
+     "at": 1.73,
+     "text": "546.000 ABITANTI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     1.73,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Una volta Trento era famosa in tutta Europa per il Concilio, che si tenne qui dal 1545 al 1563. Oggi, anche per questo primato.",
+   "tts": "Una volta Trento era famosa in tutta Europa per il Concilio, che si tenne qui dal millecinquecentoquarantacinque al millecinquecentosessantatré. Oggi, anche per questo primato.",
+   "style": "vintage",
+   "camera": [
+    [
+     0,
+     11.0,
+     46.3,
+     7.6,
+     0.6
+    ],
+    [
+     0.6,
+     11.1,
+     46.1,
+     8.6,
+     3.0
+    ]
+   ],
+   "vintage_land": [
+    "europe"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "1545 – 1563",
+    "y": 170,
+    "size": 120
+   },
+   "fills": [
+    {
+     "geom": "n_ITH2",
+     "color": "red",
+     "at": 0.8,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.92,
+     "text": "CONCILIO DI TRENTO",
+     "lonlat": [
+      11.116667,
+      46.066667
+     ],
+     "dy": -70,
+     "size": 54,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      40,
+      30,
+      20
+     ]
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.92,
+     "emoji": "⛪",
+     "lonlat": [
+      11.116667,
+      46.066667
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Le donne trentine arrivano a 87,2 anni. Nessun'altra regione italiana fa meglio.",
+   "tts": "Le donne trentine arrivano a ottantasette virgola due anni. Nessun'altra regione italiana fa meglio.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.1,
+     46.1,
+     8.6
+    ],
+    [
+     0.1,
+     11.082,
+     46.156,
+     8.65,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.7,
+     "text": "DONNE 87,2",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 3.52,
+     "text": "1ª IN ITALIA",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     3.52,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Gli uomini, a 82,8 anni.",
+   "tts": "Gli uomini, a ottantadue virgola otto anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.082,
+     46.156,
+     8.65
+    ],
+    [
+     0.1,
+     11.082,
+     46.106,
+     8.9,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.96,
+     "text": "UOMINI 82,8",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     0.96,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "E poco più in alto, l'Alto Adige. Anche la provincia autonoma di Bolzano arriva a 85 anni.",
+   "tts": "E poco più in alto, l'Alto Adige. Anche la provincia autonoma di Bolzano arriva a ottantacinque anni.",
+   "style": "satellite",
+   "chapter": "Posizione 3",
+   "chapter_sub": "Provincia di Bolzano",
+   "camera": [
+    [
+     0,
+     11.082,
+     46.106,
+     8.9
+    ],
+    [
+     0.1,
+     11.166,
+     46.3765,
+     6.700000000000001,
+     1.0
+    ],
+    [
+     1.2,
+     11.25,
+     46.647,
+     8.3,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH1",
+     "color": "blue",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "ALTO ADIGE",
+     "lonlat": [
+      11.25,
+      46.647
+     ],
+     "dy": 115,
+     "size": 60
+    },
+    {
+     "at": 5.99,
+     "text": "85 ANNI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 88
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      11.35478,
+      46.498113
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4,
+     "lonlat": [
+      11.35478,
+      46.498113
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     5.99,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Qui le lingue ufficiali sono tre: il tedesco, l'italiano e il ladino.",
+   "tts": "Qui le lingue ufficiali sono tre: il tedesco, l'italiano e il ladino.",
+   "style": "photo",
+   "photo": "foto/altoadige/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: This Photo was taken by Wolfgang Moroder. / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Villn%C3%B6%C3%9F_Johanniskapelle_mit_Geisler.jpg)",
+   "tag": "Val di Funes"
+  },
+  {
+   "text": "E a Bolzano c'è il museo archeologico dove riposa Ötzi, l'uomo venuto dal ghiaccio.",
+   "tts": "E a Bolzano c'è il museo archeologico dove riposa Ötzi, l'uomo venuto dal ghiaccio.",
+   "style": "photo",
+   "photo": "foto/bolzano/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Hiroki Ogawa / Wikimedia Commons, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Piazza_Walther_Bolzano_Italy_-_panoramio.jpg)",
+   "tag": "Bolzano, piazza Walther"
+  },
+  {
+   "text": "Nel 2019 la provincia era a 84,2 anni. Oggi ha raggiunto Trento.",
+   "tts": "Nel duemiladiciannove la provincia era a ottantaquattro virgola due anni. Oggi ha raggiunto Trento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.25,
+     46.647,
+     8.3
+    ],
+    [
+     0.1,
+     11.17,
+     46.647,
+     8.3,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH1",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.43,
+     "text": "2019: 84,2",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 4.87,
+     "text": "2024: 85",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     4.87,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Quindi, se guardiamo il Trentino-Alto Adige tutto insieme, è la regione italiana dove si vive più a lungo.",
+   "tts": "Quindi, se guardiamo il Trentino-Alto Adige tutto insieme, è la regione italiana dove si vive più a lungo.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.17,
+     46.696999999999996,
+     8.55
+    ],
+    [
+     0.1,
+     11.3,
+     46.4,
+     7.6,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH1",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "top12_it",
+     "color": "blue",
+     "at": 3.13,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.7,
+     "text": "1ª IN ITALIA",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      230
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Eppure c'è una regione di lingua italiana che arriva ancora più in alto.",
+   "tts": "Eppure c'è una regione di lingua italiana che arriva ancora più in alto.",
+   "style": "photo",
+   "photo": "foto/altoadige/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: This Photo was taken by Wolfgang Moroder. / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Val_de_Funes_cun_la_Odles_d%27auton_S%C3%BCdtirol.jpg)",
+   "tag": "Val di Funes"
+  },
+  {
+   "text": "Secondo posto: 85,2 anni. Ed è la regione di cui parlavamo all'inizio: il Canton Ticino.",
+   "tts": "Secondo posto: ottantacinque virgola due anni. Ed è la regione di cui parlavamo all'inizio: il Canton Ticino.",
+   "style": "satellite",
+   "chapter": "Posizione 2",
+   "chapter_sub": "Canton Ticino",
+   "camera": [
+    [
+     0,
+     11.3,
+     46.4,
+     7.6
+    ],
+    [
+     0.1,
+     10.043500000000002,
+     46.314,
+     6.0,
+     1.0
+    ],
+    [
+     1.2,
+     8.787,
+     46.228,
+     8.6,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH1",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH07",
+     "color": "red",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "TICINO",
+     "lonlat": [
+      8.787,
+      46.228
+     ],
+     "dy": 115,
+     "size": 60
+    },
+    {
+     "at": 2.0,
+     "text": "85,2 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 88
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      9.023809,
+      46.195555
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4,
+     "lonlat": [
+      9.023809,
+      46.195555
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.0,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "È l'unico cantone svizzero in cui l'italiano è la lingua della maggioranza.",
+   "tts": "È l'unico cantone svizzero in cui l'italiano è la lingua della maggioranza.",
+   "style": "photo",
+   "photo": "foto/lugano/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Samuel Ferrara / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Lake_Lugano_Panorama.jpg)",
+   "tag": "Lugano"
+  },
+  {
+   "text": "Il capoluogo è Bellinzona, con i suoi tre castelli, patrimonio Unesco dal 2000. La città più grande è Lugano.",
+   "tts": "Il capoluogo è Bellinzona, con i suoi tre castelli, patrimonio Unesco dal duemila. La città più grande è Lugano.",
+   "style": "photo",
+   "photo": "foto/bellinzona/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: JoachimKohler-HB / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Bellinzona_-_Blick_vom_Castello_di_Montebello_zum_Castelgrande_%282015%29.jpg)",
+   "tag": "Bellinzona, Castelgrande"
+  },
+  {
+   "text": "Con circa 359 mila abitanti, è la regione più piccola di tutta la classifica.",
+   "tts": "Con circa trecentocinquantanove mila abitanti, è la regione più piccola di tutta la classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     8.787,
+     46.228,
+     8.6
+    ],
+    [
+     0.1,
+     8.707,
+     46.228,
+     8.6,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH1",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH07",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.62,
+     "text": "359.000 ABITANTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     0.62,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Gli uomini ticinesi arrivano a 83,3 anni: in Europa, solo a Stoccolma si fa meglio.",
+   "tts": "Gli uomini ticinesi arrivano a ottantatré virgola tre anni: in Europa, solo a Stoccolma si fa meglio.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     8.707,
+     46.228,
+     8.6
+    ],
+    [
+     0.1,
+     8.707,
+     46.278,
+     8.85,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH1",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH07",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.19,
+     "text": "UOMINI 83,3",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 5.01,
+     "text": "2° IN EUROPA",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     5.01,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Le donne, a 87 anni. E rispetto al 2019, quando era a 84,7, il Ticino ha guadagnato mezzo anno.",
+   "tts": "Le donne, a ottantasette anni. E rispetto al duemiladiciannove, quando era a ottantaquattro virgola sette, il Ticino ha guadagnato mezzo anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     8.707,
+     46.278,
+     8.85
+    ],
+    [
+     0.1,
+     8.707,
+     46.228,
+     9.1,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH1",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH07",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.74,
+     "text": "DONNE 87",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 4.78,
+     "text": "2019: 84,7",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     4.78,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Tra la prima e la seconda posizione, però, c'è ancora mezzo anno di distanza. E per trovare la prima dobbiamo tornare in Spagna.",
+   "tts": "Tra la prima e la seconda posizione, però, c'è ancora mezzo anno di distanza. E per trovare la prima dobbiamo tornare in Spagna.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     8.707,
+     46.228,
+     9.1
+    ],
+    [
+     0.1,
+     8.907,
+     46.278,
+     8.6,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH1",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH07",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ]
+  },
+  {
+   "text": "E al primo posto c'è la Comunità di Madrid: 85,7 anni. È la regione d'Europa dove si vive più a lungo.",
+   "tts": "E al primo posto c'è la Comunità di Madrid: ottantacinque virgola sette anni. È la regione d'Europa dove si vive più a lungo.",
+   "style": "satellite",
+   "chapter": "Posizione 1",
+   "chapter_sub": "Comunità di Madrid",
+   "camera": [
+    [
+     0,
+     8.907,
+     46.278,
+     8.6
+    ],
+    [
+     0.1,
+     2.5635000000000003,
+     43.403999999999996,
+     6.6,
+     1.0
+    ],
+    [
+     1.2,
+     -3.78,
+     40.53,
+     8.2,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH1",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH07",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES30",
+     "color": "red",
+     "at": 0.5,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "MADRID",
+     "lonlat": [
+      -3.78,
+      40.53
+     ],
+     "dy": 115,
+     "size": 60
+    },
+    {
+     "at": 3.6,
+     "text": "85,7 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 88
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -3.7033,
+      40.4169
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4,
+     "lonlat": [
+      -3.7033,
+      40.4169
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.6,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ed è anche una delle più grandi: più di 7 milioni e 100 mila abitanti.",
+   "tts": "Ed è anche una delle più grandi: più di sette milioni e cento mila abitanti.",
+   "style": "photo",
+   "photo": "foto/madrid/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Felipe Gabaldón / Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_(Madrid)_1.jpg)",
+   "tag": "Madrid, Gran Vía",
+   "labels": [
+    {
+     "at": 3.31,
+     "text": "7.114.000 ABITANTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     3.31,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Ricordi il primato della Castiglia e León? Eccolo: le donne madrilene arrivano a 87,9 anni.",
+   "tts": "Ricordi il primato della Castiglia e León? Eccolo: le donne madrilene arrivano a ottantasette virgola nove anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.78,
+     40.53,
+     8.2
+    ],
+    [
+     0.1,
+     -3.6599999999999997,
+     40.58,
+     8.7,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH1",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH07",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES30",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.16,
+     "text": "DONNE 87,9",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 5.16,
+     "text": "1ª IN EUROPA",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     5.16,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "È il valore più alto d'Europa.",
+   "tts": "È il valore più alto d'Europa.",
+   "style": "photo",
+   "photo": "foto/madrid2/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Carlos Delgado / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Madrid_-_01.jpg)",
+   "tag": "Madrid, plaza Mayor"
+  },
+  {
+   "text": "Gli uomini arrivano a 83,1 anni.",
+   "tts": "Gli uomini arrivano a ottantatré virgola uno anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.6599999999999997,
+     40.58,
+     8.7
+    ],
+    [
+     0.1,
+     -3.86,
+     40.58,
+     8.45,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH1",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH07",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES30",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.48,
+     "text": "UOMINI 83,1",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     1.48,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Ma la strada non è stata dritta. Nel 2019 Madrid era a 85,1 anni.",
+   "tts": "Ma la strada non è stata dritta. Nel duemiladiciannove Madrid era a ottantacinque virgola uno anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.86,
+     40.53,
+     8.7
+    ],
+    [
+     0.1,
+     -3.7,
+     40.5,
+     8.450000000000001,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH1",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH07",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES30",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.61,
+     "text": "2019: 85,1",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     4.61,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Nel 2020, l'anno della pandemia, era scesa a 82,3: quasi tre anni in meno in dodici mesi.",
+   "tts": "Nel duemilaventi, l'anno della pandemia, era scesa a ottantadue virgola tre: quasi tre anni in meno in dodici mesi.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.6599999999999997,
+     40.58,
+     8.2
+    ],
+    [
+     0.1,
+     -3.75,
+     40.5,
+     8.3,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH1",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH07",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES30",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.67,
+     "text": "2020: 82,3",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 5.34,
+     "text": "−2,8 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     3.67,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Poi, anno dopo anno, ha recuperato tutto. E oggi è più in alto di prima, a 85,7.",
+   "tts": "Poi, anno dopo anno, ha recuperato tutto. E oggi è più in alto di prima, a ottantacinque virgola sette.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.86,
+     40.53,
+     8.45
+    ],
+    [
+     0.1,
+     -3.7,
+     40.5,
+     8.450000000000001,
+     1.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITH1",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_CH07",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ES30",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.8,
+     "text": "2024: 85,7",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     5.8,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "Le regioni italiane, però, non finiscono qui. Appena fuori dalla classifica, al tredicesimo posto, ci sono la Lombardia e le Marche, con 84,4 anni.",
+   "tts": "Le regioni italiane, però, non finiscono qui. Appena fuori dalla classifica, al tredicesimo posto, ci sono la Lombardia e le Marche, con ottantaquattro virgola quattro anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.7,
+     40.5,
+     8.450000000000001
+    ],
+    [
+     0.1,
+     11.4,
+     44.2,
+     6.6,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "top12_it",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITC4",
+     "color": "blue",
+     "at": 6.94,
+     "alpha": 0.6
+    },
+    {
+     "geom": "n_ITI3",
+     "color": "blue",
+     "at": 7.88,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.94,
+     "text": "LOMBARDIA 84,4",
+     "lonlat": [
+      9.673,
+      45.658
+     ],
+     "tag": true,
+     "bg": "blue",
+     "size": 34
+    },
+    {
+     "at": 7.88,
+     "text": "MARCHE 84,4",
+     "lonlat": [
+      13.243,
+      43.354
+     ],
+     "tag": true,
+     "bg": "blue",
+     "size": 34
+    },
+    {
+     "at": 5.04,
+     "text": "13° POSTO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1560,
+      200
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Poi l'Emilia-Romagna, con 84,3. Il Friuli-Venezia Giulia e la Toscana con 84,2, e l'Umbria con 84,1.",
+   "tts": "Poi l'Emilia-Romagna, con ottantaquattro virgola tre. Il Friuli-Venezia Giulia e la Toscana con ottantaquattro virgola due, e l'Umbria con ottantaquattro virgola uno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.4,
+     44.2,
+     6.6
+    ],
+    [
+     0.1,
+     11.4,
+     44.2,
+     6.6,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "top12_it",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.25
+    },
+    {
+     "geom": "n_ITC4",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "n_ITI3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "n_ITH5",
+     "color": "blue",
+     "at": 0.33,
+     "alpha": 0.6
+    },
+    {
+     "geom": "n_ITH4",
+     "color": "blue",
+     "at": 3.17,
+     "alpha": 0.6
+    },
+    {
+     "geom": "n_ITI1",
+     "color": "blue",
+     "at": 4.67,
+     "alpha": 0.6
+    },
+    {
+     "geom": "n_ITI2",
+     "color": "blue",
+     "at": 7.12,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.33,
+     "text": "EMILIA-ROMAGNA 84,3",
+     "lonlat": [
+      11.136,
+      44.447
+     ],
+     "tag": true,
+     "bg": "blue",
+     "size": 34
+    },
+    {
+     "at": 3.17,
+     "text": "FRIULI-VENEZIA GIULIA 84,2",
+     "lonlat": [
+      13.047,
+      46.12
+     ],
+     "tag": true,
+     "bg": "blue",
+     "size": 34
+    },
+    {
+     "at": 4.67,
+     "text": "TOSCANA 84,2",
+     "lonlat": [
+      11.221,
+      43.441
+     ],
+     "tag": true,
+     "bg": "blue",
+     "size": 34
+    },
+    {
+     "at": 7.12,
+     "text": "UMBRIA 84,1",
+     "lonlat": [
+      12.432,
+      43.009
+     ],
+     "tag": true,
+     "bg": "blue",
+     "size": 34
+    }
+   ]
+  },
+  {
+   "text": "Anche la Lombardia, come Madrid, aveva vissuto un 2020 difficile: era scesa a 81,5 anni. Oggi è a 84,4, più in alto del 2019.",
+   "tts": "Anche la Lombardia, come Madrid, aveva vissuto un duemilaventi difficile: era scesa a ottantuno virgola cinque anni. Oggi è a ottantaquattro virgola quattro, più in alto del duemiladiciannove.",
+   "style": "photo",
+   "photo": "foto/milano/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Jakub Hałun / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:20110724_Milan_Cathedral_5260.jpg)",
+   "tag": "Milano, il Duomo",
+   "labels": [
+    {
+     "at": 5.26,
+     "text": "LOMBARDIA 2020: 81,5",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1440,
+      220
+     ],
+     "size": 62
+    },
+    {
+     "at": 7.71,
+     "text": "LOMBARDIA 2024: 84,4",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1440,
+      350
+     ],
+     "size": 62
+    }
+   ],
+   "sfx": [
+    [
+     7.71,
+     "ding",
+     -9
+    ]
+   ]
+  },
+  {
+   "text": "In tutto, tra le prime trenta posizioni d'Europa ci sono 9 regioni italiane.",
+   "tts": "In tutto, tra le prime trenta posizioni d'Europa ci sono nove regioni italiane.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.4,
+     44.2,
+     6.6
+    ],
+    [
+     0.1,
+     12.6,
+     42.0,
+     5.75,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "top30_it",
+     "color": "blue",
+     "at": 3.94,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.94,
+     "text": "9 NELLE PRIME 30",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1448,
+      220
+     ],
+     "size": 76
+    }
+   ],
+   "sfx": [
+    [
+     3.94,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ricapitolando la cartina: quattro regioni spagnole, tre svizzere, tre italiane, una svedese e una francese.",
+   "tts": "Ricapitolando la cartina: quattro regioni spagnole, tre svizzere, tre italiane, una svedese e una francese.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.6,
+     42.0,
+     5.75
+    ],
+    [
+     0.1,
+     4.0,
+     47.0,
+     4.9,
+     2.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "n_CH06",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.65
+    },
+    {
+     "geom": "n_CH01",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.65
+    },
+    {
+     "geom": "n_FR10",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.65
+    },
+    {
+     "geom": "n_ITH3",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.65
+    },
+    {
+     "geom": "n_ES22",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.65
+    },
+    {
+     "geom": "n_ES21",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.65
+    },
+    {
+     "geom": "n_ES41",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.65
+    },
+    {
+     "geom": "n_SE11",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.65
+    },
+    {
+     "geom": "n_ITH2",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.65
+    },
+    {
+     "geom": "n_ITH1",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.65
+    },
+    {
+     "geom": "n_CH07",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.65
+    },
+    {
+     "geom": "n_ES30",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.65
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.53,
+     "text": "SPAGNA 4",
+     "lonlat": [
+      -4.5,
+      40.0
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 40
+    },
+    {
+     "at": 3.06,
+     "text": "SVIZZERA 3",
+     "lonlat": [
+      7.0,
+      47.6
+     ],
+     "dy": -60,
+     "tag": true,
+     "bg": "red",
+     "size": 40
+    },
+    {
+     "at": 3.88,
+     "text": "ITALIA 3",
+     "lonlat": [
+      12.5,
+      45.0
+     ],
+     "dy": 60,
+     "tag": true,
+     "bg": "blue",
+     "size": 40
+    },
+    {
+     "at": 4.94,
+     "text": "SVEZIA 1",
+     "lonlat": [
+      17.0,
+      58.6
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 40
+    },
+    {
+     "at": 5.76,
+     "text": "FRANCIA 1",
+     "lonlat": [
+      2.4,
+      49.5
+     ],
+     "dy": -50,
+     "tag": true,
+     "bg": "red",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "text": "E l'Italia nel suo insieme? 83,7 anni. Nell'Unione europea fanno meglio soltanto la Spagna e la Svezia.",
+   "tts": "E l'Italia nel suo insieme? ottantatré virgola sette anni. Nell'Unione europea fanno meglio soltanto la Spagna e la Svezia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     4.0,
+     47.0,
+     4.9
+    ],
+    [
+     0.1,
+     7.0,
+     50.5,
+     4.2,
+     2.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 6.74,
+     "alpha": 0.5
+    },
+    {
+     "geom": "sweden",
+     "color": "red",
+     "at": 7.52,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.81,
+     "text": "ITALIA 83,7",
+     "lonlat": [
+      17.0,
+      41.0
+     ],
+     "dy": 50,
+     "tag": true,
+     "bg": "blue",
+     "size": 44
+    },
+    {
+     "at": 6.74,
+     "text": "SPAGNA 84",
+     "lonlat": [
+      -4.0,
+      39.5
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 44
+    },
+    {
+     "at": 7.52,
+     "text": "SVEZIA 83,8",
+     "lonlat": [
+      15.5,
+      61.5
+     ],
+     "tag": true,
+     "bg": "red",
+     "size": 44
+    }
+   ]
+  },
+  {
+   "text": "E da Nord a Sud, tutte le regioni italiane stanno sopra la media europea. Anche quella con il valore più basso, la Campania, con 82 anni.",
+   "tts": "E da Nord a Sud, tutte le regioni italiane stanno sopra la media europea. Anche quella con il valore più basso, la Campania, con ottantadue anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     7.0,
+     50.5,
+     4.2
+    ],
+    [
+     0.1,
+     12.8,
+     41.9,
+     5.9,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.2,
+     "alpha": 0.55
+    },
+    {
+     "geom": "n_ITF3",
+     "color": "blue",
+     "at": 8.65,
+     "alpha": 0.75
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.6,
+     "text": "TUTTE SOPRA 81,5",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 70
+    },
+    {
+     "at": 8.65,
+     "text": "CAMPANIA 82",
+     "lonlat": [
+      14.897,
+      40.766
+     ],
+     "dy": -50,
+     "tag": true,
+     "bg": "blue",
+     "size": 44
+    }
+   ]
+  },
+  {
+   "text": "In fondo alla classifica europea, invece, c'è il Nord-Ovest della Bulgaria: 73,9 anni.",
+   "tts": "In fondo alla classifica europea, invece, c'è il Nord-Ovest della Bulgaria: settantatré virgola nove anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.8,
+     41.9,
+     5.9
+    ],
+    [
+     0.1,
+     18.0,
+     44.0,
+     5.2,
+     1.0
+    ],
+    [
+     1.2,
+     23.861,
+     43.466,
+     7.0,
+     1.4
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "bg31",
+     "color": "red",
+     "at": 1.6,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.51,
+     "text": "73,9 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 88
+    },
+    {
+     "at": 2.2,
+     "text": "BULGARIA, NORD-OVEST",
+     "lonlat": [
+      23.861,
+      43.466
+     ],
+     "dy": 115,
+     "size": 50
+    }
+   ],
+   "sfx": [
+    [
+     4.51,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E tu, in quale regione vivi? Ti aspettavi di vedere il Veneto e il Trentino così in alto, e il Ticino ancora più su?",
+   "tts": "E tu, in quale regione vivi? Ti aspettavi di vedere il Veneto e il Trentino così in alto, e il Ticino ancora più su?",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/altoadige/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: This Photo was taken by Wolfgang Moroder. / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Val_de_Funes_cun_la_Odles_d%27auton_S%C3%BCdtirol.jpg)",
+     "tag": "Alto Adige"
+    },
+    {
+     "photo": "foto/venezia/03.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Marc Ryckaert (MJJR) / Wikimedia Commons, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Venezia_Canal_Grande_R01.jpg)",
+     "tag": "Venezia"
+    },
+    {
+     "photo": "foto/madrid2/04.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Suicasmo / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Plaza_Mayor,_Madrid_20180720.jpg)",
+     "tag": "Madrid"
+    },
+    {
+     "photo": "foto/lugano/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Samuel Ferrara / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Lake_Lugano_Panorama.jpg)",
+     "tag": "Lugano"
+    }
+   ]
+  },
+  {
+   "text": "Scrivilo nei commenti.",
+   "tts": "Scrivilo nei commenti.",
+   "style": "photo",
+   "photo": "foto/dolomiti/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Ximonic (Simo Räsänen) / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Tre_Cime_di_Lavaredo_from_Monte_Specie,_Val_Pusteria,_Trentino-Alto_Adige,_Italy,_2025_October.jpg)",
+   "tag": "Tre Cime di Lavaredo"
+  },
+  {
+   "text": "Ci vediamo alla prossima classifica.",
+   "tts": "Ci vediamo alla prossima classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     23.861,
+     43.466,
+     7.0
+    ],
+    [
+     0.1,
+     12.4,
+     42.2,
+     5.6,
+     2.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "IL BEL PAESE",
+     "xy": [
+      960,
+      170
+     ],
+     "size": 92
+    },
+    {
+     "at": 0.8,
+     "text": "L'Italia e il mondo, mappa per mappa",
+     "xy": [
+      960,
+      270
+     ],
+     "size": 46,
+     "serif": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+lucerna|Luzern Kapellbrücke
+lagolucerna|Lake Lucerne panorama
+ginevra|Geneva Jet d'eau
+losanna|Lausanne panorama
+parigi|Paris Seine Eiffel
+venezia|Venezia Canal Grande
+dolomiti|Tre Cime di Lavaredo
+pamplona|Pamplona Plaza del Castillo
+bilbao|Bilbao Guggenheim
+sansebastian|San Sebastián La Concha
+burgos|Burgos Cathedral
+segovia|Segovia Aqueduct
+stoccolma|Stockholm Gamla stan
+trento|Trento Piazza Duomo
+dolomititn|Dolomiti di Brenta
+bolzano|Bolzano Piazza Walther
+altoadige|Val di Funes
+bellinzona|Castelgrande Bellinzona
+lugano|Lugano lake panorama
+madrid|Madrid Gran Vía
+madrid2|Madrid Plaza Mayor
+milano|Milano Duomo

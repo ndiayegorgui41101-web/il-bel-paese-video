@@ -1,0 +1,99 @@
+TITOLI (il primo è quello consigliato)
+1. Le 12 Regioni d'Europa Dove si Vive più a Lungo (3 Sono Italiane)  [contesto + coinvolge gli italiani (consigliato)] (65 caratteri)
+2. Si Vive più a Lungo in Italia che in Quasi Tutta Europa  [affermazione / orgoglio italiano] (55 caratteri)
+3. Le Regioni d'Europa Dove si Vive più a Lungo (Dati Eurostat 2024)  [ricerca / autorevolezza] (65 caratteri)
+
+DESCRIZIONE (i minuti dei capitoli sono stimati: si aggiornano quando c'è la voce)
+Dove si vive più a lungo in Europa? Con i dati Eurostat appena aggiornati (speranza di vita alla nascita, anno 2024) mettiamo in classifica le regioni d'Europa, regione per regione. Tre sono italiane, e una regione di lingua italiana arriva ancora più in alto.
+
+Capitoli:
+00:00 Introduzione
+00:44 Nono posto: quattro regioni a pari merito
+03:04 Settimo posto: due regioni a pari merito
+04:05 Sesto posto
+04:50 Il podio: terzo posto a pari merito
+06:57 Secondo posto
+07:49 Primo posto
+08:41 Le altre regioni italiane
+09:19 L'Italia e l'Europa a confronto
+
+Fonti dei dati:
+- Eurostat, speranza di vita alla nascita per regione NUTS 2, tabella demo_r_mlifexp (anno 2024, aggiornata il 13/11/2026)
+- Eurostat, speranza di vita per Paese, tabella demo_mlexpec (anno 2024, aggiornata il 26/11/2026)
+- Eurostat, popolazione al 1° gennaio 2025, tabella demo_r_d2jan (aggiornata il 19/11/2026)
+- Wikipedia (voci su Canton Ticino, Provincia autonoma di Bolzano, Stoccolma, Castiglia e León, Trento, Bellinzona, Segovia), consultata il 2/12/2026
+
+Crediti
+Immagini satellitari: Sentinel-2 cloudless by EOX IT Services GmbH (contiene dati Copernicus Sentinel modificati 2016), CC BY 4.0
+Confini: Natural Earth, openpolis, swisstopo, © EuroGeographics per i confini amministrativi (GISCO, NUTS 2021)
+Foto: Martin Falbisoner / Wikimedia Commons, CC BY-SA 4.0
+Foto: Ikiwaner / Wikimedia Commons, CC BY-SA 3.0
+Foto: Getfunky Paris / Wikimedia Commons, CC BY 2.0
+Foto: David Corral Gadea / Wikimedia Commons, CC BY-SA 3.0 es
+Foto: Roy Egloff / Wikimedia Commons, CC BY-SA 4.0
+Foto: Godot13 / Wikimedia Commons, CC BY-SA 4.0,_Lucerne,_Switzerland_02.jpg)
+Foto: Terragio67 / Wikimedia Commons, CC BY-SA 4.0
+Foto: Terragio67 / Wikimedia Commons, CC BY-SA 4.0
+Foto: ThePromenader / Wikimedia Commons, CC BY-SA 3.0
+Foto: kallerna / Wikimedia Commons, CC BY-SA 4.0
+Foto: Anass Sedrati / Wikimedia Commons, CC BY-SA 4.0
+Foto: José Ligero Loarte / Wikimedia Commons, CC BY-SA 4.0
+Foto: Mariordo (Mario Roberto Durán Ortiz) / Wikimedia Commons, CC BY-SA 4.0
+Foto: Jebulon / Wikimedia Commons, CC0
+Foto: OleNeitzel / Wikimedia Commons, CC BY 4.0
+Foto: Julian Herzog (Website) / Wikimedia Commons, CC BY 4.0
+Foto: Marco Ober / Wikimedia Commons, CC BY-SA 4.0
+Foto: Zairon / Wikimedia Commons, CC BY-SA 4.0
+Foto: This Photo was taken by Wolfgang Moroder. / Wikimedia Commons, CC BY-SA 3.0
+Foto: Hiroki Ogawa / Wikimedia Commons, CC BY 3.0
+Foto: This Photo was taken by Wolfgang Moroder. / Wikimedia Commons, CC BY-SA 4.0
+Foto: Samuel Ferrara / Wikimedia Commons, CC BY-SA 4.0
+Foto: JoachimKohler-HB / Wikimedia Commons, CC BY-SA 4.0
+Foto: Felipe Gabaldón / Wikimedia Commons, CC BY 2.0_1.jpg)
+Foto: Carlos Delgado / Wikimedia Commons, CC BY-SA 3.0
+Foto: Jakub Hałun / Wikimedia Commons, CC BY-SA 4.0
+Foto: Marc Ryckaert (MJJR) / Wikimedia Commons, CC BY 3.0
+Foto: Suicasmo / Wikimedia Commons, CC BY-SA 4.0
+Foto: Ximonic (Simo Räsänen) / Wikimedia Commons, CC BY-SA 4.0
+
+#ilbelpaese #italia #europa #classifica #speranzadivita #eurostat #geografia
+
+TAG
+regioni d'Europa,speranza di vita,dove si vive più a lungo,classifica regioni europee,Eurostat,longevità,Italia,Trentino,Alto Adige,Veneto,Canton Ticino,Madrid,Europa,classifica,geografia,il bel paese,mappe
+(206 caratteri)
+
+COMMENTO FISSATO
+E tu, in quale regione vivi? Ti aspettavi il Trentino e il Veneto così in alto? Scrivilo qui sotto.
+
+Crediti completi di foto e mappe:
+Immagini satellitari: Sentinel-2 cloudless by EOX IT Services GmbH (contiene dati Copernicus Sentinel modificati 2016), CC BY 4.0
+Confini: Natural Earth, openpolis, swisstopo, © EuroGeographics per i confini amministrativi (GISCO, NUTS 2021)
+Foto: Martin Falbisoner / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Panorama_of_Canal_Grande_and_Ponte_di_Rialto,_Venice_-_September_2017.jpg)
+Foto: Ikiwaner / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Luzern_Kapellbruecke.jpg)
+Foto: Getfunky Paris / Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg)
+Foto: David Corral Gadea / Wikimedia Commons, CC BY-SA 3.0 es (https://commons.wikimedia.org/wiki/File:Acueducto_de_Segovia_01.jpg)
+Foto: Roy Egloff / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:CH.LU.Weggis.Bannholz_Lake-Lucerne_16K_16x9-R.jpg)
+Foto: Godot13 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Chapel_Bridge_(Kapellbr%C3%BCcke),_Lucerne,_Switzerland_02.jpg)
+Foto: Terragio67 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Palais_de_Justice_de_Montbenon_-_Lausanne_-_Effet_fisheye_-_GT_August_2024.jpg)
+Foto: Terragio67 / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Arc-en-ciel_sur_le_jet_d%27eau_de_Gen%C3%A8ve_-_GT_2025.jpg)
+Foto: ThePromenader / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Eiffel_st-jacques_horz_jms.jpg)
+Foto: kallerna / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Lago_di_Misurina_Tre_Cime_di_Lavaredo_1.jpg)
+Foto: Anass Sedrati / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Plaza_del_Castillo_in_Pamplona_-_April_2024.jpg)
+Foto: José Ligero Loarte / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Museo_Guggenheim_--_2021_--_Bilbao%2C_Euskadi%2C_Espa%C3%B1a.jpg)
+Foto: Mariordo (Mario Roberto Durán Ortiz) / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:San_Sebastian_Playa_de_La_Concha_06_2012_2505.jpg)
+Foto: Jebulon / Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:Burgos_cathedral_1.JPG)
+Foto: OleNeitzel / Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Gamla_Stan_tunnelbanestation,_Centralbron,_Riddarfj%C3%A4rden,_Stadshus,_Riddarholmskyrkan_and_Norra_tornen,_Stockholm,_Sweden.jpg)
+Foto: Julian Herzog (Website) / Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Skeppsbrokajen_Gamla_Stan_from_Skeppsholmen_Stockholm_2016_01.jpg)
+Foto: Marco Ober / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Brenta_Dolomites%2C_view_from_Ritorto_lodge_01.jpg)
+Foto: Zairon / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Trento_Piazza_del_Duomo_8.jpg)
+Foto: This Photo was taken by Wolfgang Moroder. / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Villn%C3%B6%C3%9F_Johanniskapelle_mit_Geisler.jpg)
+Foto: Hiroki Ogawa / Wikimedia Commons, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Piazza_Walther_Bolzano_Italy_-_panoramio.jpg)
+Foto: This Photo was taken by Wolfgang Moroder. / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Val_de_Funes_cun_la_Odles_d%27auton_S%C3%BCdtirol.jpg)
+Foto: Samuel Ferrara / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Lake_Lugano_Panorama.jpg)
+Foto: JoachimKohler-HB / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Bellinzona_-_Blick_vom_Castello_di_Montebello_zum_Castelgrande_%282015%29.jpg)
+Foto: Felipe Gabaldón / Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_(Madrid)_1.jpg)
+Foto: Carlos Delgado / Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Madrid_-_01.jpg)
+Foto: Jakub Hałun / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:20110724_Milan_Cathedral_5260.jpg)
+Foto: Marc Ryckaert (MJJR) / Wikimedia Commons, CC BY 3.0 (https://commons.wikimedia.org/wiki/File:Venezia_Canal_Grande_R01.jpg)
+Foto: Suicasmo / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Plaza_Mayor,_Madrid_20180720.jpg)
+Foto: Ximonic (Simo Räsänen) / Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Tre_Cime_di_Lavaredo_from_Monte_Specie,_Val_Pusteria,_Trentino-Alto_Adige,_Italy,_2025_October.jpg)

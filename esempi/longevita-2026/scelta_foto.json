@@ -1,0 +1,253 @@
+{
+ "INTRO": [
+  [
+   "venezia",
+   "01",
+   "Venezia"
+  ],
+  [
+   "lucerna",
+   "01",
+   "Lucerna"
+  ],
+  [
+   "parigi",
+   "01",
+   "Parigi"
+  ],
+  [
+   "segovia",
+   "01",
+   "Segovia"
+  ]
+ ],
+ "SVIZZERA CENTRALE": [
+  [
+   "lucerna",
+   "04",
+   "Lucerna",
+   "La città più grande"
+  ],
+  [
+   "lagolucerna",
+   "02",
+   "Lago dei Quattro Cantoni"
+  ],
+  [
+   "lucerna",
+   "01",
+   "Lucerna"
+  ]
+ ],
+ "REGIONE DEL LEMANO": [
+  [
+   "ginevra",
+   "02",
+   "Ginevra",
+   "A Ginevra"
+  ],
+  [
+   "losanna",
+   "03",
+   "Losanna"
+  ],
+  [
+   "ginevra",
+   "04",
+   "Lago di Ginevra"
+  ]
+ ],
+ "ÎLE-DE-FRANCE": [
+  [
+   "parigi",
+   "06",
+   "Parigi",
+   "Ed è anche la regione francese"
+  ],
+  [
+   "parigi",
+   "01",
+   "Parigi, la Senna"
+  ]
+ ],
+ "VENETO": [
+  [
+   "venezia",
+   "01",
+   "Venezia, il Canal Grande",
+   "Da Venezia"
+  ],
+  [
+   "dolomiti",
+   "02",
+   "Lago di Misurina"
+  ],
+  [
+   "venezia",
+   "03",
+   "Venezia"
+  ]
+ ],
+ "NAVARRA": [
+  [
+   "pamplona",
+   "04",
+   "Pamplona, plaza del Castillo",
+   "Pamplona"
+  ],
+  [
+   "pamplona",
+   "03",
+   "Pamplona"
+  ]
+ ],
+ "PAESI BASCHI": [
+  [
+   "bilbao",
+   "01",
+   "Bilbao, museo Guggenheim",
+   "Guggenheim"
+  ],
+  [
+   "sansebastian",
+   "02",
+   "San Sebastián",
+   "San Sebastián"
+  ]
+ ],
+ "CASTIGLIA E LEÓN": [
+  [
+   "burgos",
+   "01",
+   "Burgos, la cattedrale",
+   "Burgos, con"
+  ],
+  [
+   "segovia",
+   "01",
+   "Segovia, l'acquedotto",
+   "E Segovia"
+  ]
+ ],
+ "STOCCOLMA": [
+  [
+   "stoccolma",
+   "01",
+   "Stoccolma",
+   "La città sorge"
+  ],
+  [
+   "stoccolma",
+   "05",
+   "Stoccolma"
+  ]
+ ],
+ "TRENTO": [
+  [
+   "trento",
+   "06",
+   "Trento, piazza Duomo",
+   "Ognuna ha"
+  ],
+  [
+   "dolomititn",
+   "02",
+   "Dolomiti di Brenta"
+  ],
+  [
+   "trento",
+   "05",
+   "Trento"
+  ]
+ ],
+ "BOLZANO": [
+  [
+   "bolzano",
+   "02",
+   "Bolzano, piazza Walther",
+   "E a Bolzano"
+  ],
+  [
+   "altoadige",
+   "02",
+   "Val di Funes"
+  ],
+  [
+   "altoadige",
+   "01",
+   "Val di Funes"
+  ]
+ ],
+ "CANTON TICINO": [
+  [
+   "bellinzona",
+   "04",
+   "Bellinzona, Castelgrande",
+   "Bellinzona"
+  ],
+  [
+   "lugano",
+   "02",
+   "Lugano"
+  ],
+  [
+   "bellinzona",
+   "01",
+   "Bellinzona"
+  ]
+ ],
+ "COMUNITÀ DI MADRID": [
+  [
+   "madrid",
+   "02",
+   "Madrid, Gran Vía",
+   "Ed è anche una"
+  ],
+  [
+   "madrid2",
+   "01",
+   "Madrid, plaza Mayor",
+   "È il valore più alto"
+  ],
+  [
+   "madrid",
+   "03",
+   "Madrid"
+  ]
+ ],
+ "LE ALTRE REGIONI ITALIANE": [
+  [
+   "milano",
+   "02",
+   "Milano, il Duomo",
+   "Anche la Lombardia"
+  ]
+ ],
+ "CHIUSURA": [
+  [
+   "altoadige",
+   "01",
+   "Alto Adige"
+  ],
+  [
+   "venezia",
+   "03",
+   "Venezia"
+  ],
+  [
+   "madrid2",
+   "04",
+   "Madrid"
+  ],
+  [
+   "lugano",
+   "02",
+   "Lugano"
+  ],
+  [
+   "dolomiti",
+   "03",
+   "Tre Cime di Lavaredo"
+  ]
+ ]
+}

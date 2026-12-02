@@ -103,6 +103,8 @@ def main(q, out, mx=12):
             continue
         cred.append({"file": path, "title": p["title"], "author": clean(m.get("Artist", {}).get("value")),
                      "license": lic, "url": ii["descriptionurl"]})
+        # crediti salvati dopo ogni foto: se un download si blocca o il processo viene fermato, le foto già scaricate restano usabili
+        json.dump(cred, open(os.path.join(out, "crediti.json"), "w"), ensure_ascii=False, indent=1)
         time.sleep(1)
         if n >= mx:
             break

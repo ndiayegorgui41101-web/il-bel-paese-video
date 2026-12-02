@@ -13,6 +13,7 @@ get admin1.geojson    $NE/ne_10m_admin_1_states_provinces.geojson
 get regioni.geojson   $OP/limits_IT_regions.geojson
 get province.geojson  $OP/limits_IT_provinces.geojson
 get comuni.geojson    $OP/limits_IT_municipalities.geojson
+get nuts2.geojson     https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_10M_2021_4326_LEVL_2.geojson  # regioni europee (Eurostat NUTS 2)
 # caratteri del motore (Google Fonts, licenza OFL)
 mkdir -p ../.cache/fonts
 GFR=https://raw.githubusercontent.com/google/fonts/main/ofl

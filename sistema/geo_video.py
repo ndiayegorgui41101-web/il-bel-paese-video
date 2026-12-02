@@ -158,6 +158,9 @@ def load_geoms(names):
         elif spec.get("comune"):
             r = gpd.read_file(os.path.join(DATA, "comuni.geojson"))
             g = unary_union(list(r[r.name.isin(spec["comune"])].geometry))
+        elif spec.get("nuts"):  # regioni europee NUTS 2 (codici Eurostat, es. ["ES30", "ITH1"])
+            r = gpd.read_file(os.path.join(DATA, "nuts2.geojson"))
+            g = unary_union(list(r[r.NUTS_ID.isin(spec["nuts"])].geometry))
         elif spec.get("admin1"):  # {"admin": "France", "name": ["Corse"]}
             r = gpd.read_file(os.path.join(DATA, "admin1.geojson"))
             g = unary_union(list(r[(r.admin == spec["admin1"]["admin"]) & r.name.isin(spec["admin1"]["name"])].geometry))
