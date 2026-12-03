@@ -4,7 +4,7 @@
   {
    "titolo": "I 10 Paesi Che Evadono Più Tasse in Europa.",
    "link": "https://www.youtube.com/watch?v=4QCNWgrjJjs",
-   "views": 123,
+   "views": 124,
    "durata": 694
   },
   {
@@ -28,19 +28,19 @@
   {
    "titolo": "I 15 comuni più ricchi d’Italia (il primo è un paesino)",
    "link": "https://www.youtube.com/watch?v=3GYvrd51y4g",
-   "views": 201,
+   "views": 209,
    "durata": 688
   },
   {
    "titolo": "Le 15 Province Più Ricche D'Italia",
    "link": "https://www.youtube.com/watch?v=H4Yl7lhlIDI",
-   "views": 1000,
+   "views": 1100,
    "durata": 964
   },
   {
    "titolo": "I 10 Fiumi Più Lunghi d'Italia",
    "link": "https://www.youtube.com/watch?v=xM_-AijO37A",
-   "views": 137,
+   "views": 140,
    "durata": 647
   },
   {
@@ -52,13 +52,13 @@
   {
    "titolo": "I 15 Paesi che Amano di Più il Cibo Italiano",
    "link": "https://www.youtube.com/watch?v=ixqj-FUQJUM",
-   "views": 237,
+   "views": 238,
    "durata": 1021
   },
   {
    "titolo": "La Sicilia nasconde qualcosa di cui nessuno parla",
    "link": "https://www.youtube.com/watch?v=H9wcufemOIg",
-   "views": 130,
+   "views": 131,
    "durata": 768
   },
   {
@@ -76,13 +76,13 @@
   {
    "titolo": "30 Fatti Incredibili Che Rendono L'Italia Straordinaria 🇮🇹",
    "link": "https://www.youtube.com/watch?v=-dqrwRrD46A",
-   "views": 469,
+   "views": 470,
    "durata": 1059
   },
   {
    "titolo": "I 25 Paesi Più Belli al Mondo - Classifica Siti Unesco",
    "link": "https://www.youtube.com/watch?v=ZOR9yuukGqw",
-   "views": 283,
+   "views": 285,
    "durata": 2661
   },
   {
@@ -384,7 +384,8 @@
    "titolo_pubblicato": "I 10 Paesi Che Evadono Più Tasse in Europa.",
    "pubblicato": "2026-11-30",
    "views": {
-    "1g": 93
+    "1g": 93,
+    "3g": 124
    }
   },
   {
@@ -447,6 +448,26 @@
     "Eurostat demo_r_d2jan (1/1/2025, agg. 19/11/2026)",
     "Wikipedia italiana (Canton Ticino, Provincia autonoma di Bolzano, Stoccolma, Castiglia e León, Trento, Bellinzona, Segovia...)"
    ]
+  },
+  {
+   "data": "2026-12-03",
+   "formato": "Classifica",
+   "argomento": "I 10 confini di terra più corti del mondo tra due Stati (CIA World Factbook, confrontato con Wikipedia): Croazia-Montenegro, Spagna-Marocco, Corea del Nord-Russia, Turchia-Azerbaigian, Saint-Martin, Francia-Monaco, Italia-Vaticano, Canada-Danimarca (Hans), Spagna-Regno Unito (Gibilterra), Botswana-Zambia",
+   "titolo": "I 10 Confini più Corti del Mondo (Uno Passa da Roma)",
+   "titoli_scartati": [
+    "Il Confine più Corto del Mondo è di 150 Metri (C'è Anche l'Italia)",
+    "L'Italia Ha Uno dei 10 Confini più Corti del Mondo"
+   ],
+   "leva": "zoom out + curiosità con aggancio all'Italia (Roma) senza svelare la posizione",
+   "esperimento": "tema: curiosità geografica mondiale (confini) invece di classifica di dati socio-economici; stessa struttura a 10 posizioni",
+   "durata": 606,
+   "durata_nota": "stima a 143 parole/min (1.435 parole): voce non ancora generata",
+   "stato": "copione, foto, storyboard e anteprime pronti; manca la voce (LUMENON_API_KEY assente nell'ambiente cloud il 3/12, quarto giorno)",
+   "fonti": [
+    "CIA World Factbook (Land boundaries; copia factbook.json agg. 11/09/2026)",
+    "Wikipedia it/en (voci sui singoli confini, 3/12/2026)",
+    "Euronews, Al Jazeera, IBA (Gibilterra, 15/7/2026)"
+   ]
   }
  ],
  "idee_usate": [
@@ -494,6 +515,16 @@
    "data": "2026-12-02",
    "link": "https://www.youtube.com/watch?v=i-X7XS8IdrY",
    "nota": "MTGeo, Perché la regione più ricca della Spagna è diventata la più povera: 23.000 views, x21,9 la mediana (le regioni europee interessano)"
+  },
+  {
+   "data": "2026-12-03",
+   "link": "https://www.youtube.com/watch?v=NNgyzJ8hRiQ",
+   "nota": "Glore, I confini più corti tra i paesi: 1,9 milioni di views, x43,7 la mediana del canale, ancora in crescita (1,8 → 1,9 mln dal 29/11)"
+  },
+  {
+   "data": "2026-12-03",
+   "link": "https://www.youtube.com/watch?v=3SQHCdM01rw",
+   "nota": "Data World, I confini più estremi del mondo: 2,2 milioni, x14,1; e Glore, I confini più assurdi tra i paesi (481.000, x11,1): tre outlier sui confini nella stessa settimana"
   }
  ],
  "esperimenti": [
@@ -527,6 +558,14 @@
    "variabile": "numero di posizioni: 6 posizioni a gradini con i pari merito (12 regioni) invece di 10 posizioni singole",
    "ipotesi": "i pari merito mettono a confronto Italia ed Europa nella stessa posizione (Veneto come Parigi e Ginevra; Trento e Bolzano come Stoccolma): più commenti e più durata media",
    "misura": "views 7g vs mediana delle nostre classifiche; commenti",
+   "esito": null
+  },
+  {
+   "data": "2026-12-03",
+   "video": "I 10 Confini più Corti del Mondo (Uno Passa da Roma)",
+   "variabile": "tema: curiosità geografica mondiale (confini) invece dei dati socio-economici su regioni/province",
+   "ipotesi": "i confini sono il tema più forte della nicchia questa settimana (3 outlier, fino a x43): con l'aggancio all'Italia (Vaticano, San Marino) il nostro pubblico 55+ clicca quanto sulle classifiche Europa",
+   "misura": "views 7g vs mediana delle nostre classifiche; CTR",
    "esito": null
   }
  ],

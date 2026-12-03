@@ -1,0 +1,66 @@
+TITOLI (il primo è quello consigliato)
+1. I 10 Confini più Corti del Mondo (Uno Passa da Roma)  [zoom out + curiosità + aggancio Italia (consigliato)] (52 caratteri)
+2. Il Confine più Corto del Mondo è di 150 Metri (C'è Anche l'Italia)  [contesto: numero preciso + Italia] (66 caratteri)
+3. L'Italia Ha Uno dei 10 Confini più Corti del Mondo  [affermazione / orgoglio italiano] (50 caratteri)
+
+DESCRIZIONE (i minuti dei capitoli sono stimati: si aggiornano quando c'è la voce)
+Quali sono i confini più corti del mondo? Con i dati del CIA World Factbook mettiamo in fila, mappa per mappa, i 10 confini di terra più corti tra due Stati: dall'Adriatico all'Artico, dai Caraibi all'Africa. Uno passa proprio da Roma, e un altro è cambiato quest'estate dopo più di un secolo.
+
+Capitoli:
+00:00 Introduzione
+00:36 Decimo posto: sull'Adriatico
+01:52 Nono posto: tra Europa e Africa
+02:50 Ottavo posto: estremo oriente
+03:46 Settimo posto: un ponte chiamato speranza
+04:41 Sesto posto: un confine europeo ai Caraibi
+05:31 Quinto posto: in Costa Azzurra
+06:09 Quarto posto: il confine che passa da Roma
+07:05 Terzo posto: la guerra del whisky
+08:06 Secondo posto: la recinzione tolta nel 2026
+08:53 Primo posto: 150 metri
+09:38 E San Marino?
+
+Fonti dei dati:
+- CIA World Factbook, voce "Land boundaries" di ogni Paese (lunghezze dei confini; copia factbook.json aggiornata l'11/09/2026)
+- Wikipedia (it/en): List of countries and territories by number of land borders; voci su Prevlaka, confine Croazia-Montenegro, Peñón de Vélez de la Gomera, confine Corea del Nord-Russia, Chasan, confine Azerbaigian-Turchia, Ponte Umut, Naxçıvan, Saint-Martin, Trattato di Concordia, Principato di Monaco, Città del Vaticano, Isola di Hans, Gibilterra e confine Gibilterra-Spagna, Ponte di Kazungula (consultate il 3/12/2026)
+- Gibilterra, fine dei controlli di frontiera il 15/7/2026: Euronews, Al Jazeera, International Bar Association (luglio 2026)
+
+Crediti
+Immagini satellitari: Sentinel-2 cloudless by EOX IT Services GmbH (contiene dati Copernicus Sentinel modificati 2016), CC BY 4.0
+Mappe stradali: © OpenStreetMap contributors (openstreetmap.org/copyright)
+Confini: Natural Earth
+Foto: Sergei Gussev / Wikimedia Commons, CC BY 2.0
+Foto: Paul Boudreau from Canada / Wikimedia Commons, CC BY 2.0
+Foto: Soufiane elkadaoui / Wikimedia Commons, CC BY-SA 4.0
+Foto: JonGT / Wikimedia Commons, CC BY-SA 4.0
+Foto: User:Ggia / Wikimedia Commons, CC BY-SA 3.0
+Foto: Karlo Kovacic / Wikimedia Commons, CC BY-SA 3.0
+Foto: Xemenendura / Wikimedia Commons, CC BY-SA 4.0
+Foto: Lord_SKY from Melilla, España / Wikimedia Commons, CC BY-SA 2.0
+Foto: MONUMENTA / Wikimedia Commons, CC BY-SA 4.0
+Foto: TowerCard / Wikimedia Commons, CC BY-SA 3.0
+Foto: Svenkaj / Wikimedia Commons, CC BY-SA 4.0
+Foto: JB82 / Wikimedia Commons, CC BY-SA 3.0
+Foto: Dr. Thomas Liptak / Wikimedia Commons, CC BY-SA 4.0
+Foto: Tobi 87 / Wikimedia Commons, CC BY-SA 3.0
+Foto: Uhooep / Wikimedia Commons, CC BY-SA 4.0
+Foto: Diliff / Wikimedia Commons, CC BY-SA 3.0
+Foto: Ank Kumar / Wikimedia Commons, CC BY-SA 4.0
+Foto: Per Starklint / Wikimedia Commons, CC BY-SA 4.0
+Foto: Acediscovery / Wikimedia Commons, CC BY 4.0
+Foto: Thomas Dahlstrøm Nielsen / Wikimedia Commons, CC BY 4.0
+Foto: Ymblanter / Wikimedia Commons, CC BY-SA 4.0
+Foto: Cosal / Wikimedia Commons, CC BY-SA 4.0
+Foto: Matthias Hille (Matthias-Tf) / Wikimedia Commons, CC BY-SA 4.0
+Foto: Max_Ryazanov / Wikimedia Commons, CC BY-SA 3.0
+Foto: Roy Luck / Wikimedia Commons, CC BY 2.0
+Foto: Spike / Wikimedia Commons, CC BY-SA 4.0
+Foto: Diego Delso / Wikimedia Commons, CC BY-SA 3.0
+
+#ilbelpaese #geografia #confini #classifica #mappe #italia #vaticano #curiosità
+
+TAG (319 caratteri)
+confini più corti del mondo,confini del mondo,classifica confini,geografia,curiosità geografiche,Vaticano,confine Italia Vaticano,San Marino,Gibilterra,Monaco,isola di Hans,guerra del whisky,Ceuta e Melilla,Peñón de Vélez de la Gomera,Kazungula,Botswana Zambia,Saint-Martin,Naxçıvan,mappe,Il Bel Paese,classifica,Italia
+
+COMMENTO FISSATO
+Fonti e crediti completi: lunghezze dei confini dal CIA World Factbook, confrontate con Wikipedia. Mappe: Sentinel-2 cloudless (EOX, CC BY 4.0), © OpenStreetMap contributors, Natural Earth. Foto da Wikimedia Commons: autori e licenze nella descrizione. Quale di questi confini ti piacerebbe attraversare a piedi?

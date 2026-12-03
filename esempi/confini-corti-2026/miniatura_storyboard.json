@@ -1,0 +1,9 @@
+{"format": "16:9", "gap": 0.05, "tail": 0.5, "crossfade": 0.0,
+ "geoms": {"italy": {"country": "Italy"}, "spain": {"country": "Spain"}, "croatia": {"country": "Croatia"}, "turkey": {"country": "Turkey"},
+           "france": {"country": "France"}, "morocco": {"country": "Morocco"}, "montenegro": {"country": "Montenegro"}, "azerbaijan": {"country": "Azerbaijan"}},
+ "scenes": [{"text": "miniatura", "tts": "miniatura", "style": "satellite", "camera": [[0, 2.5, 42.0, 4.7]],
+   "fills": [{"geom": "italy", "color": "blue", "at": 0, "alpha": 0.75}, {"geom": "spain", "color": "blue", "at": 0, "alpha": 0.75},
+             {"geom": "croatia", "color": "blue", "at": 0, "alpha": 0.75}, {"geom": "turkey", "color": "blue", "at": 0, "alpha": 0.75},
+             {"geom": "france", "color": "red", "at": 0, "alpha": 0.75}, {"geom": "morocco", "color": "red", "at": 0, "alpha": 0.75},
+             {"geom": "montenegro", "color": "red", "at": 0, "alpha": 0.75}, {"geom": "azerbaijan", "color": "red", "at": 0, "alpha": 0.75}],
+   "icons": [{"at": 0, "emoji": "📍", "lonlat": [12.4525, 41.9025], "size": 80}]}]}

@@ -1,0 +1,22 @@
+kazungula|Kazungula Bridge
+zambesi|Zambezi river Kazungula
+gibilterra|Rock of Gibraltar
+gibaeroporto|Gibraltar airport runway
+gibconfine|Gibraltar La Linea border
+hans|Hans Island
+vaticano|Piazza San Pietro
+cupola|Basilica di San Pietro cupola
+monaco|Monaco Monte Carlo panorama
+monacoporto|Port Hercule Monaco
+philipsburg|Philipsburg Sint Maarten
+marigot|Marigot Saint Martin
+smconfine|Saint Martin border monument
+umut|Aras river Nakhchivan
+nakhchivan|Nakhchivan city
+tumen|Tumen river Khasan
+ceuta|Ceuta
+melilla|Melilla la Vieja
+penon|Penon de Velez de la Gomera
+prevlaka|Prevlaka
+kotor|Bay of Kotor
+sanmarino|San Marino Guaita
