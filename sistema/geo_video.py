@@ -724,7 +724,7 @@ def main():
                 need.update(tiles_for(sc["style"], cam)[2])
     need = [n_ for n_ in need if not os.path.exists(tile_path(*n_))]
     print("tasselli da scaricare:", len(need), flush=True)
-    with ThreadPoolExecutor(4) as ex:
+    with ThreadPoolExecutor(int(os.environ.get("TILE_THREADS", "12"))) as ex:
         list(ex.map(fetch_tile, need))
     if a.preview:
         ts = [0.2, 1.5, 3.0] + [sc["start"] + x for sc in sb["scenes"] for x in (0.15, sc["dur"] * 0.5, sc["dur"] - 0.1)]

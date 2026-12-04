@@ -1,0 +1,147 @@
+{
+ "intro1": [
+  "genova",
+  "01",
+  "Porto di Genova"
+ ],
+ "intro2": [
+  "laspezia",
+  "01",
+  "Porto della Spezia"
+ ],
+ "intro3": [
+  "genova",
+  "03",
+  "Porto di Genova"
+ ],
+ "intro4": [
+  "trieste",
+  "01",
+  "Porto di Trieste"
+ ],
+ "shanghai": [
+  "shanghai",
+  "01",
+  "Shanghai"
+ ],
+ "pechino": [
+  "pechino",
+  "01",
+  "Città Proibita, Pechino"
+ ],
+ "amsterdam": [
+  "amsterdam",
+  "04",
+  "Amsterdam"
+ ],
+ "rotterdam": [
+  "rotterdam",
+  "01",
+  "Porto di Rotterdam"
+ ],
+ "bruxelles": [
+  "bruxelles",
+  "04",
+  "Grand-Place, Bruxelles"
+ ],
+ "anversa": [
+  "anversa",
+  "02",
+  "Porto di Anversa"
+ ],
+ "varsavia": [
+  "varsavia",
+  "04",
+  "Città Vecchia, Varsavia"
+ ],
+ "cracovia": [
+  "cracovia",
+  "02",
+  "Piazza del Mercato, Cracovia"
+ ],
+ "londra": [
+  "londra",
+  "03",
+  "Tower Bridge, Londra"
+ ],
+ "zurigo": [
+  "zurigo",
+  "01",
+  "Zurigo"
+ ],
+ "lugano": [
+  "lugano",
+  "02",
+  "Lugano"
+ ],
+ "madrid": [
+  "madrid",
+  "04",
+  "Gran Vía, Madrid"
+ ],
+ "barcellona": [
+  "barcellona",
+  "01",
+  "Sagrada Família, Barcellona"
+ ],
+ "parigi": [
+  "parigi",
+  "02",
+  "Parigi"
+ ],
+ "lione": [
+  "lione",
+  "03",
+  "Fourvière, Lione"
+ ],
+ "newyork": [
+  "newyork",
+  "05",
+  "New York"
+ ],
+ "newyork2": [
+  "newyork",
+  "03",
+  "Ponte di Brooklyn, New York"
+ ],
+ "berlino": [
+  "berlino",
+  "01",
+  "Porta di Brandeburgo, Berlino"
+ ],
+ "monacobav": [
+  "francoforte",
+  "01",
+  "Francoforte sul Meno"
+ ],
+ "chiusura1": [
+  "milano",
+  "01",
+  "Milano"
+ ],
+ "chiusura2": [
+  "berlino",
+  "02",
+  "Berlino"
+ ],
+ "chiusura3": [
+  "newyork",
+  "06",
+  "New York"
+ ],
+ "chiusura4": [
+  "londra",
+  "06",
+  "Londra"
+ ],
+ "newyork3": [
+  "newyork",
+  "04",
+  "New York"
+ ],
+ "roma": [
+  "roma",
+  "01",
+  "Piazza San Pietro"
+ ]
+}

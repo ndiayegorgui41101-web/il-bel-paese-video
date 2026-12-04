@@ -1,0 +1,4708 @@
+{
+ "format": "16:9",
+ "crf": 21,
+ "maxrate": "4500k",
+ "gap": 0.05,
+ "tail": 1.2,
+ "crossfade": 0.4,
+ "fonti": "Rapporto ICE 2025-2026 su dati ISTAT e OMC; Fondazione Migrantes RIM 2026; Eurostat demo_pjan",
+ "geoms": {
+  "piemonte": {
+   "region": [
+    "Piemonte"
+   ]
+  },
+  "italy": {
+   "country": "Italy"
+  },
+  "v_italy": {
+   "country": "Italy"
+  },
+  "japan": {
+   "country": "Japan"
+  },
+  "china": {
+   "country": "China"
+  },
+  "spain": {
+   "country": "Spain"
+  },
+  "emilia": {
+   "region": [
+    "Emilia-Romagna"
+   ]
+  },
+  "toscana": {
+   "region": [
+    "Toscana"
+   ]
+  },
+  "lombardia": {
+   "region": [
+    "Lombardia"
+   ]
+  },
+  "switzerland": {
+   "country": "Switzerland"
+  },
+  "v_netherlands": {
+   "country": "Netherlands"
+  },
+  "netherlands": {
+   "country": "Netherlands"
+  },
+  "v_france": {
+   "country": "France"
+  },
+  "uk": {
+   "country": "United Kingdom"
+  },
+  "usa": {
+   "country": "United States of America"
+  },
+  "turkey": {
+   "country": "Turkey"
+  },
+  "uae": {
+   "country": "United Arab Emirates"
+  },
+  "veneto": {
+   "region": [
+    "Veneto"
+   ]
+  },
+  "v_germany": {
+   "country": "Germany"
+  },
+  "austria": {
+   "country": "Austria"
+  },
+  "belgium": {
+   "country": "Belgium"
+  },
+  "france": {
+   "country": "France"
+  },
+  "poland": {
+   "country": "Poland"
+  },
+  "sud": {
+   "region": [
+    "Abruzzo",
+    "Molise",
+    "Campania",
+    "Puglia",
+    "Basilicata",
+    "Calabria",
+    "Sicilia",
+    "Sardegna"
+   ]
+  },
+  "v_belgium": {
+   "country": "Belgium"
+  },
+  "germany": {
+   "country": "Germany"
+  }
+ },
+ "scenes": [
+  {
+   "text": "Seicentoquarantatré miliardi di euro: è il valore delle merci che l'Italia ha venduto all'estero nel 2025, secondo i dati ISTAT.",
+   "tts": "Seicentoquarantatré miliardi di euro: è il valore delle merci che l'Italia ha venduto all'estero nel duemilaventicinque, secondo i dati Istat.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     20,
+     30,
+     2.4,
+     0.1
+    ],
+    [
+     0.1,
+     12.5,
+     42.6,
+     5.6,
+     2.4
+    ],
+    [
+     2.5,
+     12.5,
+     42.6,
+     5.949999999999999,
+     6.491608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.8,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "643 MILIARDI €",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1406,
+      220
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 3.31,
+     "emoji": "📦",
+     "lonlat": [
+      10.5,
+      44.8
+     ],
+     "size": 90
+    }
+   ],
+   "sfx": [
+    [
+     0.05,
+     "riser",
+     -8
+    ],
+    [
+     0.2,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Macchinari, farmaci, cibo, vino, navi: ogni giorno partono dai nostri porti verso tutto il mondo.",
+   "tts": "Macchinari, farmaci, cibo, vino, navi: ogni giorno partono dai nostri porti verso tutto il mondo.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/genova/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Andrzej Otrębski / Wikimedia Commons, CC BY-SA 3.0",
+     "tag": "Porto di Genova"
+    },
+    {
+     "photo": "foto/laspezia/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Tangopaso / Wikimedia Commons, Public domain",
+     "tag": "Porto della Spezia"
+    },
+    {
+     "photo": "foto/genova/03.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Andrzej Otrębski / Wikimedia Commons, CC BY-SA 3.0",
+     "tag": "Porto di Genova"
+    },
+    {
+     "photo": "foto/trieste/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Ilaria Diterlizzi (WMIT) / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Porto di Trieste"
+    }
+   ]
+  },
+  {
+   "text": "Secondo l'Organizzazione mondiale del commercio, siamo il quinto esportatore di merci al mondo, dopo Cina, Stati Uniti, Germania e Giappone.",
+   "tts": "Secondo l'Organizzazione mondiale del commercio, siamo il quinto esportatore di merci al mondo, dopo Cina, Stati Uniti, Germania e Giappone.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.6,
+     5.949999999999999
+    ],
+    [
+     0.1,
+     60,
+     30,
+     2.6,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     60,
+     30,
+     2.95,
+     7.091608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.3,
+     "alpha": 0.6
+    },
+    {
+     "geom": "china",
+     "color": "orange",
+     "at": 6.05,
+     "alpha": 0.55
+    },
+    {
+     "geom": "usa",
+     "color": "orange",
+     "at": 6.41,
+     "alpha": 0.55
+    },
+    {
+     "geom": "germany",
+     "color": "orange",
+     "at": 7.19,
+     "alpha": 0.55
+    },
+    {
+     "geom": "japan",
+     "color": "orange",
+     "at": 7.85,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.48,
+     "text": "5° AL MONDO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 90
+    }
+   ],
+   "sfx": [
+    [
+     3.48,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ma chi li compra, i prodotti italiani? Vediamo i dieci Paesi che spendono di più per il made in Italy, dal decimo al primo.",
+   "tts": "Ma chi li compra, i prodotti italiani? Vediamo i dieci Paesi che spendono di più per il made in Italy, dal decimo al primo.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     60,
+     30,
+     2.95
+    ],
+    [
+     0.1,
+     40,
+     38,
+     2.6,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     40,
+     38,
+     2.95,
+     8.76993006993007
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.3,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.01,
+     "text": "TOP 10",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1560,
+      220
+     ],
+     "size": 110
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.8,
+     "emoji": "📍",
+     "lonlat": [
+      116.407526,
+      39.90403
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.02,
+     "emoji": "📍",
+     "lonlat": [
+      4.883333,
+      52.366667
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.24,
+     "emoji": "📍",
+     "lonlat": [
+      4.352425,
+      50.846686
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.46,
+     "emoji": "📍",
+     "lonlat": [
+      21.008433,
+      52.2323
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.68,
+     "emoji": "📍",
+     "lonlat": [
+      -0.1275,
+      51.507222
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.9,
+     "emoji": "📍",
+     "lonlat": [
+      7.439583,
+      46.952406
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.12,
+     "emoji": "📍",
+     "lonlat": [
+      -3.703333,
+      40.416944
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.34,
+     "emoji": "📍",
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.56,
+     "emoji": "📍",
+     "lonlat": [
+      -77.036667,
+      38.895111
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.78,
+     "emoji": "📍",
+     "lonlat": [
+      13.383333,
+      52.516667
+     ],
+     "size": 54
+    }
+   ],
+   "sfx": [
+    [
+     4.01,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Prima, un piccolo gioco: secondo te chi è il primo? I tedeschi, gli americani o i francesi? Scrivilo nei commenti: alla fine vediamo chi ha indovinato.",
+   "tts": "Prima, un piccolo gioco: secondo te chi è il primo? I tedeschi, gli americani o i francesi? Scrivilo nei commenti: alla fine vediamo chi ha indovinato.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     40,
+     38,
+     2.95
+    ],
+    [
+     0.1,
+     -30,
+     45,
+     2.9,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -30,
+     45,
+     3.25,
+     9.60909090909091
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 3.9,
+     "alpha": 0.5
+    },
+    {
+     "geom": "usa",
+     "color": "red",
+     "at": 4.91,
+     "alpha": 0.5
+    },
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 5.92,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.65,
+     "text": "SCRIVILO NEI COMMENTI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1400,
+      220
+     ],
+     "size": 58
+    }
+   ],
+   "icons": [
+    {
+     "at": 3.9,
+     "emoji": "❓",
+     "lonlat": [
+      10.4,
+      51.2
+     ],
+     "size": 80
+    },
+    {
+     "at": 4.91,
+     "emoji": "❓",
+     "lonlat": [
+      -98,
+      39
+     ],
+     "size": 110
+    },
+    {
+     "at": 5.92,
+     "emoji": "❓",
+     "lonlat": [
+      2.4,
+      46.6
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Partiamo da chi è appena fuori. Dodicesima l'Austria, con tredici miliardi. E poco più in basso gli Emirati Arabi Uniti, che nel 2025 sono cresciuti di quasi il venti per cento.",
+   "tts": "Partiamo da chi è appena fuori. Dodicesima l'Austria, con tredici miliardi. E poco più in basso gli Emirati Arabi Uniti, che nel duemilaventicinque sono cresciuti di quasi il venti per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -30,
+     45,
+     3.25
+    ],
+    [
+     0.1,
+     30,
+     40,
+     3.6,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     30,
+     40,
+     3.95,
+     11.706993006993006
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "austria",
+     "color": "tan",
+     "at": 3.06,
+     "alpha": 0.5
+    },
+    {
+     "geom": "uae",
+     "color": "orange",
+     "at": 6.81,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.06,
+     "text": "AUSTRIA 13,2 MLD €",
+     "lonlat": [
+      14.5,
+      47.6
+     ],
+     "dy": -50,
+     "size": 46,
+     "tag": true,
+     "bg": "red"
+    },
+    {
+     "at": 6.81,
+     "text": "EMIRATI +19,7%",
+     "lonlat": [
+      54.3,
+      24.0
+     ],
+     "dy": -50,
+     "size": 46,
+     "tag": true,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "text": "Al decimo posto c'è il Paese più lontano della classifica: la Cina. Nel 2025 ha comprato merci italiane per quattordici miliardi e trecento milioni di euro.",
+   "tts": "Al decimo posto c'è il Paese più lontano della classifica: la Cina. Nel duemilaventicinque ha comprato merci italiane per quattordici miliardi e trecento milioni di euro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     40,
+     40,
+     2.8,
+     0.1
+    ],
+    [
+     0.1,
+     110,
+     34,
+     3.6,
+     2.4
+    ],
+    [
+     2.5,
+     110,
+     34,
+     3.95,
+     9.00909090909091
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "china",
+     "color": "red",
+     "at": 2.0,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 10",
+   "chapter_sub": "Cina",
+   "labels": [
+    {
+     "at": 7.83,
+     "text": "14,3 MILIARDI €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      116.407526,
+      39.90403
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      116.407526,
+      39.90403
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     7.83,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Una volta la Cina contava di più. Nel 2021 valeva il tre per cento del nostro export; oggi poco più del due.",
+   "tts": "Una volta la Cina contava di più. Nel duemilaventuno valeva il tre per cento del nostro export; oggi poco più del due.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     110,
+     34,
+     3.95
+    ],
+    [
+     0.1,
+     112,
+     33,
+     4.0,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     112,
+     33,
+     4.35,
+     7.930769230769231
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "china",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.97,
+     "text": "2021: 3,0%",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 70
+    },
+    {
+     "at": 7.51,
+     "text": "2025: 2,2%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Nell'ultimo anno le vendite sono scese del sei virgola sei per cento. Secondo l'Agenzia ICE sono calati soprattutto tessile, abbigliamento, pelletteria e macchinari.",
+   "tts": "Nell'ultimo anno le vendite sono scese del sei virgola sei per cento. Secondo l'Agenzia Ice sono calati soprattutto tessile, abbigliamento, pelletteria e macchinari.",
+   "style": "photo",
+   "photo": "foto/shanghai/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: King of Hearts / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Shanghai",
+   "labels": [
+    {
+     "at": 2.51,
+     "text": "-6,6% IN UN ANNO",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 64
+    }
+   ]
+  },
+  {
+   "text": "Pesano anche la crescita delle fabbriche cinesi e i gusti dei consumatori, che cambiano. A salire, invece, sono i farmaci italiani.",
+   "tts": "Pesano anche la crescita delle fabbriche cinesi e i gusti dei consumatori, che cambiano. A salire, invece, sono i farmaci italiani.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     116.4,
+     39.9,
+     6.5,
+     0.1
+    ],
+    [
+     0.1,
+     116.4,
+     39.9,
+     9.5,
+     2.4
+    ],
+    [
+     2.5,
+     116.4,
+     39.9,
+     9.85,
+     6.911188811188811
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "china",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.09,
+     "text": "PECHINO",
+     "lonlat": [
+      116.407526,
+      39.90403
+     ],
+     "dy": -60,
+     "size": 46
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      116.407526,
+      39.90403
+     ],
+     "size": 70
+    },
+    {
+     "at": 7.67,
+     "emoji": "💊",
+     "lonlat": [
+      116.9,
+      39.6
+     ],
+     "size": 80
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      116.407526,
+      39.90403
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Dal 2021 il nostro export verso la Cina è sceso in media del due per cento all'anno: l'unico Paese della classifica in calo in questi quattro anni.",
+   "tts": "Dal duemilaventuno il nostro export verso la Cina è sceso in media del due per cento all'anno: l'unico Paese della classifica in calo in questi quattro anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     116.4,
+     39.9,
+     9.85
+    ],
+    [
+     0.1,
+     105,
+     35,
+     3.4,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     105,
+     35,
+     3.75,
+     10.028671328671328
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "china",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.12,
+     "text": "-2,2% L'ANNO DAL 2021",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1434,
+      220
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "E la Cina è entrata nei primi dieci proprio nel 2025: l'anno prima era undicesima.",
+   "tts": "E la Cina è entrata nei primi dieci proprio nel duemilaventicinque: l'anno prima era undicesima.",
+   "style": "photo",
+   "photo": "foto/pechino/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: User:kallgan / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Città Proibita, Pechino",
+   "labels": [
+    {
+     "at": 5.57,
+     "text": "2024: 11° POSTO",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Il motivo è la Turchia, che era decima. Lì le nostre vendite sono scese del ventitré per cento, soprattutto per i gioielli, dopo un 2024 eccezionale.",
+   "tts": "Il motivo è la Turchia, che era decima. Lì le nostre vendite sono scese del ventitré per cento, soprattutto per i gioielli, dopo un duemilaventiquattro eccezionale.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     105,
+     35,
+     3.75
+    ],
+    [
+     0.1,
+     35,
+     39,
+     5.0,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     35,
+     39,
+     5.35,
+     9.60909090909091
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "turkey",
+     "color": "red",
+     "at": 0.5,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.0,
+     "text": "TURCHIA",
+     "lonlat": [
+      35,
+      39
+     ],
+     "dy": 0,
+     "size": 54
+    },
+    {
+     "at": 5.06,
+     "text": "-23,1%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 7.58,
+     "emoji": "💍",
+     "lonlat": [
+      33.5,
+      38.0
+     ],
+     "size": 80
+    }
+   ],
+   "sfx": [
+    [
+     5.06,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Spostandoci in Europa, nono posto: i Paesi Bassi, con diciotto miliardi e novecento milioni di euro.",
+   "tts": "Spostandoci in Europa, nono posto: i Paesi Bassi, con diciotto miliardi e novecento milioni di euro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12,
+     47,
+     4.4,
+     0.1
+    ],
+    [
+     0.1,
+     5.3,
+     52.2,
+     6.8,
+     2.4
+    ],
+    [
+     2.5,
+     5.3,
+     52.2,
+     7.1499999999999995,
+     4.813286713286713
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "china",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "netherlands",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 9",
+   "chapter_sub": "Paesi Bassi",
+   "labels": [
+    {
+     "at": 3.63,
+     "text": "18,9 MILIARDI €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      4.883333,
+      52.366667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      4.883333,
+      52.366667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.63,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Rispetto al 2024 è un piccolo passo indietro: meno uno virgola otto per cento, e una posizione persa.",
+   "tts": "Rispetto al duemilaventiquattro è un piccolo passo indietro: meno uno virgola otto per cento, e una posizione persa.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     5.3,
+     52.2,
+     7.1499999999999995
+    ],
+    [
+     0.1,
+     5.0,
+     52.3,
+     7.4,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     5.0,
+     52.3,
+     7.75,
+     6.252447552447553
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "netherlands",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.97,
+     "text": "-1,8%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 96
+    }
+   ]
+  },
+  {
+   "text": "Secondo Eurostat, nei Paesi Bassi vivono poco più di diciotto milioni di persone: fanno più di mille euro di merci italiane per ogni abitante.",
+   "tts": "Secondo Eurostat, nei Paesi Bassi vivono poco più di diciotto milioni di persone: fanno più di mille euro di merci italiane per ogni abitante.",
+   "style": "photo",
+   "photo": "foto/amsterdam/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Basile Morin / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Amsterdam",
+   "labels": [
+    {
+     "at": 6.74,
+     "text": "OLTRE 1.000 € A TESTA",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1434,
+      220
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "E ci vanno anche gli italiani: nel 2025 si sono trasferiti qui tremilasettecentonovantasette connazionali, secondo il Rapporto Italiani nel Mondo della Fondazione Migrantes.",
+   "tts": "E ci vanno anche gli italiani: nel duemilaventicinque si sono trasferiti qui tremilasettecentonovantasette connazionali, secondo il Rapporto Italiani nel Mondo della Fondazione Migrantes.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     5.2,
+     52.2,
+     7.4,
+     0.1
+    ],
+    [
+     0.1,
+     4.88,
+     52.37,
+     9.8,
+     2.4
+    ],
+    [
+     2.5,
+     4.88,
+     52.37,
+     10.15,
+     7.75034965034965
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "netherlands",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.2,
+     "text": "AMSTERDAM",
+     "lonlat": [
+      4.883333,
+      52.366667
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 3.97,
+     "text": "3.797 ITALIANI NEL 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1409,
+      220
+     ],
+     "size": 58
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      4.883333,
+      52.366667
+     ],
+     "size": 70
+    },
+    {
+     "at": 5.52,
+     "emoji": "🧳",
+     "lonlat": [
+      5.1,
+      52.2
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      4.883333,
+      52.366667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "E poco più a sud, sul delta del Reno e della Mosa, c'è Rotterdam.",
+   "tts": "E poco più a sud, sul delta del Reno e della Mosa, c'è Rotterdam.",
+   "style": "photo",
+   "photo": "foto/rotterdam/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: VileGecko / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Porto di Rotterdam"
+  },
+  {
+   "text": "Poco più a sud, ottavo posto: il Belgio, con venti miliardi di euro.",
+   "tts": "Poco più a sud, ottavo posto: il Belgio, con venti miliardi di euro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     4.88,
+     52.37,
+     10.15
+    ],
+    [
+     0.1,
+     4.6899999999999995,
+     51.485,
+     5.2,
+     1.0
+    ],
+    [
+     1.2,
+     4.5,
+     50.6,
+     7.2,
+     1.4
+    ],
+    [
+     2.5999999999999996,
+     4.5,
+     50.6,
+     7.55,
+     3.4545454545454555
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "netherlands",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "belgium",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 8",
+   "chapter_sub": "Belgio",
+   "labels": [
+    {
+     "at": 3.61,
+     "text": "20 MILIARDI €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1463,
+      350
+     ],
+     "size": 90
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      4.352425,
+      50.846686
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      4.352425,
+      50.846686
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.61,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Nel 2025 ha superato proprio i Paesi Bassi, con una crescita del quattro virgola tre per cento.",
+   "tts": "Nel duemilaventicinque ha superato proprio i Paesi Bassi, con una crescita del quattro virgola tre per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     4.5,
+     50.6,
+     7.55
+    ],
+    [
+     0.1,
+     4.8,
+     51.4,
+     6.9,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     4.8,
+     51.4,
+     7.25,
+     5.832867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "belgium",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "netherlands",
+     "color": "orange",
+     "at": 2.94,
+     "alpha": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.17,
+     "text": "+4,3%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 1.7,
+     "emoji": "⬆️",
+     "lonlat": [
+      4.5,
+      50.5
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Il Belgio ha meno di dodici milioni di abitanti. Per ognuno, sono circa millesettecento euro di prodotti italiani all'anno.",
+   "tts": "Il Belgio ha meno di dodici milioni di abitanti. Per ognuno, sono circa millesettecento euro di prodotti italiani all'anno.",
+   "style": "photo",
+   "photo": "foto/bruxelles/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: iMahesh / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Grand-Place, Bruxelles",
+   "labels": [
+    {
+     "at": 4.67,
+     "text": "≈ 1.700 € A TESTA",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 64
+    }
+   ]
+  },
+  {
+   "text": "Ed è un legame antico. Nel Novecento, ricorda la Fondazione Migrantes, molti italiani partivano per lavorare nelle miniere di carbone belghe.",
+   "tts": "Ed è un legame antico. Nel Novecento, ricorda la Fondazione Migrantes, molti italiani partivano per lavorare nelle miniere di carbone belghe.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_belgium",
+    "v_italy",
+    "v_france",
+    "v_netherlands",
+    "v_germany"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "Novecento",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     4.76,
+     50.6,
+     6.6,
+     0.6
+    ],
+    [
+     0.6,
+     4.8,
+     50.6,
+     7.0,
+     8.211188811188812
+    ]
+   ],
+   "labels": [
+    {
+     "at": 8.37,
+     "text": "BELGIO",
+     "lonlat": [
+      4.5,
+      50.9
+     ],
+     "dy": 0,
+     "size": 60,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    }
+   ],
+   "icons": [
+    {
+     "at": 7.19,
+     "emoji": "⛏️",
+     "lonlat": [
+      4.4,
+      50.4
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Ancora oggi il Belgio è tra i primi dieci Paesi del mondo per numero di italiani residenti.",
+   "tts": "Ancora oggi il Belgio è tra i primi dieci Paesi del mondo per numero di italiani residenti.",
+   "style": "photo",
+   "photo": "foto/anversa/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Michielverbeek / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Porto di Anversa"
+  },
+  {
+   "text": "Settimo posto, e ci spostiamo verso est: la Polonia, con venti miliardi e ottocento milioni di euro.",
+   "tts": "Settimo posto, e ci spostiamo verso est: la Polonia, con venti miliardi e ottocento milioni di euro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     4.8,
+     50.6,
+     7.0
+    ],
+    [
+     0.1,
+     12.1,
+     51.3,
+     3.9000000000000004,
+     1.0
+    ],
+    [
+     1.2,
+     19.4,
+     52.0,
+     5.9,
+     1.4
+    ],
+    [
+     2.5999999999999996,
+     19.4,
+     52.0,
+     6.25,
+     5.1328671328671325
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "belgium",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "netherlands",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "poland",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 7",
+   "chapter_sub": "Polonia",
+   "labels": [
+    {
+     "at": 4.07,
+     "text": "20,8 MILIARDI €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      21.008433,
+      52.2323
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      21.008433,
+      52.2323
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.07,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "È uno dei mercati che crescono con più costanza: dal 2021 le nostre vendite in Polonia sono aumentate in media del sei per cento all'anno.",
+   "tts": "È uno dei mercati che crescono con più costanza: dal duemilaventuno le nostre vendite in Polonia sono aumentate in media del sei per cento all'anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     19.4,
+     52.0,
+     6.25
+    ],
+    [
+     0.1,
+     19.6,
+     51.8,
+     6.3,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     19.6,
+     51.8,
+     6.6499999999999995,
+     9.189510489510488
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "poland",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 8.86,
+     "text": "+6% L'ANNO DAL 2021",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1448,
+      220
+     ],
+     "size": 64
+    }
+   ],
+   "icons": [
+    {
+     "at": 1.56,
+     "emoji": "📈",
+     "lonlat": [
+      21.0,
+      51.0
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "E solo nell'ultimo anno, più cinque virgola nove per cento.",
+   "tts": "E solo nell'ultimo anno, più cinque virgola nove per cento.",
+   "style": "photo",
+   "photo": "foto/varsavia/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Rhododendrites / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Città Vecchia, Varsavia",
+   "labels": [
+    {
+     "at": 2.06,
+     "text": "+5,9% NEL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 64
+    }
+   ]
+  },
+  {
+   "text": "Secondo Eurostat la Polonia ha trentasei milioni e mezzo di abitanti: per ognuno, circa cinquecentosettanta euro di merci italiane.",
+   "tts": "Secondo Eurostat la Polonia ha trentasei milioni e mezzo di abitanti: per ognuno, circa cinquecentosettanta euro di merci italiane.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     19.5,
+     52.0,
+     6.5,
+     0.1
+    ],
+    [
+     0.1,
+     21.01,
+     52.23,
+     10.5,
+     2.4
+    ],
+    [
+     2.5,
+     21.01,
+     52.23,
+     10.85,
+     6.072027972027971
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "poland",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.22,
+     "text": "VARSAVIA",
+     "lonlat": [
+      21.008433,
+      52.2323
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 5.36,
+     "text": "≈ 570 € A TESTA",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 64
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      21.008433,
+      52.2323
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      21.008433,
+      52.2323
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Meno di olandesi e belgi, ma con un mercato che continua a salire.",
+   "tts": "Meno di olandesi e belgi, ma con un mercato che continua a salire.",
+   "style": "photo",
+   "photo": "foto/cracovia/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Ingo Mehling / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Piazza del Mercato, Cracovia"
+  },
+  {
+   "text": "Attraversiamo la Manica. Sesto posto: il Regno Unito, con quasi ventisette miliardi di euro.",
+   "tts": "Attraversiamo la Manica. Sesto posto: il Regno Unito, con quasi ventisette miliardi di euro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     8,
+     50,
+     4.4,
+     0.1
+    ],
+    [
+     0.1,
+     -2.5,
+     54.0,
+     5.3,
+     2.4
+    ],
+    [
+     2.5,
+     -2.5,
+     54.0,
+     5.6499999999999995,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "poland",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "uk",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 6",
+   "chapter_sub": "Regno Unito",
+   "labels": [
+    {
+     "at": 4.09,
+     "text": "27 MILIARDI €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1463,
+      350
+     ],
+     "size": 90
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -0.1275,
+      51.507222
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      -0.1275,
+      51.507222
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.09,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Dal 2020 il Regno Unito non fa più parte dell'Unione Europea. Ma resta il nostro sesto cliente.",
+   "tts": "Dal duemilaventi il Regno Unito non fa più parte dell'Unione Europea. Ma resta il nostro sesto cliente.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -2.5,
+     54.0,
+     5.6499999999999995
+    ],
+    [
+     0.1,
+     -3.0,
+     53.5,
+     5.0,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -3.0,
+     53.5,
+     5.35,
+     5.832867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "uk",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.28,
+     "text": "FUORI DALL'UE DAL 2020",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1414,
+      220
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "È uno dei tre Paesi della classifica dove nel 2025 abbiamo venduto meno, insieme a Cina e Paesi Bassi: meno uno virgola quattro per cento.",
+   "tts": "È uno dei tre Paesi della classifica dove nel duemilaventicinque abbiamo venduto meno, insieme a Cina e Paesi Bassi: meno uno virgola quattro per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.0,
+     53.5,
+     5.35
+    ],
+    [
+     0.1,
+     -1.5,
+     53.0,
+     5.8,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -1.5,
+     53.0,
+     6.1499999999999995,
+     9.189510489510488
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "uk",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 8.07,
+     "text": "-1,4%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 96
+    }
+   ]
+  },
+  {
+   "text": "Una volta, nel 2021, pesava il quattro e mezzo per cento del nostro export. Oggi il quattro virgola due.",
+   "tts": "Una volta, nel duemilaventuno, pesava il quattro e mezzo per cento del nostro export. Oggi il quattro virgola due.",
+   "style": "photo",
+   "photo": "foto/londra/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Colin / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Tower Bridge, Londra",
+   "labels": [
+    {
+     "at": 1.05,
+     "text": "2021: 4,5%",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 66
+    },
+    {
+     "at": 6.01,
+     "text": "2025: 4,2%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      320
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Ma per i giovani italiani resta una meta molto amata: nel 2025 si sono trasferiti nel Regno Unito undicimilacentosessantasette connazionali.",
+   "tts": "Ma per i giovani italiani resta una meta molto amata: nel duemilaventicinque si sono trasferiti nel Regno Unito undicimilacentosessantasette connazionali.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -1.5,
+     52.5,
+     6.8,
+     0.1
+    ],
+    [
+     0.1,
+     -0.1275,
+     51.5072,
+     10.5,
+     2.4
+    ],
+    [
+     2.5,
+     -0.1275,
+     51.5072,
+     10.85,
+     6.491608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "uk",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.63,
+     "text": "LONDRA",
+     "lonlat": [
+      -0.1275,
+      51.507222
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 6.1,
+     "text": "11.167 ITALIANI NEL 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1390,
+      220
+     ],
+     "size": 58
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -0.1275,
+      51.507222
+     ],
+     "size": 70
+    },
+    {
+     "at": 7.68,
+     "emoji": "🧳",
+     "lonlat": [
+      -0.6,
+      51.7
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -0.1275,
+      51.507222
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Quinto posto, e siamo proprio al confine: la Svizzera, con trentacinque miliardi e cento milioni di euro.",
+   "tts": "Quinto posto, e siamo proprio al confine: la Svizzera, con trentacinque miliardi e cento milioni di euro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2,
+     50,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     8.6,
+     46.5,
+     7.0,
+     2.4
+    ],
+    [
+     2.5,
+     8.6,
+     46.5,
+     7.35,
+     5.232867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "uk",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "switzerland",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 5",
+   "chapter_sub": "Svizzera",
+   "labels": [
+    {
+     "at": 4.01,
+     "text": "35,1 MILIARDI €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      7.439583,
+      46.952406
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      7.439583,
+      46.952406
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.01,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "È il Paese dove il nostro export è cresciuto di più: più sedici virgola tre per cento in un solo anno.",
+   "tts": "È il Paese dove il nostro export è cresciuto di più: più sedici virgola tre per cento in un solo anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     8.6,
+     46.5,
+     7.35
+    ],
+    [
+     0.1,
+     8.3,
+     46.8,
+     7.5,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     8.3,
+     46.8,
+     7.85,
+     7.511188811188811
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "switzerland",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.92,
+     "text": "+16,3%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 110
+    }
+   ],
+   "icons": [
+    {
+     "at": 3.02,
+     "emoji": "📈",
+     "lonlat": [
+      7.4,
+      47.3
+     ],
+     "size": 90
+    }
+   ],
+   "sfx": [
+    [
+     4.92,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ma secondo l'Agenzia ICE il merito è soprattutto dei metalli preziosi, in un anno in cui il prezzo dell'oro è salito molto.",
+   "tts": "Ma secondo l'Agenzia Ice il merito è soprattutto dei metalli preziosi, in un anno in cui il prezzo dell'oro è salito molto.",
+   "style": "photo",
+   "photo": "foto/zurigo/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Daniel Kraft / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Zurigo",
+   "labels": [
+    {
+     "at": 3.98,
+     "text": "METALLI PREZIOSI",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 64
+    }
+   ]
+  },
+  {
+   "text": "Facciamo un conto. La Svizzera ha poco più di nove milioni di abitanti: fanno quasi tremilanovecento euro di merci italiane a testa.",
+   "tts": "Facciamo un conto. La Svizzera ha poco più di nove milioni di abitanti: fanno quasi tremilanovecento euro di merci italiane a testa.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     8.2,
+     46.8,
+     7.6,
+     0.1
+    ],
+    [
+     0.1,
+     8.54,
+     47.37,
+     9.0,
+     2.4
+    ],
+    [
+     2.5,
+     8.54,
+     47.37,
+     9.35,
+     7.330769230769231
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "switzerland",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.87,
+     "text": "≈ 3.900 € A TESTA",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1457,
+      220
+     ],
+     "size": 70
+    }
+   ],
+   "icons": [
+    {
+     "at": 7.62,
+     "emoji": "🪙",
+     "lonlat": [
+      8.9,
+      47.1
+     ],
+     "size": 90
+    }
+   ],
+   "sfx": [
+    [
+     5.87,
+     "coin",
+     -6
+    ]
+   ]
+  },
+  {
+   "text": "Più del triplo di un olandese, e il valore più alto di tutta la classifica.",
+   "tts": "Più del triplo di un olandese, e il valore più alto di tutta la classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     8.54,
+     47.37,
+     9.35
+    ],
+    [
+     0.1,
+     6.5,
+     49.5,
+     5.2,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     6.5,
+     49.5,
+     5.55,
+     4.993706293706293
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "switzerland",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "netherlands",
+     "color": "orange",
+     "at": 1.76,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.67,
+     "text": "3.900 €",
+     "lonlat": [
+      8.2,
+      46.8
+     ],
+     "dy": 0,
+     "size": 54,
+     "tag": true,
+     "bg": "red"
+    },
+    {
+     "at": 1.76,
+     "text": "1.050 €",
+     "lonlat": [
+      5.5,
+      52.3
+     ],
+     "dy": 0,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "text": "Ed è anche la terza meta di chi parte dall'Italia: dodicimilaquindici espatri nel 2025.",
+   "tts": "Ed è anche la terza meta di chi parte dall'Italia: dodicimilaquindici espatri nel duemilaventicinque.",
+   "style": "photo",
+   "photo": "foto/lugano/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Aconcagua / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Lugano",
+   "labels": [
+    {
+     "at": 2.97,
+     "text": "12.015 ITALIANI NEL 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1390,
+      220
+     ],
+     "size": 58
+    }
+   ]
+  },
+  {
+   "text": "Del resto la Svizzera ha una lunga storia di emigrazione italiana: secondo la Fondazione Migrantes, dopo la Germania è il Paese europeo con più italiani residenti.",
+   "tts": "Del resto la Svizzera ha una lunga storia di emigrazione italiana: secondo la Fondazione Migrantes, dopo la Germania è il Paese europeo con più italiani residenti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     8.5,
+     46.6,
+     7.6,
+     0.1
+    ],
+    [
+     0.1,
+     8.95,
+     46.0,
+     9.2,
+     2.4
+    ],
+    [
+     2.5,
+     8.95,
+     46.0,
+     9.549999999999999,
+     9.00909090909091
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "switzerland",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.87,
+     "text": "LUGANO",
+     "lonlat": [
+      8.95,
+      46.0
+     ],
+     "dy": -60,
+     "size": 44
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      8.95,
+      46.0
+     ],
+     "size": 70
+    },
+    {
+     "at": 9.64,
+     "emoji": "🧳",
+     "lonlat": [
+      8.6,
+      46.4
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      8.95,
+      46.0
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Quarto posto: la Spagna, con trentotto miliardi e duecento milioni di euro.",
+   "tts": "Quarto posto: la Spagna, con trentotto miliardi e duecento milioni di euro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     6,
+     45,
+     4.6,
+     0.1
+    ],
+    [
+     0.1,
+     -3.7,
+     40.2,
+     5.6,
+     2.4
+    ],
+    [
+     2.5,
+     -3.7,
+     40.2,
+     5.949999999999999,
+     3.134965034965035
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "switzerland",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 4",
+   "chapter_sub": "Spagna",
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "38,2 MILIARDI €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -3.703333,
+      40.416944
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      -3.703333,
+      40.416944
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     1.95,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Qui la crescita è stata del dieci virgola sei per cento: dopo la Svizzera, il balzo più grande della classifica.",
+   "tts": "Qui la crescita è stata del dieci virgola sei per cento: dopo la Svizzera, il balzo più grande della classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.7,
+     40.2,
+     5.949999999999999
+    ],
+    [
+     0.1,
+     -3.5,
+     40.0,
+     6.0,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -3.5,
+     40.0,
+     6.35,
+     7.091608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.1,
+     "text": "+10,6%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 110
+    }
+   ]
+  },
+  {
+   "text": "E dal 2021 le nostre vendite in Spagna sono cresciute in media di quasi il dieci per cento all'anno, il ritmo più alto tra i primi dieci.",
+   "tts": "E dal duemilaventuno le nostre vendite in Spagna sono cresciute in media di quasi il dieci per cento all'anno, il ritmo più alto tra i primi dieci.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.5,
+     40.0,
+     6.35
+    ],
+    [
+     0.1,
+     -3.6,
+     40.3,
+     5.9,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -3.6,
+     40.3,
+     6.25,
+     10.028671328671328
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.55,
+     "text": "+9,9% L'ANNO DAL 2021",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1434,
+      220
+     ],
+     "size": 60
+    }
+   ],
+   "icons": [
+    {
+     "at": 4.16,
+     "emoji": "📈",
+     "lonlat": [
+      -1.5,
+      41.5
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Secondo l'ICE sono cresciuti un po' tutti i settori: farmaci, macchinari, cibo e mezzi di trasporto.",
+   "tts": "Secondo l'Ice sono cresciuti un po' tutti i settori: farmaci, macchinari, cibo e mezzi di trasporto.",
+   "style": "photo",
+   "photo": "foto/madrid/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Felipe Gabaldón from Spain / Wikimedia Commons, CC BY 2.0",
+   "tag": "Gran Vía, Madrid"
+  },
+  {
+   "text": "Una volta la Spagna valeva il cinque per cento del nostro export. Oggi quasi il sei.",
+   "tts": "Una volta la Spagna valeva il cinque per cento del nostro export. Oggi quasi il sei.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.5,
+     40.2,
+     6.4,
+     0.1
+    ],
+    [
+     0.1,
+     -3.7,
+     40.42,
+     10.0,
+     2.4
+    ],
+    [
+     2.5,
+     -3.7,
+     40.42,
+     10.35,
+     4.813286713286713
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.04,
+     "text": "MADRID",
+     "lonlat": [
+      -3.703333,
+      40.416944
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 2.4,
+     "text": "2021: 5,0%",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 66
+    },
+    {
+     "at": 5.27,
+     "text": "2025: 5,9%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      320
+     ],
+     "size": 66
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -3.703333,
+      40.416944
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -3.703333,
+      40.416944
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Ed è la prima meta degli italiani che partono: nel 2025 sono stati tredicimiladuecentoquarantaquattro, secondo la Fondazione Migrantes.",
+   "tts": "Ed è la prima meta degli italiani che partono: nel duemilaventicinque sono stati tredicimiladuecentoquarantaquattro, secondo la Fondazione Migrantes.",
+   "style": "photo",
+   "photo": "foto/barcellona/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Alvesgaspar / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Sagrada Família, Barcellona",
+   "labels": [
+    {
+     "at": 4.11,
+     "text": "13.244 ITALIANI NEL 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1390,
+      220
+     ],
+     "size": 58
+    }
+   ]
+  },
+  {
+   "text": "E ora il podio. Tre Paesi, con una distanza enorme da tutti gli altri.",
+   "tts": "E ora il podio. Tre Paesi, con una distanza enorme da tutti gli altri.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.7,
+     40.42,
+     10.35
+    ],
+    [
+     0.1,
+     -30,
+     45,
+     2.9,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -30,
+     45,
+     3.25,
+     4.5741258741258735
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "spain",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 1.34,
+     "alpha": 0.5
+    },
+    {
+     "geom": "usa",
+     "color": "red",
+     "at": 1.34,
+     "alpha": 0.5
+    },
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 1.34,
+     "alpha": 0.5
+    }
+   ],
+   "icons": [
+    {
+     "at": 1.34,
+     "emoji": "❓",
+     "lonlat": [
+      10.4,
+      51.2
+     ],
+     "size": 80
+    },
+    {
+     "at": 1.34,
+     "emoji": "❓",
+     "lonlat": [
+      -98,
+      39
+     ],
+     "size": 110
+    },
+    {
+     "at": 1.34,
+     "emoji": "❓",
+     "lonlat": [
+      2.4,
+      46.6
+     ],
+     "size": 80
+    }
+   ],
+   "sfx": [
+    [
+     0.1,
+     "riser",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Terzo posto: la Francia, con sessantacinque miliardi di euro: quasi ventisette miliardi più della Spagna.",
+   "tts": "Terzo posto: la Francia, con sessantacinque miliardi di euro: quasi ventisette miliardi più della Spagna.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -10,
+     45,
+     3.6,
+     0.1
+    ],
+    [
+     0.1,
+     2.5,
+     46.5,
+     5.4,
+     2.4
+    ],
+    [
+     2.5,
+     2.5,
+     46.5,
+     5.75,
+     4.393706293706293
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "spain",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 3",
+   "chapter_sub": "Francia",
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "65 MILIARDI €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1463,
+      350
+     ],
+     "size": 90
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     1.74,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Il dieci per cento di tutto quello che vendiamo all'estero va oltralpe.",
+   "tts": "Il dieci per cento di tutto quello che vendiamo all'estero va oltralpe.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.5,
+     46.5,
+     5.75
+    ],
+    [
+     0.1,
+     2.2,
+     46.8,
+     5.8,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     2.2,
+     46.8,
+     6.1499999999999995,
+     3.7349650349650347
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.21,
+     "text": "10,1% DEL NOSTRO EXPORT",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1394,
+      220
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Ed è un vicino di casa: il confine corre dalle Alpi fino al mare, vicino a Ventimiglia.",
+   "tts": "Ed è un vicino di casa: il confine corre dalle Alpi fino al mare, vicino a Ventimiglia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     6.9,
+     45.8,
+     7.0,
+     0.1
+    ],
+    [
+     0.1,
+     7.2,
+     44.6,
+     7.4,
+     2.4
+    ],
+    [
+     2.5,
+     7.2,
+     44.6,
+     7.75,
+     5.232867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.15,
+     "text": "VENTIMIGLIA",
+     "lonlat": [
+      7.608333,
+      43.790278
+     ],
+     "dy": -60,
+     "size": 44
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      7.608333,
+      43.790278
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      7.608333,
+      43.790278
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Nel 2025 le nostre vendite in Francia sono cresciute del cinque virgola tre per cento.",
+   "tts": "Nel duemilaventicinque le nostre vendite in Francia sono cresciute del cinque virgola tre per cento.",
+   "style": "photo",
+   "photo": "foto/parigi/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Getfunky Paris / Wikimedia Commons, CC BY 2.0",
+   "tag": "Parigi",
+   "labels": [
+    {
+     "at": 4.47,
+     "text": "+5,3%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 96
+    }
+   ]
+  },
+  {
+   "text": "E la Francia è tra i Paesi con più italiani residenti: solo nel 2025 ci si sono trasferiti novemilatrecentoventi connazionali.",
+   "tts": "E la Francia è tra i Paesi con più italiani residenti: solo nel duemilaventicinque ci si sono trasferiti novemilatrecentoventi connazionali.",
+   "style": "photo",
+   "photo": "foto/lione/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Sebleouf / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Fourvière, Lione",
+   "labels": [
+    {
+     "at": 6.29,
+     "text": "9.320 ITALIANI NEL 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1409,
+      220
+     ],
+     "size": 58
+    }
+   ]
+  },
+  {
+   "text": "Ma per salire più in alto non basta: al secondo posto mancano più di quattro miliardi e mezzo.",
+   "tts": "Ma per salire più in alto non basta: al secondo posto mancano più di quattro miliardi e mezzo.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     7.2,
+     44.6,
+     7.75
+    ],
+    [
+     0.1,
+     -30,
+     45,
+     2.9,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -30,
+     45,
+     3.25,
+     6.252447552447553
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.54,
+     "text": "-4,6 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1481,
+      220
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 3.21,
+     "emoji": "❓",
+     "lonlat": [
+      -60,
+      40
+     ],
+     "size": 110
+    }
+   ]
+  },
+  {
+   "text": "Secondo posto, e attraversiamo l'Atlantico: gli Stati Uniti, con sessantanove miliardi e seicento milioni di euro.",
+   "tts": "Secondo posto, e attraversiamo l'Atlantico: gli Stati Uniti, con sessantanove miliardi e seicento milioni di euro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -30,
+     45,
+     2.8,
+     0.1
+    ],
+    [
+     0.1,
+     -98,
+     39,
+     3.6,
+     2.4
+    ],
+    [
+     2.5,
+     -98,
+     39,
+     3.95,
+     4.813286713286713
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "usa",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 2",
+   "chapter_sub": "Stati Uniti",
+   "labels": [
+    {
+     "at": 3.83,
+     "text": "69,6 MILIARDI €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -77.036667,
+      38.895111
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      -77.036667,
+      38.895111
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.83,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Sono il primo mercato fuori dall'Unione Europea, e crescono: più sette virgola due per cento in un anno.",
+   "tts": "Sono il primo mercato fuori dall'Unione Europea, e crescono: più sette virgola due per cento in un anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -98,
+     39,
+     3.95
+    ],
+    [
+     0.1,
+     -95,
+     39,
+     4.0,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -95,
+     39,
+     4.35,
+     6.252447552447553
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "usa",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.72,
+     "text": "+7,2%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 110
+    }
+   ]
+  },
+  {
+   "text": "Eppure è stato un anno complicato, per via dei dazi. Secondo l'Agenzia ICE, il dazio medio sui prodotti italiani è passato dal due virgola tre per cento di fine 2024 all'undici per cento di fine 2025.",
+   "tts": "Eppure è stato un anno complicato, per via dei dazi. Secondo l'Agenzia Ice, il dazio medio sui prodotti italiani è passato dal due virgola tre per cento di fine duemilaventiquattro all'undici per cento di fine duemilaventicinque.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -90,
+     39,
+     4.4,
+     0.1
+    ],
+    [
+     0.1,
+     -74.0,
+     40.71,
+     9.5,
+     2.4
+    ],
+    [
+     2.5,
+     -74.0,
+     40.71,
+     9.85,
+     13.204895104895106
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "usa",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": 8.38,
+     "text": "DAZI 2024: 2,3%",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 66
+    },
+    {
+     "at": 12.2,
+     "text": "DAZI 2025: 11%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      320
+     ],
+     "size": 66
+    }
+   ],
+   "icons": [
+    {
+     "at": 3.1,
+     "emoji": "📦",
+     "lonlat": [
+      -74.3,
+      40.6
+     ],
+     "size": 80
+    }
+   ],
+   "sfx": [
+    [
+     12.2,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E allora come sono cresciute le vendite? Grazie a due settori: i farmaci, e le navi e gli aerei.",
+   "tts": "E allora come sono cresciute le vendite? Grazie a due settori: i farmaci, e le navi e gli aerei.",
+   "style": "photo",
+   "photo": "foto/newyork/05.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Rhododendrites / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "New York"
+  },
+  {
+   "text": "In tutto il 2025, i farmaci sono stati il motore del nostro export: secondo l'ICE, le vendite all'estero dell'industria farmaceutica sono salite del ventotto virgola cinque per cento.",
+   "tts": "In tutto il duemilaventicinque, i farmaci sono stati il motore del nostro export: secondo l'Ice, le vendite all'estero dell'industria farmaceutica sono salite del ventotto virgola cinque per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -74.0,
+     40.71,
+     9.0,
+     0.1
+    ],
+    [
+     0.1,
+     -74.0,
+     40.71,
+     10.5,
+     2.4
+    ],
+    [
+     2.5,
+     -74.0,
+     40.71,
+     10.85,
+     9.848251748251748
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "usa",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": 9.72,
+     "text": "FARMACI +28,5%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1498,
+      220
+     ],
+     "size": 76
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.03,
+     "emoji": "💊",
+     "lonlat": [
+      -74.2,
+      40.75
+     ],
+     "size": 90
+    }
+   ],
+   "sfx": [
+    [
+     9.72,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "I prodotti più tradizionali, come i macchinari e il cibo, sono invece calati.",
+   "tts": "I prodotti più tradizionali, come i macchinari e il cibo, sono invece calati.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -74.0,
+     40.7,
+     8.0,
+     0.1
+    ],
+    [
+     0.1,
+     -77.04,
+     38.9,
+     9.0,
+     2.4
+    ],
+    [
+     2.5,
+     -77.04,
+     38.9,
+     9.35,
+     3.554545454545455
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "usa",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.06,
+     "text": "WASHINGTON",
+     "lonlat": [
+      -77.036667,
+      38.895111
+     ],
+     "dy": -60,
+     "size": 46
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -77.036667,
+      38.895111
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -77.036667,
+      38.895111
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Una volta, nel 2021, gli Stati Uniti valevano il nove e mezzo per cento del nostro export. Oggi quasi l'undici.",
+   "tts": "Una volta, nel duemilaventuno, gli Stati Uniti valevano il nove e mezzo per cento del nostro export. Oggi quasi l'undici.",
+   "style": "photo",
+   "photo": "foto/newyork/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Christian David / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Ponte di Brooklyn, New York",
+   "labels": [
+    {
+     "at": 4.09,
+     "text": "2021: 9,5%",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 66
+    },
+    {
+     "at": 7.0,
+     "text": "2025: 10,8%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      320
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "E per gli italiani che partono, gli Stati Uniti sono la prima meta fuori dall'Europa: seimiladuecentocinquantotto espatri nel 2025, secondo la Fondazione Migrantes.",
+   "tts": "E per gli italiani che partono, gli Stati Uniti sono la prima meta fuori dall'Europa: seimiladuecentocinquantotto espatri nel duemilaventicinque, secondo la Fondazione Migrantes.",
+   "style": "photo",
+   "photo": "foto/newyork/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Percival Kestreltail / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "New York",
+   "labels": [
+    {
+     "at": 4.66,
+     "text": "6.258 ITALIANI NEL 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1409,
+      220
+     ],
+     "size": 58
+    }
+   ]
+  },
+  {
+   "text": "E la distanza dal primo posto si è accorciata: ormai mancano solo due miliardi e mezzo.",
+   "tts": "E la distanza dal primo posto si è accorciata: ormai mancano solo due miliardi e mezzo.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -77.04,
+     38.9,
+     9.35
+    ],
+    [
+     0.1,
+     -30,
+     45,
+     2.9,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -30,
+     45,
+     3.25,
+     5.413286713286713
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "usa",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "france",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.09,
+     "text": "-2,6 MILIARDI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1481,
+      220
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 1.39,
+     "emoji": "❓",
+     "lonlat": [
+      10.4,
+      51.2
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "E arriviamo al primo posto. Se hai detto Germania, hai indovinato.",
+   "tts": "E arriviamo al primo posto. Se hai detto Germania, hai indovinato.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -30,
+     45,
+     2.9,
+     0.1
+    ],
+    [
+     0.1,
+     10.4,
+     51.0,
+     5.5,
+     2.307692307692308
+    ],
+    [
+     2.407692307692308,
+     10.4,
+     51.0,
+     5.85,
+     2.807692307692308
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "usa",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "france",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 1",
+   "chapter_sub": "Germania",
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      13.383333,
+      52.516667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      13.383333,
+      52.516667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.87,
+     "boom",
+     -6
+    ]
+   ]
+  },
+  {
+   "text": "La Germania compra merci italiane per settantadue miliardi e duecento milioni di euro: più di un euro su nove di tutto il nostro export.",
+   "tts": "La Germania compra merci italiane per settantadue miliardi e duecento milioni di euro: più di un euro su nove di tutto il nostro export.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.4,
+     51.0,
+     5.85
+    ],
+    [
+     0.1,
+     10.4,
+     51.0,
+     6.0,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     10.4,
+     51.0,
+     6.35,
+     8.76993006993007
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.81,
+     "text": "72,2 MILIARDI €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1374,
+      220
+     ],
+     "size": 96
+    },
+    {
+     "at": 7.77,
+     "text": "11,2% DEL NOSTRO EXPORT",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1409,
+      340
+     ],
+     "size": 58
+    }
+   ],
+   "sfx": [
+    [
+     2.81,
+     "coin",
+     -6
+    ]
+   ]
+  },
+  {
+   "text": "Ma il primato si assottiglia. Nel 2021 la Germania valeva quasi il tredici per cento del nostro export; oggi l'undici.",
+   "tts": "Ma il primato si assottiglia. Nel duemilaventuno la Germania valeva quasi il tredici per cento del nostro export; oggi l'undici.",
+   "style": "photo",
+   "photo": "foto/berlino/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Porta di Brandeburgo, Berlino",
+   "labels": [
+    {
+     "at": 5.05,
+     "text": "2021: 13,0%",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 66
+    },
+    {
+     "at": 7.47,
+     "text": "2025: 11,2%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      320
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Nel 2025 le vendite sono cresciute solo del due virgola quattro per cento: meno che negli Stati Uniti.",
+   "tts": "Nel duemilaventicinque le vendite sono cresciute solo del due virgola quattro per cento: meno che negli Stati Uniti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.4,
+     51.0,
+     6.4,
+     0.1
+    ],
+    [
+     0.1,
+     13.38,
+     52.52,
+     9.6,
+     2.4
+    ],
+    [
+     2.5,
+     13.38,
+     52.52,
+     9.95,
+     5.652447552447553
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.69,
+     "text": "BERLINO",
+     "lonlat": [
+      13.383333,
+      52.516667
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 3.78,
+     "text": "+2,4%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      13.383333,
+      52.516667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      13.383333,
+      52.516667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Con la Germania c'è anche un legame di persone. Secondo la Fondazione Migrantes ci vivono quasi ottocentocinquantacinquemila italiani: la seconda comunità italiana del mondo, dopo l'Argentina.",
+   "tts": "Con la Germania c'è anche un legame di persone. Secondo la Fondazione Migrantes ci vivono quasi ottocentocinquantacinquemila italiani: la seconda comunità italiana del mondo, dopo l'Argentina.",
+   "style": "photo",
+   "photo": "foto/francoforte/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Christian Wolf (www.c-w-design.de) / Wikimedia Commons, CC BY-SA 3.0 de",
+   "tag": "Francoforte sul Meno",
+   "labels": [
+    {
+     "at": 5.45,
+     "text": "QUASI 855.000 ITALIANI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1414,
+      220
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "E nel 2025 la Germania è stata anche il primo Paese da cui gli italiani sono tornati a casa: novemiladuecentotré rimpatri.",
+   "tts": "E nel duemilaventicinque la Germania è stata anche il primo Paese da cui gli italiani sono tornati a casa: novemiladuecentotré rimpatri.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.4,
+     51.0,
+     6.0,
+     0.1
+    ],
+    [
+     0.1,
+     11.0,
+     47.5,
+     4.9,
+     2.4
+    ],
+    [
+     2.5,
+     11.0,
+     47.5,
+     5.25,
+     6.911188811188811
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "routes": [
+    {
+     "id": "rientro",
+     "at": 5.9,
+     "dur": 2.5,
+     "pts": [
+      [
+       13.383333,
+       52.516667
+      ],
+      [
+       11.6,
+       48.1
+      ],
+      [
+       11.3,
+       46.5
+      ],
+      [
+       12.482778,
+       41.893056
+      ]
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.93,
+     "text": "9.203 RIENTRI NEL 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1414,
+      220
+     ],
+     "size": 60
+    }
+   ],
+   "icons": [
+    {
+     "at": 6.54,
+     "emoji": "🏠",
+     "lonlat": [
+      12.5,
+      42.5
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "E da dove partono tutte queste merci? Più di un quarto da una sola regione: la Lombardia, con centosessantasette miliardi di euro.",
+   "tts": "E da dove partono tutte queste merci? Più di un quarto da una sola regione: la Lombardia, con centosessantasette miliardi di euro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.5,
+     5.8,
+     0.1
+    ],
+    [
+     0.1,
+     9.9,
+     45.6,
+     7.4,
+     2.4
+    ],
+    [
+     2.5,
+     9.9,
+     45.6,
+     7.75,
+     7.330769230769231
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "lombardia",
+     "color": "blue",
+     "at": 5.61,
+     "alpha": 0.85
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.61,
+     "text": "LOMBARDIA",
+     "lonlat": [
+      9.19,
+      45.466944
+     ],
+     "dy": -70,
+     "size": 50
+    },
+    {
+     "at": 6.67,
+     "text": "167 MILIARDI €",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1452,
+      220
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      9.19,
+      45.466944
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      9.19,
+      45.466944
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     6.67,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Seguono Emilia-Romagna, Veneto e Toscana, che nel 2025 è cresciuta più di tutte: più ventuno per cento.",
+   "tts": "Seguono Emilia-Romagna, Veneto e Toscana, che nel duemilaventicinque è cresciuta più di tutte: più ventuno per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.9,
+     45.6,
+     7.75
+    ],
+    [
+     0.1,
+     11.3,
+     44.3,
+     6.7,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     11.3,
+     44.3,
+     7.05,
+     5.832867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "emilia",
+     "color": "blue",
+     "at": 0.49,
+     "alpha": 0.8
+    },
+    {
+     "geom": "veneto",
+     "color": "blue",
+     "at": 1.46,
+     "alpha": 0.8
+    },
+    {
+     "geom": "toscana",
+     "color": "blue",
+     "at": 2.01,
+     "alpha": 0.8
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.49,
+     "text": "EMILIA-ROMAGNA",
+     "lonlat": [
+      11.0,
+      44.55
+     ],
+     "dy": 0,
+     "size": 40
+    },
+    {
+     "at": 1.46,
+     "text": "VENETO",
+     "lonlat": [
+      11.85,
+      45.65
+     ],
+     "dy": 0,
+     "size": 40
+    },
+    {
+     "at": 2.01,
+     "text": "TOSCANA",
+     "lonlat": [
+      11.1,
+      43.35
+     ],
+     "dy": 0,
+     "size": 40
+    },
+    {
+     "at": 6.04,
+     "text": "TOSCANA +21%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "Poi il Piemonte, con quasi sessantadue miliardi. Il Mezzogiorno, tutto insieme, vale circa il dieci per cento dell'export italiano.",
+   "tts": "Poi il Piemonte, con quasi sessantadue miliardi. Il Mezzogiorno, tutto insieme, vale circa il dieci per cento dell'export italiano.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.3,
+     44.3,
+     7.05
+    ],
+    [
+     0.1,
+     12.5,
+     41.8,
+     5.9,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     12.5,
+     41.8,
+     6.25,
+     6.672027972027971
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "piemonte",
+     "color": "blue",
+     "at": 0.43,
+     "alpha": 0.8
+    },
+    {
+     "geom": "sud",
+     "color": "orange",
+     "at": 3.16,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.43,
+     "text": "PIEMONTE",
+     "lonlat": [
+      7.9,
+      45.05
+     ],
+     "dy": 0,
+     "size": 40
+    },
+    {
+     "at": 5.72,
+     "text": "SUD: 10%",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "E queste sono solo le merci. Poi ci sono i servizi, a cominciare dal turismo: nel 2025 l'Italia ne ha venduti all'estero per centoquarantotto miliardi e seicento milioni, con la spinta del Giubileo.",
+   "tts": "E queste sono solo le merci. Poi ci sono i servizi, a cominciare dal turismo: nel duemilaventicinque l'Italia ne ha venduti all'estero per centoquarantotto miliardi e seicento milioni, con la spinta del Giubileo.",
+   "style": "photo",
+   "photo": "foto/roma/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Diliff / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Piazza San Pietro",
+   "labels": [
+    {
+     "at": 9.08,
+     "text": "SERVIZI: 148,6 MILIARDI €",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1371,
+      220
+     ],
+     "size": 58
+    }
+   ]
+  },
+  {
+   "text": "E numeri alla mano, i primi tre Paesi della classifica, Germania, Stati Uniti e Francia, da soli comprano quasi un terzo di tutto il made in Italy venduto all'estero.",
+   "tts": "E numeri alla mano, i primi tre Paesi della classifica, Germania, Stati Uniti e Francia, da soli comprano quasi un terzo di tutto il made in Italy venduto all'estero.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     41.8,
+     6.25
+    ],
+    [
+     0.1,
+     -30,
+     45,
+     2.9,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -30,
+     45,
+     3.25,
+     10.867832167832166
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "usa",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 8.21,
+     "text": "TOP 3: 32%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "E tu, quale prodotto italiano porteresti a un amico che vive all'estero? Scrivilo nei commenti. E se ti piace scoprire l'Italia e il mondo mappa per mappa, iscriviti al canale.",
+   "tts": "E tu, quale prodotto italiano porteresti a un amico che vive all'estero? Scrivilo nei commenti. E se ti piace scoprire l'Italia e il mondo mappa per mappa, iscriviti al canale.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/milano/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Steffen Schmitz / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Milano"
+    },
+    {
+     "photo": "foto/berlino/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0",
+     "tag": "Berlino"
+    },
+    {
+     "photo": "foto/newyork/06.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Jakub Hałun / Wikimedia Commons, CC BY 4.0",
+     "tag": "New York"
+    },
+    {
+     "photo": "foto/londra/06.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: The Cosmonaut / Wikimedia Commons, CC BY-SA 2.5 ca",
+     "tag": "Londra"
+    }
+   ]
+  },
+  {
+   "text": "Ci vediamo alla prossima classifica.",
+   "tts": "Ci vediamo alla prossima classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -30,
+     45,
+     3.25
+    ],
+    [
+     0.1,
+     12.4,
+     42.2,
+     5.6,
+     0.8391608391608392
+    ],
+    [
+     0.9391608391608391,
+     12.4,
+     42.2,
+     5.949999999999999,
+     1.7587412587412588
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "IL BEL PAESE",
+     "xy": [
+      960,
+      170
+     ],
+     "size": 92
+    },
+    {
+     "at": 0.8,
+     "text": "L'Italia e il mondo, mappa per mappa",
+     "xy": [
+      960,
+      270
+     ],
+     "size": 46,
+     "serif": true
+    }
+   ]
+  }
+ ]
+}

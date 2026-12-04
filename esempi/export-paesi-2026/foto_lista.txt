@@ -1,0 +1,24 @@
+genova|Port of Genoa container terminal
+laspezia|La Spezia container port
+trieste|Porto di Trieste
+shanghai|Shanghai Pudong skyline
+pechino|Forbidden City Beijing
+amsterdam|Amsterdam canal houses
+rotterdam|Port of Rotterdam containers
+bruxelles|Grand Place Brussels
+anversa|Antwerp port
+varsavia|Warsaw Old Town market square
+cracovia|Kraków Main Square
+londra|Tower Bridge London
+zurigo|Zurich old town Limmat
+lugano|Lugano lake
+madrid|Madrid Gran Via
+barcellona|Sagrada Familia Barcelona
+parigi|Eiffel Tower Paris
+lione|Lyon Fourvière
+newyork|Manhattan skyline
+berlino|Brandenburg Gate Berlin
+monacobav|Munich Marienplatz
+francoforte|Frankfurt skyline
+milano|Milano Duomo piazza
+roma|Piazza San Pietro

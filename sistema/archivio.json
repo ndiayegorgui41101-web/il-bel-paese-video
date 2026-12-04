@@ -4,19 +4,19 @@
   {
    "titolo": "I 10 Paesi Che Evadono Più Tasse in Europa.",
    "link": "https://www.youtube.com/watch?v=4QCNWgrjJjs",
-   "views": 124,
+   "views": 132,
    "durata": 694
   },
   {
    "titolo": "45.000 anni di storia italiana in 33 minuti",
    "link": "https://www.youtube.com/watch?v=FovF7EQlsJs",
-   "views": 2,
+   "views": 4,
    "durata": 1995
   },
   {
    "titolo": "20 città italiane che erano comandate dalla mafia",
    "link": "https://www.youtube.com/watch?v=nVUBeb9R8to",
-   "views": 61,
+   "views": 62,
    "durata": 1242
   },
   {
@@ -28,37 +28,37 @@
   {
    "titolo": "I 15 comuni più ricchi d’Italia (il primo è un paesino)",
    "link": "https://www.youtube.com/watch?v=3GYvrd51y4g",
-   "views": 209,
+   "views": 222,
    "durata": 688
   },
   {
    "titolo": "Le 15 Province Più Ricche D'Italia",
    "link": "https://www.youtube.com/watch?v=H4Yl7lhlIDI",
-   "views": 1100,
+   "views": 1200,
    "durata": 964
   },
   {
    "titolo": "I 10 Fiumi Più Lunghi d'Italia",
    "link": "https://www.youtube.com/watch?v=xM_-AijO37A",
-   "views": 140,
+   "views": 142,
    "durata": 647
   },
   {
    "titolo": "I 15 Paesi Che Amano di Più Visitare L'Italia",
    "link": "https://www.youtube.com/watch?v=ALE6ONJ9cUk",
-   "views": 161,
+   "views": 163,
    "durata": 991
   },
   {
    "titolo": "I 15 Paesi che Amano di Più il Cibo Italiano",
    "link": "https://www.youtube.com/watch?v=ixqj-FUQJUM",
-   "views": 238,
+   "views": 239,
    "durata": 1021
   },
   {
    "titolo": "La Sicilia nasconde qualcosa di cui nessuno parla",
    "link": "https://www.youtube.com/watch?v=H9wcufemOIg",
-   "views": 131,
+   "views": 136,
    "durata": 768
   },
   {
@@ -82,7 +82,7 @@
   {
    "titolo": "I 25 Paesi Più Belli al Mondo - Classifica Siti Unesco",
    "link": "https://www.youtube.com/watch?v=ZOR9yuukGqw",
-   "views": 285,
+   "views": 286,
    "durata": 2661
   },
   {
@@ -130,7 +130,7 @@
   {
    "titolo": "I 10 migliori Paesi dove vivere e lavorare",
    "link": "https://www.youtube.com/watch?v=iIv9Y1BzX34",
-   "views": 500,
+   "views": 502,
    "durata": 2331
   },
   {
@@ -226,7 +226,7 @@
   {
    "titolo": "Le 5 Migliori Regioni in cui Vivere Con la Pensione Minima",
    "link": "https://www.youtube.com/watch?v=A_3v1HsBlJM",
-   "views": 322,
+   "views": 325,
    "durata": 917
   },
   {
@@ -238,7 +238,7 @@
   {
    "titolo": "10 Castelli Medievali Italiani Ancora Abitati",
    "link": "https://www.youtube.com/watch?v=a3p-B1Us0LU",
-   "views": 315,
+   "views": 317,
    "durata": 1264
   },
   {
@@ -286,13 +286,13 @@
   {
    "titolo": "Vivere nel 1980 Era Davvero Meglio? Il Confronto con il 2026",
    "link": "https://www.youtube.com/watch?v=BEBmIcg0BjY",
-   "views": 268,
+   "views": 272,
    "durata": 810
   },
   {
    "titolo": "6 Città Con Gli Affitti Più Bassi d'Italia(Perché Nessuno Vuole Viverci)",
    "link": "https://www.youtube.com/watch?v=iS5GrcIpPwM",
-   "views": 8700,
+   "views": 8800,
    "durata": 805
   },
   {
@@ -468,6 +468,29 @@
     "Wikipedia it/en (voci sui singoli confini, 3/12/2026)",
     "Euronews, Al Jazeera, IBA (Gibilterra, 15/7/2026)"
    ]
+  },
+  {
+   "data": "2026-12-04",
+   "formato": "Classifica",
+   "argomento": "I 10 Paesi che comprano più merci italiane nel 2025 (export in euro, Rapporto ICE 2025-2026 su dati Istat): Cina, Paesi Bassi, Belgio, Polonia, Regno Unito, Svizzera, Spagna, Francia, Stati Uniti, Germania; con italiani emigrati per Paese (Migrantes) e export per regione",
+   "titolo": "I 10 Paesi che Comprano più Prodotti Italiani (Classifica 2026)",
+   "titoli_scartati": [
+    "Chi Compra Davvero il Made in Italy? I 10 Paesi che Spendono di Più",
+    "Dove Finiscono i Prodotti Italiani? La Classifica dei 10 Paesi"
+   ],
+   "leva": "classifica numerata con l'Italia al centro (come 'I 10 Paesi che Amano di Più l'Italia', 44.000 views)",
+   "esperimento": "intro con domanda allo spettatore ('secondo te chi è il primo: tedeschi, americani o francesi? Scrivilo nei commenti') e risposta al primo posto",
+   "durata": 624,
+   "durata_nota": "stima a 143 parole/min (1.478 parole): voce non ancora generata",
+   "stato": "copione, foto, storyboard, anteprime e miniature pronti; manca la voce (LUMENON_API_KEY assente nell'ambiente cloud il 4/12, quinto giorno)",
+   "fonti": [
+    "Agenzia ICE, Rapporto ICE 2025-2026, Appendice statistica, Tavole 3, 16, 21 (dati Istat e OMC 2025, luglio 2026)",
+    "Fondazione Migrantes, RIM 2026 Sintesi (novembre 2026)",
+    "Eurostat demo_pjan 1/1/2025"
+   ],
+   "titolo_pubblicato": null,
+   "pubblicato": null,
+   "views": null
   }
  ],
  "idee_usate": [
@@ -525,6 +548,16 @@
    "data": "2026-12-03",
    "link": "https://www.youtube.com/watch?v=3SQHCdM01rw",
    "nota": "Data World, I confini più estremi del mondo: 2,2 milioni, x14,1; e Glore, I confini più assurdi tra i paesi (481.000, x11,1): tre outlier sui confini nella stessa settimana"
+  },
+  {
+   "data": "2026-12-04",
+   "link": "https://www.ice.it/it/sites/default/files/inline-files/RCE_-_Sintesi_e_Appendice_Statistica.pdf",
+   "nota": "Rapporto ICE 2025-2026 (luglio 2026): Tavola 16, primi 15 Paesi di destinazione dell'export italiano 2025; angolo Italia-mondo in euro"
+  },
+  {
+   "data": "2026-12-04",
+   "link": "nostro canale",
+   "nota": "I 10 Paesi Che Amano Di Più l'Italia (44.000) e I 7 Paesi con Più Italiani al Mondo (164.000): classifiche di Paesi legate agli italiani, il nostro formato più forte"
   }
  ],
  "esperimenti": [
@@ -567,6 +600,14 @@
    "ipotesi": "i confini sono il tema più forte della nicchia questa settimana (3 outlier, fino a x43): con l'aggancio all'Italia (Vaticano, San Marino) il nostro pubblico 55+ clicca quanto sulle classifiche Europa",
    "misura": "views 7g vs mediana delle nostre classifiche; CTR",
    "esito": null
+  },
+  {
+   "data": "2026-12-04",
+   "video": "I 10 Paesi che Comprano più Prodotti Italiani (Classifica 2026)",
+   "variabile": "tipo di intro: domanda diretta allo spettatore con tre opzioni (tedeschi, americani, francesi) e invito a scrivere nei commenti, ripresa al primo posto ('se hai detto Germania, hai indovinato')",
+   "ipotesi": "la domanda iniziale fa scrivere più commenti e tiene lo spettatore fino al primo posto: più commenti e più durata media rispetto alle nostre classifiche",
+   "misura": "views 7g e numero di commenti vs mediana delle nostre classifiche",
+   "esito": null
   }
  ],
  "cosa_funziona": {
@@ -580,6 +621,10 @@
   {
    "data": "2026-12-02",
    "nota": "Terzo giorno senza LUMENON_API_KEY nell'ambiente cloud: tre video (30/11, 1/12, 2/12) pronti senza voce. Avvisato Khadim. Commenti di YouTube ancora bloccati dal controllo anti-bot (yt-dlp). Nessun esperimento arrivato a 7 giorni (il video IVA, pubblicato il 30/11, arriva a 7 giorni il 7/12)."
+  },
+  {
+   "data": "2026-12-04",
+   "nota": "Quinto giorno senza LUMENON_API_KEY: cinque video pronti senza voce (30/11, 1/12, 2/12, 3/12, 4/12). Avvisato Khadim con una notifica. Il video IVA (pubblicato il 30/11) ha 132 views al 4/12: arriva a 7 giorni il 7/12. Commenti YouTube ancora bloccati (anti-bot)."
   }
  ]
 }
