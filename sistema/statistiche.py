@@ -116,7 +116,7 @@ def main(path):
             if giorni >= g and k not in vv and m["views"] is not None:
                 vv[k] = m["views"]
     # pesi dei formati sul NOSTRO canale
-    pub = [v for v in A.get("video_pubblicati", []) if v.get("views", {}).get("7g") is not None]
+    pub = [v for v in A.get("video_pubblicati", []) if (v.get("views") or {}).get("7g") is not None]
     if pub:
         med_all = statistics.median(v["views"]["7g"] for v in pub) or 1
         pesi = {}

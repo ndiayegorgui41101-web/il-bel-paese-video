@@ -4,13 +4,13 @@
   {
    "titolo": "I 10 Paesi Che Evadono Più Tasse in Europa.",
    "link": "https://www.youtube.com/watch?v=4QCNWgrjJjs",
-   "views": 132,
+   "views": 137,
    "durata": 694
   },
   {
    "titolo": "45.000 anni di storia italiana in 33 minuti",
    "link": "https://www.youtube.com/watch?v=FovF7EQlsJs",
-   "views": 4,
+   "views": 5,
    "durata": 1995
   },
   {
@@ -28,13 +28,13 @@
   {
    "titolo": "I 15 comuni più ricchi d’Italia (il primo è un paesino)",
    "link": "https://www.youtube.com/watch?v=3GYvrd51y4g",
-   "views": 222,
+   "views": 230,
    "durata": 688
   },
   {
    "titolo": "Le 15 Province Più Ricche D'Italia",
    "link": "https://www.youtube.com/watch?v=H4Yl7lhlIDI",
-   "views": 1200,
+   "views": 1400,
    "durata": 964
   },
   {
@@ -52,13 +52,13 @@
   {
    "titolo": "I 15 Paesi che Amano di Più il Cibo Italiano",
    "link": "https://www.youtube.com/watch?v=ixqj-FUQJUM",
-   "views": 239,
+   "views": 238,
    "durata": 1021
   },
   {
    "titolo": "La Sicilia nasconde qualcosa di cui nessuno parla",
    "link": "https://www.youtube.com/watch?v=H9wcufemOIg",
-   "views": 136,
+   "views": 138,
    "durata": 768
   },
   {
@@ -82,7 +82,7 @@
   {
    "titolo": "I 25 Paesi Più Belli al Mondo - Classifica Siti Unesco",
    "link": "https://www.youtube.com/watch?v=ZOR9yuukGqw",
-   "views": 286,
+   "views": 291,
    "durata": 2661
   },
   {
@@ -118,7 +118,7 @@
   {
    "titolo": "Le 10 Destinazioni Più Economiche d’Europa - Classifica",
    "link": "https://www.youtube.com/watch?v=d_zfY_uVvb0",
-   "views": 357,
+   "views": 358,
    "durata": 988
   },
   {
@@ -130,7 +130,7 @@
   {
    "titolo": "I 10 migliori Paesi dove vivere e lavorare",
    "link": "https://www.youtube.com/watch?v=iIv9Y1BzX34",
-   "views": 502,
+   "views": 505,
    "durata": 2331
   },
   {
@@ -250,7 +250,7 @@
   {
    "titolo": "Luoghi Che Sembrano Usciti Da Un Film Horror in Italia",
    "link": "https://www.youtube.com/watch?v=gVrReBwXabk",
-   "views": 192,
+   "views": 193,
    "durata": 742
   },
   {
@@ -280,13 +280,13 @@
   {
    "titolo": "Dall'Ultima Alla Prima- Classifica completa",
    "link": "https://www.youtube.com/watch?v=I51TGIOdSJw",
-   "views": 8200,
+   "views": 8300,
    "durata": 1193
   },
   {
    "titolo": "Vivere nel 1980 Era Davvero Meglio? Il Confronto con il 2026",
    "link": "https://www.youtube.com/watch?v=BEBmIcg0BjY",
-   "views": 272,
+   "views": 273,
    "durata": 810
   },
   {
@@ -340,7 +340,7 @@
   {
    "titolo": "Dove Vivere in Italia? L'Analisi Definitiva su Costi, Stipendi e Qualità della Vita",
    "link": "https://www.youtube.com/watch?v=Zsot_msIrdM",
-   "views": 365,
+   "views": 366,
    "durata": 486
   }
  ],
@@ -491,6 +491,30 @@
    "titolo_pubblicato": null,
    "pubblicato": null,
    "views": null
+  },
+  {
+   "data": "2026-12-05",
+   "formato": "Classifica",
+   "argomento": "Le 10 regioni italiane con più siti Unesco del patrimonio mondiale (62 siti al 2026, con i teatri condominiali): Friuli-Venezia Giulia, Puglia, Piemonte, Lazio, Emilia-Romagna e Campania (pari merito), Sicilia, Toscana, Veneto, Lombardia; in chiusura Valle d'Aosta e Molise a zero",
+   "titolo": "Le 10 Regioni con Più Siti Unesco d'Italia (Classifica 2026)",
+   "titoli_scartati": [
+    "L'Italia ha 62 Siti Unesco: Ecco le Regioni che ne Hanno di Più",
+    "Due Regioni Italiane Non Hanno Nemmeno un Sito Unesco"
+   ],
+   "leva": "classifica numerata di regioni con parola chiave Unesco (come 'I 15 Paesi Più Belli D'europa - classifica Unesco', 74.000 views, il nostro secondo video)",
+   "esperimento": "quantità di foto: circa una scena su due è una foto vera (46 foto su 88 scene) invece di una ogni 3-5 scene",
+   "durata": 636,
+   "durata_nota": "stima a 143 parole/min (1.505 parole): voce non ancora generata",
+   "stato": "copione, foto, storyboard, anteprime e miniature pronti; manca la voce (LUMENON_API_KEY assente nell'ambiente cloud il 5/12, sesto giorno)",
+   "fonti": [
+    "Lista Unesco del patrimonio mondiale (whc.unesco.org) tramite Wikipedia it 'Patrimoni dell'umanità d'Italia', tabella per regione (consultata 5/12/2026)",
+    "AGI, 26/07/2026: con i teatri condominiali i siti italiani salgono a 62",
+    "Ministero degli Esteri, comunicato luglio 2026: l'Italia consolida il primato mondiale con 62 siti",
+    "greenMe, 02/08/2026 (siti per regione: controllo del podio)"
+   ],
+   "titolo_pubblicato": null,
+   "pubblicato": null,
+   "views": null
   }
  ],
  "idee_usate": [
@@ -558,6 +582,11 @@
    "data": "2026-12-04",
    "link": "nostro canale",
    "nota": "I 10 Paesi Che Amano Di Più l'Italia (44.000) e I 7 Paesi con Più Italiani al Mondo (164.000): classifiche di Paesi legate agli italiani, il nostro formato più forte"
+  },
+  {
+   "data": "2026-12-05",
+   "link": "nostro canale + https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2026/07/patrimonio-mondiale-unesco-con-liscrizione-dei-teatri-condominiali-litalia-consolida-il-primato-mondiale-con-62-siti-iscritti-tajani-italia-super-potenza-culturale/",
+   "nota": "I 15 Paesi Più Belli D'europa - classifica Unesco (74.000 views, secondo video del canale) + notizia dei teatri condominiali (luglio 2026, 62 siti): stesso tema portato sulle regioni italiane. Nessun outlier Unesco nella ricerca idee.py del 5/12."
   }
  ],
  "esperimenti": [
@@ -607,6 +636,14 @@
    "variabile": "tipo di intro: domanda diretta allo spettatore con tre opzioni (tedeschi, americani, francesi) e invito a scrivere nei commenti, ripresa al primo posto ('se hai detto Germania, hai indovinato')",
    "ipotesi": "la domanda iniziale fa scrivere più commenti e tiene lo spettatore fino al primo posto: più commenti e più durata media rispetto alle nostre classifiche",
    "misura": "views 7g e numero di commenti vs mediana delle nostre classifiche",
+   "esito": null
+  },
+  {
+   "data": "2026-12-05",
+   "video": "Le 10 Regioni con Più Siti Unesco d'Italia (Classifica 2026)",
+   "variabile": "quantità di foto: circa il 50% delle scene sono foto vere (46 su 88), di base una ogni 3-5 scene",
+   "ipotesi": "su un tema di bellezza (come i 'Paesi più belli Unesco', 74.000 views) più foto vere tengono lo spettatore: più durata media e più views a 7 giorni",
+   "misura": "views 7g e durata media vs mediana delle nostre classifiche",
    "esito": null
   }
  ],

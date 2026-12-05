@@ -197,6 +197,8 @@ def cairo_path(ctx, g, cam):
             xs = (c[:, 0] - mcx) * s + W / 2; ys = (c[:, 1] - mcy) * s + H / 2
             if xs.max() < -2000 or xs.min() > W + 2000 or ys.max() < -2000 or ys.min() > H + 2000:
                 continue
+            if np.ptp(xs) < 2.5 and np.ptp(ys) < 2.5:  # isolette più piccole di un pixel: solo rumore
+                continue
             ctx.move_to(xs[0], ys[0])
             for X, Y in zip(xs[1:], ys[1:]):
                 ctx.line_to(X, Y)
@@ -424,6 +426,7 @@ def draw_scene(sb, sc, t, cam):
         cairo_path(ctx, g, cam)
         ctx.set_source_rgba(c[0] / 255, c[1] / 255, c[2] / 255, a); ctx.fill_preserve()
         ctx.set_source_rgba(1, 1, 1, min(1, a * 1.6) if st != "vintage" else 0)
+        ctx.set_line_join(cairo.LINE_JOIN_ROUND)  # niente punte bianche sulle isolette (giunzioni a spigolo)
         ctx.set_line_width(ov.get("lw", 3)); ctx.stroke()
     # percorso
     for r in sc.get("routes", []):

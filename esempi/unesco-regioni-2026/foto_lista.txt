@@ -1,0 +1,59 @@
+teatri|Teatro della Fortuna Fano interno
+teatri2|Teatro delle Muse Ancona interno
+aquileia|Basilica di Aquileia
+palmanova|Palmanova aerial
+cividale|Tempietto longobardo Cividale
+dolomiti|Tre Cime di Lavaredo
+casteldelmonte|Castel del Monte Andria
+alberobello|Trulli Alberobello
+montesantangelo|Monte Sant'Angelo santuario San Michele
+torino|Palazzo Reale Torino
+venaria|Reggia di Venaria Reale
+langhe|Langhe vineyards
+ivrea|Ivrea Olivetti
+roma|Colosseo Roma
+villaadriana|Villa Adriana Canopo
+villadeste|Villa d'Este Tivoli fontane
+cerveteri|Necropoli della Banditaccia Cerveteri
+appia|Via Appia Antica
+ravenna|San Vitale Ravenna mosaici
+modena|Duomo di Modena
+bologna|Portici di Bologna
+ferrara|Castello Estense Ferrara
+napoli|Napoli centro storico
+pompei|Pompei scavi foro
+caserta|Reggia di Caserta
+amalfi|Amalfi costiera
+paestum|Paestum tempio
+agrigento|Tempio della Concordia Agrigento
+noto|Cattedrale di Noto
+siracusa|Ortigia Siracusa
+etna|Etna eruzione
+eolie|Stromboli isole Eolie
+palermo|Cappella Palatina Palermo
+firenze|Duomo di Firenze panorama
+pisa|Piazza dei Miracoli Pisa
+sangimignano|San Gimignano torri
+siena|Piazza del Campo Siena
+valdorcia|Val d'Orcia cipressi
+pienza|Pienza
+venezia|Canal Grande Venezia
+verona|Arena di Verona
+vicenza|Villa La Rotonda Vicenza
+padova|Cappella degli Scrovegni
+ortobotanico|Orto botanico di Padova
+prosecco|Colline del Prosecco Valdobbiadene
+valcamonica|Incisioni rupestri Val Camonica
+cenacolo|Santa Maria delle Grazie Milano
+crespi|Crespi d'Adda
+mantova|Mantova Palazzo Ducale lago
+sabbioneta|Sabbioneta
+bernina|Bernina Express Brusio viadotto
+bergamo|Mura venete Bergamo
+urbino|Urbino Palazzo Ducale
+teatri|Teatro dell'Aquila Fermo
+teatri2|Teatro Pergolesi Jesi
+teatri3|Teatro Ventidio Basso Ascoli Piceno
+torino2|Palazzo Reale di Torino facciata piazzetta
+roma2|Pantheon Roma piazza della Rotonda
+bernina|Kreisviadukt Brusio

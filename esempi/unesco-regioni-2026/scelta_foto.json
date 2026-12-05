@@ -1,0 +1,292 @@
+{
+ "aquileia": [
+  "aquileia",
+  "01",
+  "Basilica di Aquileia"
+ ],
+ "aquileia2": [
+  "aquileia",
+  "04",
+  "Basilica di Aquileia"
+ ],
+ "palmanova": [
+  "palmanova",
+  "01",
+  "Palmanova"
+ ],
+ "dolomiti": [
+  "dolomiti",
+  "03",
+  "Tre Cime di Lavaredo"
+ ],
+ "dolomiti2": [
+  "dolomiti",
+  "01",
+  "Dolomiti"
+ ],
+ "dolomiti3": [
+  "dolomiti",
+  "02",
+  "Dolomiti"
+ ],
+ "casteldelmonte": [
+  "casteldelmonte",
+  "03",
+  "Castel del Monte"
+ ],
+ "alberobello": [
+  "alberobello",
+  "06",
+  "Trulli di Alberobello"
+ ],
+ "alberobello2": [
+  "alberobello",
+  "01",
+  "Alberobello"
+ ],
+ "montesantangelo": [
+  "montesantangelo",
+  "01",
+  "Santuario di San Michele, Monte Sant'Angelo"
+ ],
+ "torino": [
+  "venaria",
+  "05",
+  "Reggia di Venaria"
+ ],
+ "venaria": [
+  "venaria",
+  "01",
+  "Reggia di Venaria"
+ ],
+ "langhe": [
+  "langhe",
+  "03",
+  "Langhe"
+ ],
+ "roma": [
+  "roma",
+  "04",
+  "Colosseo, Roma"
+ ],
+ "roma2": [
+  "roma2",
+  "01",
+  "Pantheon, Roma"
+ ],
+ "villaadriana": [
+  "villaadriana",
+  "05",
+  "Villa Adriana, Tivoli"
+ ],
+ "villadeste": [
+  "villadeste",
+  "02",
+  "Villa d'Este, Tivoli"
+ ],
+ "cerveteri": [
+  "cerveteri",
+  "01",
+  "Necropoli della Banditaccia, Cerveteri"
+ ],
+ "teatri": [
+  "teatri",
+  "01",
+  "Teatro dell'Aquila, Fermo"
+ ],
+ "teatri2": [
+  "teatri2",
+  "04",
+  "Teatro Pergolesi, Jesi"
+ ],
+ "ravenna": [
+  "ravenna",
+  "03",
+  "Mosaici di Ravenna"
+ ],
+ "bologna": [
+  "bologna",
+  "02",
+  "Portici di Bologna"
+ ],
+ "ferrara": [
+  "ferrara",
+  "05",
+  "Castello Estense, Ferrara"
+ ],
+ "napoli": [
+  "napoli",
+  "01",
+  "Napoli"
+ ],
+ "pompei": [
+  "pompei",
+  "01",
+  "Pompei"
+ ],
+ "caserta": [
+  "caserta",
+  "01",
+  "Reggia di Caserta"
+ ],
+ "caserta2": [
+  "caserta",
+  "04",
+  "Reggia di Caserta"
+ ],
+ "amalfi": [
+  "amalfi",
+  "01",
+  "Costiera Amalfitana"
+ ],
+ "amalfi2": [
+  "amalfi",
+  "05",
+  "Amalfi"
+ ],
+ "paestum": [
+  "paestum",
+  "01",
+  "Paestum"
+ ],
+ "agrigento": [
+  "agrigento",
+  "04",
+  "Valle dei Templi, Agrigento"
+ ],
+ "agrigento2": [
+  "agrigento",
+  "05",
+  "Valle dei Templi, Agrigento"
+ ],
+ "eolie": [
+  "eolie",
+  "02",
+  "Stromboli, Isole Eolie"
+ ],
+ "noto": [
+  "noto",
+  "05",
+  "Cattedrale di Noto"
+ ],
+ "siracusa": [
+  "siracusa",
+  "06",
+  "Ortigia, Siracusa"
+ ],
+ "etna": [
+  "etna",
+  "02",
+  "Etna"
+ ],
+ "palermo": [
+  "palermo",
+  "01",
+  "Cappella Palatina, Palermo"
+ ],
+ "firenze": [
+  "firenze",
+  "01",
+  "Firenze"
+ ],
+ "firenze2": [
+  "pisa",
+  "01",
+  "Piazza dei Miracoli, Pisa"
+ ],
+ "pisa": [
+  "pisa",
+  "02",
+  "Torre di Pisa"
+ ],
+ "pisa2": [
+  "pisa",
+  "03",
+  "Piazza dei Miracoli, Pisa"
+ ],
+ "sangimignano": [
+  "sangimignano",
+  "02",
+  "San Gimignano"
+ ],
+ "siena": [
+  "siena",
+  "05",
+  "Piazza del Campo, Siena"
+ ],
+ "pienza": [
+  "pienza",
+  "03",
+  "Pienza"
+ ],
+ "valdorcia": [
+  "valdorcia",
+  "06",
+  "Val d'Orcia"
+ ],
+ "venezia": [
+  "venezia",
+  "01",
+  "Canal Grande, Venezia"
+ ],
+ "venezia2": [
+  "venezia",
+  "05",
+  "Venezia"
+ ],
+ "verona": [
+  "verona",
+  "06",
+  "Arena di Verona"
+ ],
+ "padova2": [
+  "padova",
+  "01",
+  "Cappella degli Scrovegni, Padova"
+ ],
+ "vicenza": [
+  "vicenza",
+  "02",
+  "Villa La Rotonda, Vicenza"
+ ],
+ "ortobotanico": [
+  "ortobotanico",
+  "01",
+  "Orto botanico di Padova"
+ ],
+ "valcamonica": [
+  "valcamonica",
+  "01",
+  "Incisioni rupestri, Val Camonica"
+ ],
+ "cenacolo": [
+  "cenacolo",
+  "01",
+  "Santa Maria delle Grazie, Milano"
+ ],
+ "crespi": [
+  "crespi",
+  "02",
+  "Crespi d'Adda"
+ ],
+ "urbino": [
+  "urbino",
+  "05",
+  "Urbino"
+ ],
+ "sabbioneta": [
+  "sabbioneta",
+  "01",
+  "Sabbioneta"
+ ],
+ "bergamo": [
+  "bergamo",
+  "05",
+  "Mura venete, Bergamo"
+ ],
+ "bernina": [
+  "bernina",
+  "03",
+  "Viadotto di Brusio, Ferrovia del Bernina"
+ ]
+}
