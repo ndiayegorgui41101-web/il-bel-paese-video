@@ -4,7 +4,7 @@
   {
    "titolo": "I 10 Paesi Che Evadono Più Tasse in Europa.",
    "link": "https://www.youtube.com/watch?v=4QCNWgrjJjs",
-   "views": 137,
+   "views": 140,
    "durata": 694
   },
   {
@@ -22,13 +22,13 @@
   {
    "titolo": "Dalla più povera alla più ricca: l’Italia del boom economico",
    "link": "https://www.youtube.com/watch?v=4v97KErx_nM",
-   "views": 35,
+   "views": 37,
    "durata": 718
   },
   {
    "titolo": "I 15 comuni più ricchi d’Italia (il primo è un paesino)",
    "link": "https://www.youtube.com/watch?v=3GYvrd51y4g",
-   "views": 230,
+   "views": 236,
    "durata": 688
   },
   {
@@ -40,13 +40,13 @@
   {
    "titolo": "I 10 Fiumi Più Lunghi d'Italia",
    "link": "https://www.youtube.com/watch?v=xM_-AijO37A",
-   "views": 142,
+   "views": 144,
    "durata": 647
   },
   {
    "titolo": "I 15 Paesi Che Amano di Più Visitare L'Italia",
    "link": "https://www.youtube.com/watch?v=ALE6ONJ9cUk",
-   "views": 163,
+   "views": 164,
    "durata": 991
   },
   {
@@ -58,7 +58,7 @@
   {
    "titolo": "La Sicilia nasconde qualcosa di cui nessuno parla",
    "link": "https://www.youtube.com/watch?v=H9wcufemOIg",
-   "views": 138,
+   "views": 143,
    "durata": 768
   },
   {
@@ -76,13 +76,13 @@
   {
    "titolo": "30 Fatti Incredibili Che Rendono L'Italia Straordinaria 🇮🇹",
    "link": "https://www.youtube.com/watch?v=-dqrwRrD46A",
-   "views": 470,
+   "views": 471,
    "durata": 1059
   },
   {
    "titolo": "I 25 Paesi Più Belli al Mondo - Classifica Siti Unesco",
    "link": "https://www.youtube.com/watch?v=ZOR9yuukGqw",
-   "views": 291,
+   "views": 295,
    "durata": 2661
   },
   {
@@ -130,7 +130,7 @@
   {
    "titolo": "I 10 migliori Paesi dove vivere e lavorare",
    "link": "https://www.youtube.com/watch?v=iIv9Y1BzX34",
-   "views": 505,
+   "views": 506,
    "durata": 2331
   },
   {
@@ -232,13 +232,13 @@
   {
    "titolo": "Le 5 Regioni Con la Migliore Cucina in Italia (Classifica Ufficiale)",
    "link": "https://www.youtube.com/watch?v=12F9jv6nM6w",
-   "views": 2900,
+   "views": 3000,
    "durata": 419
   },
   {
    "titolo": "10 Castelli Medievali Italiani Ancora Abitati",
    "link": "https://www.youtube.com/watch?v=a3p-B1Us0LU",
-   "views": 317,
+   "views": 320,
    "durata": 1264
   },
   {
@@ -515,6 +515,31 @@
    "titolo_pubblicato": null,
    "pubblicato": null,
    "views": null
+  },
+  {
+   "data": "2026-12-06",
+   "formato": "Classifica",
+   "argomento": "I 10 Paesi dell'Unione europea con lo stipendio medio lordo più alto (Eurostat nama_10_fte, 2025): Lussemburgo, Danimarca, Irlanda, Belgio, Austria, Germania, Finlandia, Svezia, Francia, Slovenia; in chiusura l'Italia tredicesima (decima dal 2000 al 2022), superata da Slovenia (2023), Spagna e Malta (2024)",
+   "titolo": "Stipendi in Europa: l'Italia è Uscita dalla Top 10",
+   "titoli_scartati": [
+    "I 10 Paesi d'Europa Dove si Guadagna di Più (Classifica 2026)",
+    "Gli Stipendi più Alti d'Europa: Tre Paesi Hanno Superato l'Italia"
+   ],
+   "leva": "dramma misurato sull'Italia in forma di affermazione (uscita dalla top 10, dato Eurostat), tema ricchezza come i nostri video più visti (69.000 e 60.000 views)",
+   "esperimento": "leva del titolo: affermazione con dramma misurato sull'Italia invece di 'Le 10 ... (Classifica 2026)'",
+   "durata": 633,
+   "durata_nota": "stima a 143 parole/min (1.499 parole): voce non ancora generata",
+   "stato": "copione, foto, storyboard, anteprime e miniatura-mappa pronti; manca la voce (LUMENON_API_KEY assente nell'ambiente cloud il 6/12, settimo giorno)",
+   "fonti": [
+    "Eurostat nama_10_fte, aggiornamento 6/11/2026",
+    "Eurostat earn_mw_cur, luglio 2026",
+    "Eurostat prc_ppp_ind 2024 (consumi delle famiglie)",
+    "Eurostat demo_pjan 1/1/2025",
+    "Fondazione Migrantes RIM 2026",
+    "Wikipedia it: Disastro di Marcinelle, Finlandia"
+   ],
+   "views": null,
+   "pubblicato": null
   }
  ],
  "idee_usate": [
@@ -587,6 +612,21 @@
    "data": "2026-12-05",
    "link": "nostro canale + https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2026/07/patrimonio-mondiale-unesco-con-liscrizione-dei-teatri-condominiali-litalia-consolida-il-primato-mondiale-con-62-siti-iscritti-tajani-italia-super-potenza-culturale/",
    "nota": "I 15 Paesi Più Belli D'europa - classifica Unesco (74.000 views, secondo video del canale) + notizia dei teatri condominiali (luglio 2026, 62 siti): stesso tema portato sulle regioni italiane. Nessun outlier Unesco nella ricerca idee.py del 5/12."
+  },
+  {
+   "data": "2026-12-06",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_fte/default/table",
+   "nota": "dati Eurostat appena aggiornati (6/11/2026): stipendio medio lordo a tempo pieno 2025 per Paese; l'Italia passa dal 10° al 13° posto tra il 2022 e il 2024"
+  },
+  {
+   "data": "2026-12-06",
+   "link": "https://www.youtube.com/watch?v=4_YJA7lC7ZM",
+   "nota": "Amazing Europe, La VERA mappa della ricchezza in Europa: 641.000 views, x45,8 la mediana del canale"
+  },
+  {
+   "data": "2026-12-06",
+   "link": "nostro canale",
+   "nota": "Classifica Dei Paesi Europei - Dalla Più Povera Alla Più Ricca (69.000) e I 10 Paesi Più Ricchi d'Europa (60.000): tema ricchezza in Europa"
   }
  ],
  "esperimenti": [
@@ -645,6 +685,14 @@
    "ipotesi": "su un tema di bellezza (come i 'Paesi più belli Unesco', 74.000 views) più foto vere tengono lo spettatore: più durata media e più views a 7 giorni",
    "misura": "views 7g e durata media vs mediana delle nostre classifiche",
    "esito": null
+  },
+  {
+   "data": "2026-12-06",
+   "video": "Stipendi in Europa: l'Italia è Uscita dalla Top 10",
+   "variabile": "leva del titolo: affermazione con dramma misurato sull'Italia (dato verificabile) invece della formula 'Le 10 ... (Classifica 2026)'",
+   "ipotesi": "sul tema ricchezza, un titolo che dice cosa è successo all'Italia porta più clic (CTR) e più views a 7 giorni della classifica neutra",
+   "misura": "views 7g vs mediana delle nostre classifiche",
+   "esito": null
   }
  ],
  "cosa_funziona": {
@@ -662,6 +710,10 @@
   {
    "data": "2026-12-04",
    "nota": "Quinto giorno senza LUMENON_API_KEY: cinque video pronti senza voce (30/11, 1/12, 2/12, 3/12, 4/12). Avvisato Khadim con una notifica. Il video IVA (pubblicato il 30/11) ha 132 views al 4/12: arriva a 7 giorni il 7/12. Commenti YouTube ancora bloccati (anti-bot)."
+  },
+  {
+   "data": "2026-12-06",
+   "nota": "Settimo giorno senza LUMENON_API_KEY: sette video pronti senza voce (30/11-6/12). Video IVA a 140 views a 6 giorni (esito a 7 giorni domani). Commenti YouTube di nuovo bloccati dal controllo anti-bot (il 5/12 funzionavano)."
   }
  ]
 }

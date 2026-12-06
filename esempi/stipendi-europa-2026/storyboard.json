@@ -1,0 +1,5797 @@
+{
+ "format": "16:9",
+ "crf": 21,
+ "maxrate": "4500k",
+ "gap": 0.05,
+ "tail": 1.2,
+ "crossfade": 0.4,
+ "fonti": "Eurostat nama_10_fte, earn_mw_cur, prc_ppp_ind, demo_pjan; Fondazione Migrantes RIM 2026; Wikipedia",
+ "geoms": {
+  "v_finland": {
+   "country": "Finland"
+  },
+  "v_luxembourg": {
+   "country": "Luxembourg"
+  },
+  "v_france": {
+   "country": "France"
+  },
+  "v_ireland": {
+   "country": "Ireland"
+  },
+  "france": {
+   "country": "France"
+  },
+  "luxembourg": {
+   "country": "Luxembourg"
+  },
+  "lithuania": {
+   "country": "Lithuania"
+  },
+  "v_slovenia": {
+   "country": "Slovenia"
+  },
+  "italy": {
+   "country": "Italy"
+  },
+  "denmark": {
+   "country": "Denmark"
+  },
+  "v_netherlands": {
+   "country": "Netherlands"
+  },
+  "ireland": {
+   "country": "Ireland"
+  },
+  "slovenia": {
+   "country": "Slovenia"
+  },
+  "v_germany": {
+   "country": "Germany"
+  },
+  "v_sweden": {
+   "country": "Sweden"
+  },
+  "germany": {
+   "country": "Germany"
+  },
+  "v_croatia": {
+   "country": "Croatia"
+  },
+  "v_austria": {
+   "country": "Austria"
+  },
+  "spain": {
+   "country": "Spain"
+  },
+  "finland": {
+   "country": "Finland"
+  },
+  "sweden": {
+   "country": "Sweden"
+  },
+  "v_belgium": {
+   "country": "Belgium"
+  },
+  "v_denmark": {
+   "country": "Denmark"
+  },
+  "v_uk": {
+   "country": "United Kingdom"
+  },
+  "belgium": {
+   "country": "Belgium"
+  },
+  "netherlands": {
+   "country": "Netherlands"
+  },
+  "v_spain": {
+   "country": "Spain"
+  },
+  "malta": {
+   "country": "Malta"
+  },
+  "v_italy": {
+   "country": "Italy"
+  },
+  "austria": {
+   "country": "Austria"
+  },
+  "v_switzerland": {
+   "country": "Switzerland"
+  },
+  "greece": {
+   "country": "Greece"
+  }
+ },
+ "scenes": [
+  {
+   "text": "Fino al 2022 l'Italia era tra i dieci Paesi dell'Unione europea con gli stipendi più alti. Oggi non lo è più.",
+   "tts": "Fino al duemilaventidue l'Italia era tra i dieci Paesi dell'Unione europea con gli stipendi più alti. Oggi non lo è più.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     20,
+     30,
+     2.4,
+     0.1
+    ],
+    [
+     0.1,
+     12,
+     50,
+     4.0,
+     2.4
+    ],
+    [
+     2.5,
+     12,
+     50,
+     4.35,
+     6.911188811188811
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.8,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.16,
+     "text": "TOP 10",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1560,
+      220
+     ],
+     "size": 110
+    },
+    {
+     "at": 7.49,
+     "text": "OGGI?",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1560,
+      350
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 6.09,
+     "emoji": "💶",
+     "lonlat": [
+      12.5,
+      42.6
+     ],
+     "size": 90
+    }
+   ],
+   "sfx": [
+    [
+     0.05,
+     "riser",
+     -8
+    ],
+    [
+     7.49,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Nel frattempo tre Paesi ci hanno superato. E uno di questi, nel 2000, pagava stipendi pari a meno di due terzi dei nostri.",
+   "tts": "Nel frattempo tre Paesi ci hanno superato. E uno di questi, nel duemila, pagava stipendi pari a meno di due terzi dei nostri.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/lubiana/03.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: JIP / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Lubiana, Slovenia"
+    },
+    {
+     "photo": "foto/madrid/04.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: ajay_suresh / Wikimedia Commons, CC BY 2.0",
+     "tag": "Madrid, Spagna"
+    },
+    {
+     "photo": "foto/valletta/05.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: TerryDOtt / Wikimedia Commons, CC BY 4.0",
+     "tag": "Malta"
+    },
+    {
+     "photo": "foto/roma/04.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons, CC0",
+     "tag": "Roma"
+    }
+   ]
+  },
+  {
+   "text": "Oggi vediamo i dieci Paesi d'Europa dove si guadagna di più, dal decimo al primo, con i dati Eurostat pubblicati a novembre 2026.",
+   "tts": "Oggi vediamo i dieci Paesi d'Europa dove si guadagna di più, dal decimo al primo, con i dati Eurostat pubblicati a novembre duemilaventisei.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12,
+     50,
+     4.35
+    ],
+    [
+     0.1,
+     12,
+     50,
+     4.1,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     12,
+     50,
+     4.449999999999999,
+     8.35034965034965
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.03,
+     "text": "TOP 10 STIPENDI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1404,
+      220
+     ],
+     "size": 90
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.8,
+     "emoji": "📍",
+     "lonlat": [
+      14.5083,
+      46.0555
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.02,
+     "emoji": "📍",
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.24,
+     "emoji": "📍",
+     "lonlat": [
+      18.068611,
+      59.329444
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.46,
+     "emoji": "📍",
+     "lonlat": [
+      24.9375,
+      60.170833
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.68,
+     "emoji": "📍",
+     "lonlat": [
+      13.383333,
+      52.516667
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.9,
+     "emoji": "📍",
+     "lonlat": [
+      16.3725,
+      48.208333
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.12,
+     "emoji": "📍",
+     "lonlat": [
+      4.352425,
+      50.846686
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.34,
+     "emoji": "📍",
+     "lonlat": [
+      -6.260278,
+      53.349722
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.56,
+     "emoji": "📍",
+     "lonlat": [
+      12.568333,
+      55.676111
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.78,
+     "emoji": "📍",
+     "lonlat": [
+      6.13,
+      49.611389
+     ],
+     "size": 54
+    }
+   ],
+   "sfx": [
+    [
+     1.03,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Parliamo dello stipendio medio lordo di un anno, per un lavoratore a tempo pieno, nel 2025. In classifica ci sono i Paesi dell'Unione che comunicano questo dato: mancano solo i Paesi Bassi.",
+   "tts": "Parliamo dello stipendio medio lordo di un anno, per un lavoratore a tempo pieno, nel duemilaventicinque. In classifica ci sono i Paesi dell'Unione che comunicano questo dato: mancano solo i Paesi Bassi.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12,
+     50,
+     4.449999999999999
+    ],
+    [
+     0.1,
+     8,
+     50,
+     4.6,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     8,
+     50,
+     4.949999999999999,
+     12.126573426573426
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "netherlands",
+     "color": "tan",
+     "at": 12.63,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.05,
+     "text": "STIPENDIO LORDO 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1414,
+      220
+     ],
+     "size": 66
+    },
+    {
+     "at": 12.63,
+     "text": "PAESI BASSI: N.D.",
+     "lonlat": [
+      5.3,
+      52.2
+     ],
+     "dy": -50,
+     "size": 40,
+     "tag": true,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "text": "E alla fine vediamo dove si trova il nostro Paese, e chi ci ha superato.",
+   "tts": "E alla fine vediamo dove si trova il nostro Paese, e chi ci ha superato.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12,
+     48,
+     4.4,
+     0.1
+    ],
+    [
+     0.1,
+     12.5,
+     42.6,
+     5.6,
+     2.4
+    ],
+    [
+     2.5,
+     12.5,
+     42.6,
+     5.949999999999999,
+     4.393706293706293
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "icons": [
+    {
+     "at": 3.23,
+     "emoji": "❓",
+     "lonlat": [
+      12.5,
+      42.6
+     ],
+     "size": 110
+    }
+   ]
+  },
+  {
+   "text": "Decimo posto, e siamo appena oltre il confine di Trieste: la Slovenia, con 37.586 euro lordi all'anno.",
+   "tts": "Decimo posto, e siamo appena oltre il confine di Trieste: la Slovenia, con trentasettemilacinquecentottantasei euro lordi all'anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12,
+     48,
+     4.6,
+     0.1
+    ],
+    [
+     0.1,
+     14.8,
+     46.1,
+     7.6,
+     2.4
+    ],
+    [
+     2.5,
+     14.8,
+     46.1,
+     7.949999999999999,
+     5.232867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "slovenia",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 10",
+   "chapter_sub": "Slovenia",
+   "labels": [
+    {
+     "at": 4.08,
+     "text": "37.586 € L'ANNO",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      14.5083,
+      46.0555
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      14.5083,
+      46.0555
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.08,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Se dividiamo per dodici mesi, fanno più di tremila euro lordi al mese.",
+   "tts": "Se dividiamo per dodici mesi, fanno più di tremila euro lordi al mese.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.8,
+     46.1,
+     7.949999999999999
+    ],
+    [
+     0.1,
+     14.9,
+     46.1,
+     7.9,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     14.9,
+     46.1,
+     8.25,
+     4.154545454545454
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "slovenia",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.35,
+     "text": "≈ 3.130 € AL MESE",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1401,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 5.06,
+     "emoji": "💶",
+     "lonlat": [
+      14.6,
+      46.3
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Ed è un Paese piccolo: secondo Eurostat, all'inizio del 2025 la Slovenia aveva poco più di due milioni di abitanti.",
+   "tts": "Ed è un Paese piccolo: secondo Eurostat, all'inizio del duemilaventicinque la Slovenia aveva poco più di due milioni di abitanti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.9,
+     46.1,
+     7.9,
+     0.1
+    ],
+    [
+     0.1,
+     14.9,
+     46.1,
+     8.2,
+     2.4
+    ],
+    [
+     2.5,
+     14.9,
+     46.1,
+     8.549999999999999,
+     6.491608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "slovenia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.83,
+     "text": "≈ 2,1 MILIONI DI ABITANTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1388,
+      220
+     ],
+     "size": 56
+    }
+   ],
+   "icons": [
+    {
+     "at": 7.81,
+     "emoji": "👥",
+     "lonlat": [
+      15.3,
+      46.4
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Una volta la Slovenia era molto indietro: nel 2000 lo stipendio medio era di 12.936 euro.",
+   "tts": "Una volta la Slovenia era molto indietro: nel duemila lo stipendio medio era di dodicimilanovecentotrentasei euro.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_slovenia",
+    "v_italy",
+    "v_austria",
+    "v_croatia"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2000",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     14.16,
+     45.9,
+     6.6,
+     0.6
+    ],
+    [
+     0.6,
+     14.2,
+     45.9,
+     7.0,
+     6.113286713286714
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.77,
+     "text": "SLOVENIA",
+     "lonlat": [
+      14.8,
+      46.15
+     ],
+     "dy": 0,
+     "size": 60,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 4.71,
+     "text": "2000: 12.936 €",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Meno di due terzi di quello italiano, che allora era di 21.056 euro.",
+   "tts": "Meno di due terzi di quello italiano, che allora era di ventunomilacinquantasei euro.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_slovenia",
+    "v_italy",
+    "v_austria",
+    "v_croatia"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2000",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     13.239371337339584,
+     45.0,
+     6.0,
+     0.6
+    ],
+    [
+     0.6,
+     13.3,
+     45.0,
+     6.4,
+     4.854545454545455
+    ]
+   ],
+   "labels": [
+    {
+     "at": 1.8,
+     "text": "ITALIA",
+     "lonlat": [
+      12.3,
+      44.3
+     ],
+     "dy": 0,
+     "size": 60,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 3.59,
+     "text": "ITALIA 2000: 21.056 €",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1406,
+      350
+     ],
+     "size": 64
+    }
+   ]
+  },
+  {
+   "text": "Da allora la corsa non si è più fermata. Negli ultimi dieci anni lo stipendio sloveno è cresciuto del 70 per cento: nessun altro Paese dei primi dieci ha corso così tanto.",
+   "tts": "Da allora la corsa non si è più fermata. Negli ultimi dieci anni lo stipendio sloveno è cresciuto del settanta per cento: nessun altro Paese dei primi dieci ha corso così tanto.",
+   "style": "photo",
+   "photo": "foto/lubiana/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Mihael Grmek / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Lubiana",
+   "labels": [
+    {
+     "at": 7.74,
+     "text": "+70% IN 10 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 76
+    }
+   ],
+   "sfx": [
+    [
+     7.74,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "In Slovenia c'è anche un salario minimo fissato per legge: secondo Eurostat, a luglio 2026 era di 1.482 euro al mese.",
+   "tts": "In Slovenia c'è anche un salario minimo fissato per legge: secondo Eurostat, a luglio duemilaventisei era di millequattrocentottantadue euro al mese.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.6,
+     46.1,
+     8.0,
+     0.1
+    ],
+    [
+     0.1,
+     14.5083,
+     46.0555,
+     11.0,
+     2.4
+    ],
+    [
+     2.5,
+     14.5083,
+     46.0555,
+     11.35,
+     6.911188811188811
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "LUBIANA",
+     "lonlat": [
+      14.5083,
+      46.0555
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 6.45,
+     "text": "SALARIO MINIMO 1.482 €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1414,
+      220
+     ],
+     "size": 60
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      14.5083,
+      46.0555
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      14.5083,
+      46.0555
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "E Lubiana, la capitale, è a circa settantacinque chilometri da Trieste, in linea d'aria.",
+   "tts": "E Lubiana, la capitale, è a circa settantacinque chilometri da Trieste, in linea d'aria.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.5,
+     46.05,
+     10.0,
+     0.1
+    ],
+    [
+     0.1,
+     14.15,
+     45.85,
+     8.6,
+     2.4
+    ],
+    [
+     2.5,
+     14.15,
+     45.85,
+     8.95,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "slovenia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.4
+    }
+   ],
+   "routes": [
+    {
+     "id": "ts",
+     "at": 5.01,
+     "dur": 2.5,
+     "pts": [
+      [
+       13.770278,
+       45.650278
+      ],
+      [
+       14.5083,
+       46.0555
+      ]
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.21,
+     "text": "TRIESTE",
+     "lonlat": [
+      13.770278,
+      45.650278
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 2.27,
+     "text": "≈ 75 KM",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 90
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      13.770278,
+      45.650278
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      13.770278,
+      45.650278
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Spostandoci a ovest, nono posto: la Francia, con 44.734 euro lordi all'anno.",
+   "tts": "Spostandoci a ovest, nono posto: la Francia, con quarantaquattromilasettecentotrentaquattro euro lordi all'anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10,
+     46,
+     4.6,
+     0.1
+    ],
+    [
+     0.1,
+     2.5,
+     46.6,
+     5.6,
+     2.4
+    ],
+    [
+     2.5,
+     2.5,
+     46.6,
+     5.949999999999999,
+     3.134965034965035
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "slovenia",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.35
+    },
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 9",
+   "chapter_sub": "Francia",
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "44.734 € L'ANNO",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.2,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Circa 3.700 euro lordi al mese. Ed è sopra la media dell'Unione, che nel 2025 era di 41.464 euro.",
+   "tts": "Circa tremilasettecento euro lordi al mese. Ed è sopra la media dell'Unione, che nel duemilaventicinque era di quarantunomilaquattrocentosessantaquattro euro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.5,
+     46.6,
+     5.949999999999999
+    ],
+    [
+     0.1,
+     2.3,
+     46.8,
+     5.9,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     2.3,
+     46.8,
+     6.25,
+     6.672027972027971
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "≈ 3.730 € AL MESE",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1423,
+      220
+     ],
+     "size": 76
+    },
+    {
+     "at": 5.6,
+     "text": "MEDIA UE: 41.464 €",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1469,
+      330
+     ],
+     "size": 64
+    }
+   ]
+  },
+  {
+   "text": "Ma nel 2025 lo stipendio francese è cresciuto solo dell'1,8 per cento: il passo più lento tra i primi dieci.",
+   "tts": "Ma nel duemilaventicinque lo stipendio francese è cresciuto solo dell'uno virgola otto per cento: il passo più lento tra i primi dieci.",
+   "style": "photo",
+   "photo": "foto/parigi/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Getfunky Paris / Wikimedia Commons, CC BY 2.0",
+   "tag": "Parigi",
+   "labels": [
+    {
+     "at": 4.79,
+     "text": "+1,8% NEL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "La Francia ha un salario minimo, lo Smic: a luglio 2026 valeva 1.867 euro al mese.",
+   "tts": "La Francia ha un salario minimo, lo Smic: a luglio duemilaventisei valeva milleottocentosessantasette euro al mese.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.4,
+     47.5,
+     6.6,
+     0.1
+    ],
+    [
+     0.1,
+     2.3522,
+     48.8567,
+     10.6,
+     2.4
+    ],
+    [
+     2.5,
+     2.3522,
+     48.8567,
+     10.95,
+     4.813286713286713
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "PARIGI",
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 4.32,
+     "text": "SALARIO MINIMO 1.867 €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1414,
+      220
+     ],
+     "size": 60
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "E rispetto all'Italia la distanza è cresciuta. Nel 2000 un lavoratore francese guadagnava quasi quattromila euro all'anno più di uno italiano.",
+   "tts": "E rispetto all'Italia la distanza è cresciuta. Nel duemila un lavoratore francese guadagnava quasi quattromila euro all'anno più di uno italiano.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_france",
+    "v_italy",
+    "v_switzerland",
+    "v_spain"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2000",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     6.36071190987262,
+     45.5,
+     4.8,
+     0.6
+    ],
+    [
+     0.6,
+     6.5,
+     45.5,
+     5.2,
+     8.211188811188812
+    ]
+   ],
+   "labels": [
+    {
+     "at": 4.44,
+     "text": "FRANCIA",
+     "lonlat": [
+      2.4,
+      46.8
+     ],
+     "dy": 0,
+     "size": 56,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 8.26,
+     "text": "ITALIA",
+     "lonlat": [
+      12.3,
+      43.6
+     ],
+     "dy": 0,
+     "size": 56,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 6.02,
+     "text": "+3.948 €",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "Oggi la differenza è più del doppio: oltre diecimilacinquecento euro.",
+   "tts": "Oggi la differenza è più del doppio: oltre diecimilacinquecento euro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     6.5,
+     45.5,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     6.5,
+     45.5,
+     5.3,
+     2.097902097902098
+    ],
+    [
+     2.197902097902098,
+     6.5,
+     45.5,
+     5.6499999999999995,
+     2.597902097902098
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.61,
+     "text": "OGGI: +10.521 €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1454,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "sfx": [
+    [
+     2.61,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Saliamo verso il Nord Europa. Ottavo posto: la Svezia, con 49.622 euro lordi all'anno.",
+   "tts": "Saliamo verso il Nord Europa. Ottavo posto: la Svezia, con quarantanovemilaseicentoventidue euro lordi all'anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     6,
+     50,
+     4.2,
+     0.1
+    ],
+    [
+     0.1,
+     16.0,
+     61.5,
+     4.9,
+     2.4
+    ],
+    [
+     2.5,
+     16.0,
+     61.5,
+     5.25,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "france",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "slovenia",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "sweden",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 8",
+   "chapter_sub": "Svezia",
+   "labels": [
+    {
+     "at": 3.09,
+     "text": "49.622 € L'ANNO",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      18.068611,
+      59.329444
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      18.068611,
+      59.329444
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.09,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Fanno più di quattromila euro lordi al mese. E nel 2025 sono saliti del 7 per cento, come in Slovenia.",
+   "tts": "Fanno più di quattromila euro lordi al mese. E nel duemilaventicinque sono saliti del sette per cento, come in Slovenia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.0,
+     61.5,
+     5.25
+    ],
+    [
+     0.1,
+     16.5,
+     61.0,
+     5.2,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     16.5,
+     61.0,
+     5.55,
+     7.091608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "sweden",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.91,
+     "text": "≈ 4.135 € AL MESE",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1423,
+      220
+     ],
+     "size": 76
+    },
+    {
+     "at": 6.01,
+     "text": "+7% NEL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 76
+    }
+   ],
+   "icons": [
+    {
+     "at": 5.24,
+     "emoji": "📈",
+     "lonlat": [
+      15.0,
+      62.5
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "La Svezia ha circa dieci milioni e seicentomila abitanti: è la più popolosa dei Paesi nordici.",
+   "tts": "La Svezia ha circa dieci milioni e seicentomila abitanti: è la più popolosa dei Paesi nordici.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.5,
+     61.0,
+     5.2,
+     0.1
+    ],
+    [
+     0.1,
+     16.8,
+     60.5,
+     5.0,
+     2.4
+    ],
+    [
+     2.5,
+     16.8,
+     60.5,
+     5.35,
+     4.813286713286713
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "sweden",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.36,
+     "text": "≈ 10,6 MILIONI DI ABITANTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1369,
+      220
+     ],
+     "size": 56
+    }
+   ],
+   "icons": [
+    {
+     "at": 3.43,
+     "emoji": "👥",
+     "lonlat": [
+      15.0,
+      60.0
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Ma la Svezia non usa l'euro: ha la corona. E misurati in euro, negli ultimi dieci anni i suoi stipendi sono cresciuti solo del 13 per cento.",
+   "tts": "Ma la Svezia non usa l'euro: ha la corona. E misurati in euro, negli ultimi dieci anni i suoi stipendi sono cresciuti solo del tredici per cento.",
+   "style": "photo",
+   "photo": "foto/stoccolma/06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: OleNeitzel / Wikimedia Commons, CC BY 4.0",
+   "tag": "Stoccolma",
+   "labels": [
+    {
+     "at": 9.92,
+     "text": "+13% IN 10 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "Una volta era molto più in alto: nel 2000 la Svezia era terza, dietro solo a Lussemburgo e Danimarca.",
+   "tts": "Una volta era molto più in alto: nel duemila la Svezia era terza, dietro solo a Lussemburgo e Danimarca.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_sweden",
+    "v_luxembourg",
+    "v_denmark",
+    "v_italy",
+    "v_finland"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2000",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     13.788878734276336,
+     58.0,
+     4.199999999999999,
+     0.6
+    ],
+    [
+     0.6,
+     14.0,
+     58.0,
+     4.6,
+     7.372027972027972
+    ]
+   ],
+   "labels": [
+    {
+     "at": 4.52,
+     "text": "SVEZIA, 3ª",
+     "lonlat": [
+      16.0,
+      61.5
+     ],
+     "dy": 0,
+     "size": 56,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    }
+   ],
+   "icons": [
+    {
+     "at": 4.52,
+     "emoji": "🥉",
+     "lonlat": [
+      15.5,
+      59.5
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "E c'è una cosa che la Svezia ha in comune con l'Italia: non ha un salario minimo fissato per legge.",
+   "tts": "E c'è una cosa che la Svezia ha in comune con l'Italia: non ha un salario minimo fissato per legge.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     17.0,
+     60.0,
+     6.6,
+     0.1
+    ],
+    [
+     0.1,
+     18.0686,
+     59.3294,
+     10.8,
+     2.4
+    ],
+    [
+     2.5,
+     18.0686,
+     59.3294,
+     11.15,
+     6.491608391608391
+    ]
+   ],
+   "labels": [
+    {
+     "at": 1.86,
+     "text": "STOCCOLMA",
+     "lonlat": [
+      18.068611,
+      59.329444
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 5.59,
+     "text": "NESSUN SALARIO MINIMO",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1434,
+      220
+     ],
+     "size": 60
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      18.068611,
+      59.329444
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      18.068611,
+      59.329444
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Attraversiamo il mar Baltico. Settimo posto: la Finlandia, con 50.960 euro lordi all'anno.",
+   "tts": "Attraversiamo il mar Baltico. Settimo posto: la Finlandia, con cinquantamilanovecentosessanta euro lordi all'anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     18,
+     60,
+     5.4,
+     0.1
+    ],
+    [
+     0.1,
+     25.5,
+     63.5,
+     4.9,
+     2.4
+    ],
+    [
+     2.5,
+     25.5,
+     63.5,
+     5.25,
+     3.554545454545455
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "sweden",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "finland",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 7",
+   "chapter_sub": "Finlandia",
+   "labels": [
+    {
+     "at": 3.01,
+     "text": "50.960 € L'ANNO",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      24.9375,
+      60.170833
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      24.9375,
+      60.170833
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.01,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Sono circa 4.250 euro lordi al mese.",
+   "tts": "Sono circa quattromiladuecentocinquanta euro lordi al mese.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     25.5,
+     63.5,
+     5.25
+    ],
+    [
+     0.1,
+     26.0,
+     63.0,
+     5.2,
+     1.1748251748251748
+    ],
+    [
+     1.2748251748251749,
+     26.0,
+     63.0,
+     5.55,
+     2.262237762237762
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "finland",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.55,
+     "text": "≈ 4.250 € AL MESE",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1401,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.69,
+     "emoji": "💶",
+     "lonlat": [
+      25.0,
+      62.0
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Nel 2025 la crescita è stata del 3,3 per cento; in dieci anni, del 26 per cento.",
+   "tts": "Nel duemilaventicinque la crescita è stata del tre virgola tre per cento; in dieci anni, del ventisei per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     26.0,
+     63.0,
+     5.2,
+     0.1
+    ],
+    [
+     0.1,
+     25.8,
+     62.5,
+     5.5,
+     2.4
+    ],
+    [
+     2.5,
+     25.8,
+     62.5,
+     5.85,
+     6.072027972027971
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "finland",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.35,
+     "text": "+3,3% NEL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 70
+    },
+    {
+     "at": 6.62,
+     "text": "+26% IN 10 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Ed è un Paese del grande Nord: oltre un terzo del suo territorio si trova a nord del circolo polare artico.",
+   "tts": "Ed è un Paese del grande Nord: oltre un terzo del suo territorio si trova a nord del circolo polare artico.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     25.8,
+     62.5,
+     5.85
+    ],
+    [
+     0.1,
+     26.0,
+     66.0,
+     4.6,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     26.0,
+     66.0,
+     4.949999999999999,
+     7.511188811188811
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "finland",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 7.0,
+     "text": "CIRCOLO POLARE ARTICO",
+     "lonlat": [
+      26.0,
+      66.56
+     ],
+     "dy": -40,
+     "size": 40
+    }
+   ],
+   "icons": [
+    {
+     "at": 7.0,
+     "emoji": "❄️",
+     "lonlat": [
+      26.0,
+      67.5
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "text": "Nel 2000 un finlandese guadagnava in media 26.527 euro: circa cinquemilacinquecento più di un italiano.",
+   "tts": "Nel duemila un finlandese guadagnava in media ventiseimilacinquecentoventisette euro: circa cinquemilacinquecento più di un italiano.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_finland",
+    "v_italy",
+    "v_sweden"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2000",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     17.657032491988385,
+     55.0,
+     3.5,
+     0.6
+    ],
+    [
+     0.6,
+     18.0,
+     55.0,
+     3.9,
+     5.693706293706294
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.71,
+     "text": "FINLANDIA",
+     "lonlat": [
+      26.0,
+      63.5
+     ],
+     "dy": 0,
+     "size": 54,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 2.18,
+     "text": "2000: 26.527 €",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Oggi la distanza è triplicata: quasi diciassettemila euro all'anno.",
+   "tts": "Oggi la distanza è triplicata: quasi diciassettemila euro all'anno.",
+   "style": "photo",
+   "photo": "foto/helsinki/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Alvesgaspar / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Cattedrale di Helsinki",
+   "labels": [
+    {
+     "at": 2.09,
+     "text": "OGGI: +16.747 €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1454,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "E anche qui, come in Svezia e in Italia, non c'è un salario minimo stabilito per legge.",
+   "tts": "E anche qui, come in Svezia e in Italia, non c'è un salario minimo stabilito per legge.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     25.5,
+     61.5,
+     6.6,
+     0.1
+    ],
+    [
+     0.1,
+     24.9375,
+     60.1708,
+     10.8,
+     2.4
+    ],
+    [
+     2.5,
+     24.9375,
+     60.1708,
+     11.15,
+     5.232867132867132
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "HELSINKI",
+     "lonlat": [
+      24.9375,
+      60.170833
+     ],
+     "dy": -60,
+     "size": 46
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      24.9375,
+      60.170833
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      24.9375,
+      60.170833
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Scendiamo nel cuore dell'Europa. Sesto posto: la Germania, con 56.360 euro lordi all'anno.",
+   "tts": "Scendiamo nel cuore dell'Europa. Sesto posto: la Germania, con cinquantaseimilatrecentosessanta euro lordi all'anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     22,
+     58,
+     4.4,
+     0.1
+    ],
+    [
+     0.1,
+     10.4,
+     51.0,
+     5.6,
+     2.4
+    ],
+    [
+     2.5,
+     10.4,
+     51.0,
+     5.949999999999999,
+     3.554545454545455
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "finland",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "sweden",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 6",
+   "chapter_sub": "Germania",
+   "labels": [
+    {
+     "at": 2.96,
+     "text": "56.360 € L'ANNO",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      13.383333,
+      52.516667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      13.383333,
+      52.516667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.96,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Fanno quasi 4.700 euro lordi al mese, e nel 2025 sono cresciuti del 4,4 per cento.",
+   "tts": "Fanno quasi quattromilasettecento euro lordi al mese, e nel duemilaventicinque sono cresciuti del quattro virgola quattro per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.4,
+     51.0,
+     5.949999999999999
+    ],
+    [
+     0.1,
+     10.6,
+     51.2,
+     5.9,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     10.6,
+     51.2,
+     6.25,
+     6.252447552447553
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.69,
+     "text": "≈ 4.700 € AL MESE",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1423,
+      220
+     ],
+     "size": 76
+    },
+    {
+     "at": 5.61,
+     "text": "+4,4% NEL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1498,
+      330
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "Con quasi ottantaquattro milioni di abitanti, la Germania è il Paese più popoloso dell'Unione.",
+   "tts": "Con quasi ottantaquattro milioni di abitanti, la Germania è il Paese più popoloso dell'Unione.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.6,
+     51.2,
+     5.9,
+     0.1
+    ],
+    [
+     0.1,
+     10.0,
+     50.5,
+     5.4,
+     2.4
+    ],
+    [
+     2.5,
+     10.0,
+     50.5,
+     5.75,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.62,
+     "text": "≈ 84 MILIONI DI ABITANTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1406,
+      220
+     ],
+     "size": 56
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.25,
+     "emoji": "👥",
+     "lonlat": [
+      9.0,
+      52.0
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "La Germania ha un salario minimo per legge: a luglio 2026 era di 2.343 euro al mese, tra i più alti d'Europa.",
+   "tts": "La Germania ha un salario minimo per legge: a luglio duemilaventisei era di duemilatrecentoquarantatré euro al mese, tra i più alti d'Europa.",
+   "style": "photo",
+   "photo": "foto/berlino/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Porta di Brandeburgo, Berlino",
+   "labels": [
+    {
+     "at": 4.98,
+     "text": "SALARIO MINIMO 2.343 €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1414,
+      220
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Nel 2000 un lavoratore tedesco guadagnava 28.560 euro. Oggi quasi il doppio.",
+   "tts": "Nel duemila un lavoratore tedesco guadagnava ventottomilacinquecentosessanta euro. Oggi quasi il doppio.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.0,
+     51.5,
+     6.4,
+     0.1
+    ],
+    [
+     0.1,
+     13.3833,
+     52.5167,
+     10.6,
+     2.4
+    ],
+    [
+     2.5,
+     13.3833,
+     52.5167,
+     10.95,
+     3.134965034965035
+    ]
+   ],
+   "labels": [
+    {
+     "at": 1.26,
+     "text": "BERLINO",
+     "lonlat": [
+      13.383333,
+      52.516667
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 2.18,
+     "text": "2000: 28.560 €",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 66
+    },
+    {
+     "at": 4.7,
+     "text": "2025: 56.360 €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 66
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      13.383333,
+      52.516667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      13.383333,
+      52.516667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "E la Germania è da sempre una meta di lavoro per gli italiani: secondo la Fondazione Migrantes ci vivono quasi 855.000 connazionali.",
+   "tts": "E la Germania è da sempre una meta di lavoro per gli italiani: secondo la Fondazione Migrantes ci vivono quasi ottocentocinquantacinquemila connazionali.",
+   "style": "photo",
+   "photo": "foto/francoforte/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Christian Wolf (www.c-w-design.de) / Wikimedia Commons, CC BY-SA 3.0 de",
+   "tag": "Francoforte sul Meno",
+   "labels": [
+    {
+     "at": 6.7,
+     "text": "≈ 855.000 ITALIANI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 64
+    }
+   ]
+  },
+  {
+   "text": "Un tedesco guadagna in media ventiduemila euro all'anno più di un italiano.",
+   "tts": "Un tedesco guadagna in media ventiduemila euro all'anno più di un italiano.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.0,
+     50.5,
+     5.6,
+     0.1
+    ],
+    [
+     0.1,
+     11.0,
+     48.5,
+     5.2,
+     2.4
+    ],
+    [
+     2.5,
+     11.0,
+     48.5,
+     5.55,
+     3.134965034965035
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.95,
+     "text": "+22.147 €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 96
+    }
+   ],
+   "sfx": [
+    [
+     1.95,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Poco più a sud, e siamo di nuovo al nostro confine. Quinto posto: l'Austria, con 60.727 euro lordi all'anno.",
+   "tts": "Poco più a sud, e siamo di nuovo al nostro confine. Quinto posto: l'Austria, con sessantamilasettecentoventisette euro lordi all'anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.5,
+     50.5,
+     5.4,
+     0.1
+    ],
+    [
+     0.1,
+     13.5,
+     47.6,
+     6.8,
+     2.4
+    ],
+    [
+     2.5,
+     13.5,
+     47.6,
+     7.1499999999999995,
+     6.072027972027971
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "germany",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "austria",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 5",
+   "chapter_sub": "Austria",
+   "labels": [
+    {
+     "at": 4.82,
+     "text": "60.727 € L'ANNO",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      16.3725,
+      48.208333
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      16.3725,
+      48.208333
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.82,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Sono più di cinquemila euro lordi al mese.",
+   "tts": "Sono più di cinquemila euro lordi al mese.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     13.5,
+     47.6,
+     7.1499999999999995
+    ],
+    [
+     0.1,
+     14.0,
+     47.6,
+     7.1,
+     1.3426573426573427
+    ],
+    [
+     1.4426573426573428,
+     14.0,
+     47.6,
+     7.449999999999999,
+     2.5139860139860137
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "austria",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.96,
+     "text": "≈ 5.060 € AL MESE",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1401,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.96,
+     "emoji": "💶",
+     "lonlat": [
+      14.5,
+      47.3
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Nel 2000 un austriaco guadagnava 28.415 euro. In venticinque anni lo stipendio è più che raddoppiato.",
+   "tts": "Nel duemila un austriaco guadagnava ventottomilaquattrocentoquindici euro. In venticinque anni lo stipendio è più che raddoppiato.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_austria",
+    "v_italy",
+    "v_germany",
+    "v_switzerland",
+    "v_slovenia"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2000",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     13.439371337339583,
+     47.0,
+     6.0,
+     0.6
+    ],
+    [
+     0.6,
+     13.5,
+     47.0,
+     6.4,
+     6.113286713286714
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.77,
+     "text": "AUSTRIA",
+     "lonlat": [
+      14.2,
+      47.6
+     ],
+     "dy": 0,
+     "size": 58,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 1.86,
+     "text": "2000: 28.415 €",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Negli ultimi dieci anni lo stipendio austriaco è cresciuto del 45 per cento: tra i primi sei, nessuno ha fatto di più.",
+   "tts": "Negli ultimi dieci anni lo stipendio austriaco è cresciuto del quarantacinque per cento: tra i primi sei, nessuno ha fatto di più.",
+   "style": "photo",
+   "photo": "foto/vienna/05.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Hofburg, Vienna",
+   "labels": [
+    {
+     "at": 4.47,
+     "text": "+45% IN 10 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "Basta passare il Brennero: un lavoratore austriaco guadagna in media oltre ventiseimila euro all'anno più di uno italiano.",
+   "tts": "Basta passare il Brennero: un lavoratore austriaco guadagna in media oltre ventiseimila euro all'anno più di uno italiano.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.4,
+     46.6,
+     7.8,
+     0.1
+    ],
+    [
+     0.1,
+     11.5075,
+     47.0033,
+     9.6,
+     2.4
+    ],
+    [
+     2.5,
+     11.5075,
+     47.0033,
+     9.95,
+     5.652447552447553
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "austria",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.05,
+     "text": "BRENNERO",
+     "lonlat": [
+      11.5075,
+      47.0033
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 4.64,
+     "text": "+26.514 €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      11.5075,
+      47.0033
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      11.5075,
+      47.0033
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.64,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Come l'Italia, anche l'Austria non ha un salario minimo fissato per legge.",
+   "tts": "Come l'Italia, anche l'Austria non ha un salario minimo fissato per legge.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.5,
+     47.8,
+     7.2,
+     0.1
+    ],
+    [
+     0.1,
+     16.3725,
+     48.2083,
+     10.8,
+     2.4
+    ],
+    [
+     2.5,
+     16.3725,
+     48.2083,
+     11.15,
+     3.134965034965035
+    ]
+   ],
+   "labels": [
+    {
+     "at": 1.56,
+     "text": "VIENNA",
+     "lonlat": [
+      16.3725,
+      48.208333
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 2.79,
+     "text": "NESSUN SALARIO MINIMO",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1434,
+      220
+     ],
+     "size": 60
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      16.3725,
+      48.208333
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      16.3725,
+      48.208333
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Spostandoci verso il mare del Nord, quarto posto: il Belgio, con 61.984 euro lordi all'anno.",
+   "tts": "Spostandoci verso il mare del Nord, quarto posto: il Belgio, con sessantunomilanovecentottantaquattro euro lordi all'anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     13,
+     48,
+     5.2,
+     0.1
+    ],
+    [
+     0.1,
+     4.6,
+     50.6,
+     7.2,
+     2.4
+    ],
+    [
+     2.5,
+     4.6,
+     50.6,
+     7.55,
+     4.393706293706293
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "austria",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "germany",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "belgium",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 4",
+   "chapter_sub": "Belgio",
+   "labels": [
+    {
+     "at": 3.35,
+     "text": "61.984 € L'ANNO",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      4.352425,
+      50.846686
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      4.352425,
+      50.846686
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.35,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Circa 5.165 euro lordi al mese. E un salario minimo di 2.234 euro, a luglio 2026.",
+   "tts": "Circa cinquemilacentosessantacinque euro lordi al mese. E un salario minimo di duemiladuecentotrentaquattro euro, a luglio duemilaventisei.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     4.6,
+     50.6,
+     7.55
+    ],
+    [
+     0.1,
+     4.7,
+     50.6,
+     7.5,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     4.7,
+     50.6,
+     7.85,
+     5.413286713286713
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "belgium",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.29,
+     "text": "≈ 5.165 € AL MESE",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1423,
+      220
+     ],
+     "size": 76
+    },
+    {
+     "at": 3.82,
+     "text": "SALARIO MINIMO 2.234 €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1414,
+      330
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "Il Belgio ha meno di dodici milioni di abitanti, ed è anche uno dei Paesi fondatori dell'Unione europea, come l'Italia.",
+   "tts": "Il Belgio ha meno di dodici milioni di abitanti, ed è anche uno dei Paesi fondatori dell'Unione europea, come l'Italia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     4.7,
+     50.6,
+     7.5,
+     0.1
+    ],
+    [
+     0.1,
+     4.5,
+     50.6,
+     6.6,
+     2.4
+    ],
+    [
+     2.5,
+     4.5,
+     50.6,
+     6.949999999999999,
+     6.491608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "belgium",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.48,
+     "text": "< 12 MILIONI DI ABITANTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1406,
+      220
+     ],
+     "size": 56
+    }
+   ],
+   "icons": [
+    {
+     "at": 5.22,
+     "emoji": "🇪🇺",
+     "lonlat": [
+      3.6,
+      50.9
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "A Bruxelles hanno sede le principali istituzioni dell'Unione europea.",
+   "tts": "A Bruxelles hanno sede le principali istituzioni dell'Unione europea.",
+   "style": "photo",
+   "photo": "foto/bruxelles/06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: iMahesh / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Grand-Place, Bruxelles"
+  },
+  {
+   "text": "E con il Belgio l'Italia ha un legame antico. Nel dopoguerra migliaia di italiani partirono per lavorare nelle miniere di carbone.",
+   "tts": "E con il Belgio l'Italia ha un legame antico. Nel dopoguerra migliaia di italiani partirono per lavorare nelle miniere di carbone.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_belgium",
+    "v_france",
+    "v_netherlands",
+    "v_germany",
+    "v_luxembourg"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "1956",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     4.56,
+     50.6,
+     6.6,
+     0.6
+    ],
+    [
+     0.6,
+     4.6,
+     50.6,
+     7.0,
+     8.211188811188812
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.61,
+     "text": "BELGIO",
+     "lonlat": [
+      4.6,
+      50.85
+     ],
+     "dy": 0,
+     "size": 60,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    }
+   ],
+   "icons": [
+    {
+     "at": 7.52,
+     "emoji": "⛏️",
+     "lonlat": [
+      4.44,
+      50.4
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "L'8 agosto 1956, nella miniera di Marcinelle, morirono 262 minatori: 136 erano italiani.",
+   "tts": "L'otto agosto millenovecentocinquantasei, nella miniera di Marcinelle, morirono duecentosessantadue minatori: centotrentasei erano italiani.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_belgium",
+    "v_france"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "1956",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     4.4339,
+     50.3975,
+     8.6,
+     0.6
+    ],
+    [
+     0.6,
+     4.4439,
+     50.3975,
+     9.0,
+     4.854545454545455
+    ]
+   ],
+   "labels": [
+    {
+     "at": 2.3,
+     "text": "MARCINELLE",
+     "lonlat": [
+      4.443889,
+      50.3975
+     ],
+     "dy": -60,
+     "size": 56,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 4.29,
+     "text": "136 ITALIANI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 76
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.77,
+     "emoji": "🕯️",
+     "lonlat": [
+      4.4439,
+      50.3975
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Oggi il Belgio corre ancora: nel 2025 lo stipendio medio è cresciuto del 4 per cento, e in dieci anni del 40 per cento.",
+   "tts": "Oggi il Belgio corre ancora: nel duemilaventicinque lo stipendio medio è cresciuto del quattro per cento, e in dieci anni del quaranta per cento.",
+   "style": "photo",
+   "photo": "foto/bruxelles/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Diego Delso / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Grand-Place, Bruxelles",
+   "labels": [
+    {
+     "at": 8.75,
+     "text": "+40% IN 10 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      220
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "E arriviamo al podio. Terzo posto: l'Irlanda, con 64.387 euro lordi all'anno.",
+   "tts": "E arriviamo al podio. Terzo posto: l'Irlanda, con sessantaquattromilatrecentottantasette euro lordi all'anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2,
+     51,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     -8.0,
+     53.3,
+     6.3,
+     2.4
+    ],
+    [
+     2.5,
+     -8.0,
+     53.3,
+     6.6499999999999995,
+     3.134965034965035
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "belgium",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "ireland",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 3",
+   "chapter_sub": "Irlanda",
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "64.387 € L'ANNO",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -6.260278,
+      53.349722
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      -6.260278,
+      53.349722
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.31,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Fanno quasi 5.400 euro lordi al mese, con una crescita del 5 per cento nel 2025.",
+   "tts": "Fanno quasi cinquemilaquattrocento euro lordi al mese, con una crescita del cinque per cento nel duemilaventicinque.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -8.0,
+     53.3,
+     6.6499999999999995
+    ],
+    [
+     0.1,
+     -7.8,
+     53.3,
+     6.6,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -7.8,
+     53.3,
+     6.949999999999999,
+     5.413286713286713
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "ireland",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.69,
+     "text": "≈ 5.365 € AL MESE",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1423,
+      220
+     ],
+     "size": 76
+    },
+    {
+     "at": 4.4,
+     "text": "+5% NEL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "In Irlanda vivono circa cinque milioni e quattrocentomila persone, secondo Eurostat.",
+   "tts": "In Irlanda vivono circa cinque milioni e quattrocentomila persone, secondo Eurostat.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -7.8,
+     53.3,
+     6.6,
+     0.1
+    ],
+    [
+     0.1,
+     -7.9,
+     53.2,
+     6.4,
+     2.307692307692308
+    ],
+    [
+     2.407692307692308,
+     -7.9,
+     53.2,
+     6.75,
+     2.807692307692308
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "ireland",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.32,
+     "text": "≈ 5,4 MILIONI DI ABITANTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1388,
+      220
+     ],
+     "size": 56
+    }
+   ],
+   "icons": [
+    {
+     "at": 3.19,
+     "emoji": "👥",
+     "lonlat": [
+      -8.6,
+      52.6
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Una volta l'Irlanda era settima. Nel 2000 i suoi stipendi erano più vicini a quelli italiani che a quelli danesi.",
+   "tts": "Una volta l'Irlanda era settima. Nel duemila i suoi stipendi erano più vicini a quelli italiani che a quelli danesi.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_ireland",
+    "v_uk",
+    "v_france",
+    "v_denmark"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2000",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     -4.16,
+     53.5,
+     4.6,
+     0.6
+    ],
+    [
+     0.6,
+     -4.0,
+     53.5,
+     5.0,
+     7.791608391608392
+    ]
+   ],
+   "labels": [
+    {
+     "at": 1.74,
+     "text": "IRLANDA, 7ª",
+     "lonlat": [
+      -8.0,
+      53.3
+     ],
+     "dy": 0,
+     "size": 56,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 2.68,
+     "text": "2000: 27.075 €",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Poi, in dieci anni, sono cresciuti del 44 per cento.",
+   "tts": "Poi, in dieci anni, sono cresciuti del quarantaquattro per cento.",
+   "style": "photo",
+   "photo": "foto/dublino/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: P. Hughes / Wikimedia Commons, CC BY 4.0",
+   "tag": "Dublino",
+   "labels": [
+    {
+     "at": 2.52,
+     "text": "+44% IN 10 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1454,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "sfx": [
+    [
+     2.52,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "In Irlanda il salario minimo per legge, a luglio 2026, era di 2.391 euro al mese: il secondo più alto dell'Unione.",
+   "tts": "In Irlanda il salario minimo per legge, a luglio duemilaventisei, era di duemilatrecentonovantuno euro al mese: il secondo più alto dell'Unione.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -7.5,
+     53.3,
+     6.8,
+     0.1
+    ],
+    [
+     0.1,
+     -6.2603,
+     53.3497,
+     10.8,
+     2.4
+    ],
+    [
+     2.5,
+     -6.2603,
+     53.3497,
+     11.15,
+     6.911188811188811
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "DUBLINO",
+     "lonlat": [
+      -6.260278,
+      53.349722
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 4.47,
+     "text": "SALARIO MINIMO 2.391 €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1414,
+      220
+     ],
+     "size": 60
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -6.260278,
+      53.349722
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -6.260278,
+      53.349722
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Secondo posto: la Danimarca, con 73.500 euro lordi all'anno.",
+   "tts": "Secondo posto: la Danimarca, con settantatremilacinquecento euro lordi all'anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -4,
+     54,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     10.5,
+     56.0,
+     6.4,
+     1.8881118881118883
+    ],
+    [
+     1.9881118881118884,
+     10.5,
+     56.0,
+     6.75,
+     2.3881118881118883
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "ireland",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "denmark",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 2",
+   "chapter_sub": "Danimarca",
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "73.500 € L'ANNO",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      12.568333,
+      55.676111
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      12.568333,
+      55.676111
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     1.56,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Sono più di seimila euro lordi al mese.",
+   "tts": "Sono più di seimila euro lordi al mese.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.5,
+     56.0,
+     6.75
+    ],
+    [
+     0.1,
+     10.8,
+     56.0,
+     6.7,
+     1.3426573426573427
+    ],
+    [
+     1.4426573426573428,
+     10.8,
+     56.0,
+     7.05,
+     2.5139860139860137
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "denmark",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.03,
+     "text": "≈ 6.125 € AL MESE",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1401,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.93,
+     "emoji": "💶",
+     "lonlat": [
+      9.5,
+      56.2
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Vuol dire che un danese guadagna in media più del doppio di un italiano.",
+   "tts": "Vuol dire che un danese guadagna in media più del doppio di un italiano.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.8,
+     56.0,
+     6.0,
+     0.1
+    ],
+    [
+     0.1,
+     11.0,
+     50.0,
+     4.6,
+     2.4
+    ],
+    [
+     2.5,
+     11.0,
+     50.0,
+     4.949999999999999,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "denmark",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.08,
+     "text": "PIÙ DEL DOPPIO",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1434,
+      220
+     ],
+     "size": 90
+    }
+   ],
+   "sfx": [
+    [
+     4.08,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E la Danimarca è seconda da molto tempo: era seconda anche nel 2000, con 36.423 euro.",
+   "tts": "E la Danimarca è seconda da molto tempo: era seconda anche nel duemila, con trentaseimilaquattrocentoventitré euro.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_denmark",
+    "v_sweden",
+    "v_germany"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2000",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     10.42,
+     56.0,
+     5.6,
+     0.6
+    ],
+    [
+     0.6,
+     10.5,
+     56.0,
+     6.0,
+     6.113286713286714
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.99,
+     "text": "DANIMARCA, 2ª",
+     "lonlat": [
+      9.2,
+      56.2
+     ],
+     "dy": 0,
+     "size": 56,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 4.44,
+     "text": "2000: 36.423 €",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Nel 2025, però, è cresciuta poco: più 2,2 per cento.",
+   "tts": "Nel duemilaventicinque, però, è cresciuta poco: più due virgola due per cento.",
+   "style": "photo",
+   "photo": "foto/copenaghen/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Jakub Hałun / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Nyhavn, Copenaghen",
+   "labels": [
+    {
+     "at": 3.36,
+     "text": "+2,2% NEL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "E anche la Danimarca, come l'Italia, non ha un salario minimo fissato per legge.",
+   "tts": "E anche la Danimarca, come l'Italia, non ha un salario minimo fissato per legge.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11.0,
+     55.8,
+     7.0,
+     0.1
+    ],
+    [
+     0.1,
+     12.5683,
+     55.6761,
+     11.0,
+     2.4
+    ],
+    [
+     2.5,
+     12.5683,
+     55.6761,
+     11.35,
+     3.9741258741258743
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.81,
+     "text": "COPENAGHEN",
+     "lonlat": [
+      12.568333,
+      55.676111
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 3.45,
+     "text": "NESSUN SALARIO MINIMO",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1434,
+      220
+     ],
+     "size": 60
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      12.568333,
+      55.676111
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      12.568333,
+      55.676111
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Ma al primo posto mancano più di dodicimila euro all'anno.",
+   "tts": "Ma al primo posto mancano più di dodicimila euro all'anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11,
+     55.5,
+     6.0,
+     0.1
+    ],
+    [
+     0.1,
+     8,
+     52,
+     5.0,
+     2.097902097902098
+    ],
+    [
+     2.197902097902098,
+     8,
+     52,
+     5.35,
+     2.597902097902098
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "denmark",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.39,
+     "text": "-12.109 €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.43,
+     "emoji": "❓",
+     "lonlat": [
+      6.1,
+      49.8
+     ],
+     "size": 90
+    }
+   ],
+   "sfx": [
+    [
+     0.1,
+     "riser",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Primo posto: il Lussemburgo, con 85.609 euro lordi all'anno.",
+   "tts": "Primo posto: il Lussemburgo, con ottantacinquemilaseicentonove euro lordi all'anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     8,
+     52,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     6.13,
+     49.75,
+     8.8,
+     1.8881118881118883
+    ],
+    [
+     1.9881118881118884,
+     6.13,
+     49.75,
+     9.15,
+     2.3881118881118883
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "denmark",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "ireland",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "luxembourg",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 1",
+   "chapter_sub": "Lussemburgo",
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "85.609 € L'ANNO",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      6.13,
+      49.611389
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      6.13,
+      49.611389
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     1.5,
+     "boom",
+     -6
+    ]
+   ]
+  },
+  {
+   "text": "Più di settemila euro lordi al mese, e due volte e mezzo lo stipendio medio italiano.",
+   "tts": "Più di settemila euro lordi al mese, e due volte e mezzo lo stipendio medio italiano.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     6.13,
+     49.75,
+     9.15
+    ],
+    [
+     0.1,
+     6.13,
+     49.75,
+     9.1,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     6.13,
+     49.75,
+     9.45,
+     5.413286713286713
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "luxembourg",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.55,
+     "text": "≈ 7.135 € AL MESE",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1423,
+      220
+     ],
+     "size": 76
+    },
+    {
+     "at": 3.08,
+     "text": "2,5 VOLTE L'ITALIA",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1434,
+      330
+     ],
+     "size": 70
+    }
+   ],
+   "sfx": [
+    [
+     0.55,
+     "coin",
+     -6
+    ]
+   ]
+  },
+  {
+   "text": "Secondo Eurostat, all'inizio del 2025 il Lussemburgo aveva meno di settecentomila abitanti.",
+   "tts": "Secondo Eurostat, all'inizio del duemilaventicinque il Lussemburgo aveva meno di settecentomila abitanti.",
+   "style": "photo",
+   "photo": "foto/lussemburgo/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Pudelek (Marcin Szala) / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Lussemburgo",
+   "labels": [
+    {
+     "at": 3.88,
+     "text": "< 700.000 ABITANTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1457,
+      220
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Ed era primo già nel 2000, con 39.902 euro.",
+   "tts": "Ed era primo già nel duemila, con trentanovemilanovecentodue euro.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_luxembourg",
+    "v_belgium",
+    "v_france",
+    "v_germany"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2000",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     6.112588988734077,
+     49.75,
+     7.799999999999999,
+     0.6
+    ],
+    [
+     0.6,
+     6.13,
+     49.75,
+     8.2,
+     3.1762237762237766
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.4,
+     "text": "LUSSEMBURGO, 1°",
+     "lonlat": [
+      6.13,
+      49.95
+     ],
+     "dy": 0,
+     "size": 52,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 1.95,
+     "text": "2000: 39.902 €",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "E negli ultimi dieci anni lo stipendio lussemburghese è cresciuto del 39 per cento.",
+   "tts": "E negli ultimi dieci anni lo stipendio lussemburghese è cresciuto del trentanove per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     6.13,
+     49.75,
+     9.0,
+     0.1
+    ],
+    [
+     0.1,
+     6.1,
+     49.7,
+     8.6,
+     2.4
+    ],
+    [
+     2.5,
+     6.1,
+     49.7,
+     8.95,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "luxembourg",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "belgium",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.2
+    },
+    {
+     "geom": "france",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.2
+    },
+    {
+     "geom": "germany",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.2
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.52,
+     "text": "+39% IN 10 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1454,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Il Lussemburgo ha anche il salario minimo più alto dell'Unione: 2.771 euro al mese, a luglio 2026.",
+   "tts": "Il Lussemburgo ha anche il salario minimo più alto dell'Unione: duemilasettecentosettantuno euro al mese, a luglio duemilaventisei.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     6.1,
+     49.75,
+     9.0,
+     0.1
+    ],
+    [
+     0.1,
+     6.13,
+     49.6114,
+     12.0,
+     2.4
+    ],
+    [
+     2.5,
+     6.13,
+     49.6114,
+     12.25,
+     5.232867132867132
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "LUSSEMBURGO",
+     "lonlat": [
+      6.13,
+      49.611389
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 3.48,
+     "text": "SALARIO MINIMO 2.771 €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1414,
+      220
+     ],
+     "size": 60
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      6.13,
+      49.611389
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      6.13,
+      49.611389
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.48,
+     "coin",
+     -6
+    ]
+   ]
+  },
+  {
+   "text": "E nel 2025 lo stipendio medio è salito ancora: più 4,4 per cento.",
+   "tts": "E nel duemilaventicinque lo stipendio medio è salito ancora: più quattro virgola quattro per cento.",
+   "style": "photo",
+   "photo": "foto/lussemburgo2/06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Plumbago Capensis / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Kirchberg, Lussemburgo",
+   "labels": [
+    {
+     "at": 4.13,
+     "text": "+4,4% NEL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "E l'Italia? Dopo la Spagna e Malta, il nostro Paese è tredicesimo, con 34.213 euro lordi all'anno.",
+   "tts": "E l'Italia? Dopo la Spagna e Malta, il nostro Paese è tredicesimo, con trentaquattromiladuecentotredici euro lordi all'anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     6,
+     49.5,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     12.5,
+     42.6,
+     5.6,
+     2.4
+    ],
+    [
+     2.5,
+     12.5,
+     42.6,
+     5.949999999999999,
+     5.232867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 1.8,
+     "alpha": 0.7
+    },
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 1.15,
+     "alpha": 0.5
+    },
+    {
+     "geom": "malta",
+     "color": "red",
+     "at": 1.67,
+     "alpha": 0.7
+    }
+   ],
+   "chapter": "E l'Italia?",
+   "chapter_sub": "Tredicesimo posto",
+   "labels": [
+    {
+     "at": 4.08,
+     "text": "34.213 € L'ANNO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1424,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      12.482778,
+      41.893056
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      12.482778,
+      41.893056
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.08,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Sono circa 2.850 euro lordi al mese: sotto la media dell'Unione, che è di 41.464 euro all'anno.",
+   "tts": "Sono circa duemilaottocentocinquanta euro lordi al mese: sotto la media dell'Unione, che è di quarantunomilaquattrocentosessantaquattro euro all'anno.",
+   "style": "photo",
+   "photo": "foto/milano/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Steffen Schmitz / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Milano",
+   "labels": [
+    {
+     "at": 0.52,
+     "text": "≈ 2.850 € AL MESE",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1423,
+      220
+     ],
+     "size": 76
+    },
+    {
+     "at": 4.47,
+     "text": "MEDIA UE: 41.464 €",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1469,
+      330
+     ],
+     "size": 64
+    }
+   ]
+  },
+  {
+   "text": "Nel 2025 lo stipendio medio italiano è cresciuto del 2,5 per cento. Meno della media europea, che è salita del 4,3.",
+   "tts": "Nel duemilaventicinque lo stipendio medio italiano è cresciuto del due virgola cinque per cento. Meno della media europea, che è salita del quattro virgola tre.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.6,
+     5.6,
+     0.1
+    ],
+    [
+     0.1,
+     12.0,
+     43.5,
+     5.8,
+     2.4
+    ],
+    [
+     2.5,
+     12.0,
+     43.5,
+     6.1499999999999995,
+     8.589510489510488
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.39,
+     "text": "ITALIA +2,5%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 76
+    },
+    {
+     "at": 9.18,
+     "text": "MEDIA UE +4,3%",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Dal 2000 al 2022 l'Italia è sempre stata decima. Poi, uno dopo l'altro, sono arrivati i sorpassi.",
+   "tts": "Dal duemila al duemilaventidue l'Italia è sempre stata decima. Poi, uno dopo l'altro, sono arrivati i sorpassi.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.6,
+     5.8,
+     0.1
+    ],
+    [
+     0.1,
+     12.5,
+     42.6,
+     5.4,
+     2.4
+    ],
+    [
+     2.5,
+     12.5,
+     42.6,
+     5.75,
+     5.232867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.65
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.53,
+     "text": "2000-2022: 10° POSTO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1427,
+      220
+     ],
+     "size": 64
+    }
+   ],
+   "icons": [
+    {
+     "at": 6.55,
+     "emoji": "📉",
+     "lonlat": [
+      13.5,
+      41.5
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "text": "Nel 2023 la Slovenia. Nel 2024 la Spagna e Malta.",
+   "tts": "Nel duemilaventitré la Slovenia. Nel duemilaventiquattro la Spagna e Malta.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.6,
+     5.4,
+     0.1
+    ],
+    [
+     0.1,
+     5.0,
+     42.5,
+     5.0,
+     2.097902097902098
+    ],
+    [
+     2.197902097902098,
+     5.0,
+     42.5,
+     5.35,
+     2.597902097902098
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "slovenia",
+     "color": "red",
+     "at": 1.29,
+     "alpha": 0.6
+    },
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 3.36,
+     "alpha": 0.5
+    },
+    {
+     "geom": "malta",
+     "color": "red",
+     "at": 3.86,
+     "alpha": 0.8
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.29,
+     "text": "2023",
+     "lonlat": [
+      14.8,
+      46.15
+     ],
+     "dy": -40,
+     "size": 46,
+     "tag": true,
+     "bg": "red"
+    },
+    {
+     "at": 3.36,
+     "text": "2024",
+     "lonlat": [
+      -3.7,
+      40.4
+     ],
+     "dy": -40,
+     "size": 46,
+     "tag": true,
+     "bg": "red"
+    },
+    {
+     "at": 3.86,
+     "text": "2024",
+     "lonlat": [
+      14.4,
+      35.9
+     ],
+     "dy": -40,
+     "size": 46,
+     "tag": true,
+     "bg": "red"
+    }
+   ],
+   "sfx": [
+    [
+     1.29,
+     "ding",
+     -8
+    ],
+    [
+     3.36,
+     "ding",
+     -8
+    ],
+    [
+     3.86,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Nel 2000 un lavoratore spagnolo guadagnava circa duemilacinquecento euro meno di un italiano. Oggi ne guadagna circa novecento di più.",
+   "tts": "Nel duemila un lavoratore spagnolo guadagnava circa duemilacinquecento euro meno di un italiano. Oggi ne guadagna circa novecento di più.",
+   "style": "photo",
+   "photo": "foto/madrid/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Felipe Gabaldón / Wikimedia Commons, CC BY 2.0",
+   "tag": "Gran Vía, Madrid",
+   "labels": [
+    {
+     "at": 3.19,
+     "text": "2000: -2.530 €",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 66
+    },
+    {
+     "at": 7.35,
+     "text": "2025: +912 €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "E Malta, l'arcipelago a sud della Sicilia, nel 2000 pagava 13.358 euro all'anno. Oggi 35.003.",
+   "tts": "E Malta, l'arcipelago a sud della Sicilia, nel duemila pagava tredicimilatrecentocinquantotto euro all'anno. Oggi trentacinquemilatre.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.0,
+     37.5,
+     6.8,
+     0.1
+    ],
+    [
+     0.1,
+     14.4,
+     36.5,
+     7.7,
+     2.4
+    ],
+    [
+     2.5,
+     14.4,
+     36.5,
+     8.05,
+     4.393706293706293
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "malta",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "LA VALLETTA",
+     "lonlat": [
+      14.507789,
+      35.894892
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 2.91,
+     "text": "2000: 13.358 €",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 66
+    },
+    {
+     "at": 5.35,
+     "text": "2025: 35.003 €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 66
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      14.507789,
+      35.894892
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      14.507789,
+      35.894892
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Il fatto è che da noi gli stipendi crescono piano. Negli ultimi dieci anni lo stipendio medio italiano è salito del 17,6 per cento, contro quasi il 39 per cento della media europea.",
+   "tts": "Il fatto è che da noi gli stipendi crescono piano. Negli ultimi dieci anni lo stipendio medio italiano è salito del diciassette virgola sei per cento, contro quasi il trentanove per cento della media europea.",
+   "style": "photo",
+   "photo": "foto/valletta/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Luca Aless / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "La Valletta",
+   "labels": [
+    {
+     "at": 8.19,
+     "text": "ITALIA +17,6%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 72
+    },
+    {
+     "at": 11.79,
+     "text": "MEDIA UE +38,7%",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 64
+    }
+   ]
+  },
+  {
+   "text": "Solo la Grecia e la Svezia hanno fatto meno.",
+   "tts": "Solo la Grecia e la Svezia hanno fatto meno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.0,
+     46.0,
+     4.4,
+     0.1
+    ],
+    [
+     0.1,
+     18.0,
+     52.0,
+     4.0,
+     1.8881118881118883
+    ],
+    [
+     1.9881118881118884,
+     18.0,
+     52.0,
+     4.35,
+     2.3881118881118883
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "greece",
+     "color": "red",
+     "at": 0.69,
+     "alpha": 0.55
+    },
+    {
+     "geom": "sweden",
+     "color": "red",
+     "at": 1.72,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.69,
+     "text": "GRECIA +10%",
+     "lonlat": [
+      22.5,
+      39.5
+     ],
+     "dy": -40,
+     "size": 40,
+     "tag": true,
+     "bg": "red"
+    },
+    {
+     "at": 1.72,
+     "text": "SVEZIA +13%",
+     "lonlat": [
+      15.5,
+      62.0
+     ],
+     "dy": -40,
+     "size": 40,
+     "tag": true,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "text": "E dietro di noi c'è chi corre. La Lituania, nel 2000, aveva stipendi pari a un sesto dei nostri. Oggi le mancano poco più di duemila euro.",
+   "tts": "E dietro di noi c'è chi corre. La Lituania, nel duemila, aveva stipendi pari a un sesto dei nostri. Oggi le mancano poco più di duemila euro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     45.0,
+     4.6,
+     0.1
+    ],
+    [
+     0.1,
+     23.9,
+     55.3,
+     6.2,
+     2.4
+    ],
+    [
+     2.5,
+     23.9,
+     55.3,
+     6.55,
+     9.428671328671328
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "lithuania",
+     "color": "red",
+     "at": 2.73,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.59,
+     "text": "2000: 3.499 €",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 66
+    },
+    {
+     "at": 10.28,
+     "text": "2025: 32.170 €",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 66
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      25.28,
+      54.687222
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      25.28,
+      54.687222
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "E solo nel 2025 è cresciuta del 9,7 per cento.",
+   "tts": "E solo nel duemilaventicinque è cresciuta del nove virgola sette per cento.",
+   "style": "photo",
+   "photo": "foto/vilnius/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: BigHead / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Vilnius",
+   "labels": [
+    {
+     "at": 3.09,
+     "text": "+9,7% NEL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1480,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "C'è anche il costo della vita. Secondo Eurostat, nel 2024 i prezzi pagati dalle famiglie in Italia erano poco sotto la media europea, ma più alti che in Slovenia, Spagna e Malta.",
+   "tts": "C'è anche il costo della vita. Secondo Eurostat, nel duemilaventiquattro i prezzi pagati dalle famiglie in Italia erano poco sotto la media europea, ma più alti che in Slovenia, Spagna e Malta.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.6,
+     5.4,
+     0.1
+    ],
+    [
+     0.1,
+     9.0,
+     42.0,
+     4.6,
+     2.4
+    ],
+    [
+     2.5,
+     9.0,
+     42.0,
+     4.949999999999999,
+     11.526573426573426
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "slovenia",
+     "color": "red",
+     "at": 11.69,
+     "alpha": 0.5
+    },
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 12.38,
+     "alpha": 0.5
+    },
+    {
+     "geom": "malta",
+     "color": "red",
+     "at": 13.01,
+     "alpha": 0.8
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.22,
+     "text": "PREZZI: ITALIA 98 (UE 100)",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1369,
+      220
+     ],
+     "size": 56
+    }
+   ],
+   "icons": [
+    {
+     "at": 5.22,
+     "emoji": "🛒",
+     "lonlat": [
+      12.0,
+      43.0
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Quindi in quei Paesi lo stipendio non è solo più alto: con gli stessi euro si compra anche un po' di più.",
+   "tts": "Quindi in quei Paesi lo stipendio non è solo più alto: con gli stessi euro si compra anche un po' di più.",
+   "style": "photo",
+   "photo": "foto/napoli/06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: GioeleM / Wikimedia Commons, CC BY 4.0",
+   "tag": "Napoli"
+  },
+  {
+   "text": "E l'Italia è uno dei cinque Paesi dell'Unione senza un salario minimo fissato per legge, insieme a Danimarca, Svezia, Finlandia e Austria.",
+   "tts": "E l'Italia è uno dei cinque Paesi dell'Unione senza un salario minimo fissato per legge, insieme a Danimarca, Svezia, Finlandia e Austria.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     45.0,
+     4.6,
+     0.1
+    ],
+    [
+     0.1,
+     14.0,
+     53.0,
+     3.9,
+     2.4
+    ],
+    [
+     2.5,
+     14.0,
+     53.0,
+     4.25,
+     7.330769230769231
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.65
+    },
+    {
+     "geom": "denmark",
+     "color": "orange",
+     "at": 6.62,
+     "alpha": 0.55
+    },
+    {
+     "geom": "sweden",
+     "color": "orange",
+     "at": 7.36,
+     "alpha": 0.55
+    },
+    {
+     "geom": "finland",
+     "color": "orange",
+     "at": 7.89,
+     "alpha": 0.55
+    },
+    {
+     "geom": "austria",
+     "color": "orange",
+     "at": 8.7,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.4,
+     "text": "5 PAESI SENZA SALARIO MINIMO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1351,
+      220
+     ],
+     "size": 54
+    }
+   ]
+  },
+  {
+   "text": "Numeri alla mano, gli stipendi più alti d'Europa restano a nord delle Alpi, dal Lussemburgo alla Danimarca.",
+   "tts": "Numeri alla mano, gli stipendi più alti d'Europa restano a nord delle Alpi, dal Lussemburgo alla Danimarca.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     45,
+     4.6,
+     0.1
+    ],
+    [
+     0.1,
+     10,
+     52,
+     4.2,
+     2.4
+    ],
+    [
+     2.5,
+     10,
+     52,
+     4.55,
+     5.232867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "luxembourg",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "denmark",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "ireland",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "belgium",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "austria",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "finland",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "sweden",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "slovenia",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    }
+   ]
+  },
+  {
+   "text": "E tu, in questi anni, hai visto crescere il tuo stipendio? Raccontacelo nei commenti. E se ti piace scoprire l'Italia e il mondo mappa per mappa, iscriviti al canale.",
+   "tts": "E tu, in questi anni, hai visto crescere il tuo stipendio? Raccontacelo nei commenti. E se ti piace scoprire l'Italia e il mondo mappa per mappa, iscriviti al canale.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/lussemburgo/05.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Cayambe / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Lussemburgo"
+    },
+    {
+     "photo": "foto/copenaghen/05.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Jakub Hałun / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Copenaghen"
+    },
+    {
+     "photo": "foto/torino/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Fred Romero from Paris, France / Wikimedia Commons, CC BY 2.0",
+     "tag": "Torino"
+    },
+    {
+     "photo": "foto/trieste/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Meri Valenti (TCI) / Wikimedia Commons, CC BY 4.0",
+     "tag": "Trieste"
+    }
+   ]
+  },
+  {
+   "text": "Ci vediamo alla prossima classifica.",
+   "tts": "Ci vediamo alla prossima classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10,
+     52,
+     4.55
+    ],
+    [
+     0.1,
+     12.4,
+     42.2,
+     5.6,
+     0.8391608391608392
+    ],
+    [
+     0.9391608391608391,
+     12.4,
+     42.2,
+     5.949999999999999,
+     1.7587412587412588
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "IL BEL PAESE",
+     "xy": [
+      960,
+      170
+     ],
+     "size": 92
+    },
+    {
+     "at": 0.8,
+     "text": "L'Italia e il mondo, mappa per mappa",
+     "xy": [
+      960,
+      270
+     ],
+     "size": 46,
+     "serif": true
+    }
+   ]
+  }
+ ]
+}

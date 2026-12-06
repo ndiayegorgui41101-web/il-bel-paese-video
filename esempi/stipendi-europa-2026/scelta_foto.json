@@ -1,0 +1,7 @@
+{"intro1": ["lubiana","03","Lubiana, Slovenia"], "intro2": ["madrid","04","Madrid, Spagna"], "intro3": ["valletta","05","Malta"], "intro4": ["roma","04","Roma"],
+ "lubiana": ["lubiana","04","Lubiana"], "parigi": ["parigi","02","Parigi"], "stoccolma": ["stoccolma","06","Stoccolma"], "helsinki": ["helsinki","01","Cattedrale di Helsinki"],
+ "berlino": ["berlino","03","Porta di Brandeburgo, Berlino"], "francoforte": ["francoforte","01","Francoforte sul Meno"], "vienna": ["vienna","05","Hofburg, Vienna"],
+ "bruxelles": ["bruxelles","06","Grand-Place, Bruxelles"], "bruxelles2": ["bruxelles","01","Grand-Place, Bruxelles"], "dublino": ["dublino","04","Dublino"],
+ "copenaghen": ["copenaghen","02","Nyhavn, Copenaghen"], "lussemburgo": ["lussemburgo","04","Lussemburgo"], "lussemburgo2": ["lussemburgo2","06","Kirchberg, Lussemburgo"],
+ "milano": ["milano","01","Milano"], "madrid": ["madrid","02","Gran Vía, Madrid"], "valletta": ["valletta","03","La Valletta"], "vilnius": ["vilnius","01","Vilnius"],
+ "napoli": ["napoli","06","Napoli"], "chiusura1": ["lussemburgo","05","Lussemburgo"], "chiusura2": ["copenaghen","05","Copenaghen"], "chiusura3": ["torino","01","Torino"], "chiusura4": ["trieste","02","Trieste"]}

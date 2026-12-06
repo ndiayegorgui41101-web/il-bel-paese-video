@@ -1,0 +1,20 @@
+lussemburgo|Luxembourg City Grund
+lussemburgo2|Kirchberg Luxembourg
+copenaghen|Nyhavn Copenhagen
+dublino|Ha'penny Bridge Dublin
+bruxelles|Grand Place Brussels
+vienna|Vienna Hofburg
+berlino|Brandenburg Gate Berlin
+francoforte|Frankfurt skyline
+helsinki|Helsinki Cathedral
+stoccolma|Gamla stan Stockholm
+parigi|Eiffel Tower Paris
+lubiana|Ljubljana Triple Bridge
+madrid|Gran Via Madrid
+valletta|Valletta skyline
+vilnius|Vilnius Old Town
+milano|Milano Duomo
+roma|Colosseo Roma
+trieste|Piazza Unità d'Italia Trieste
+torino|Torino Piazza Castello
+napoli|Napoli lungomare
