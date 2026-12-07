@@ -4,13 +4,13 @@
   {
    "titolo": "I 10 Paesi Che Evadono Più Tasse in Europa.",
    "link": "https://www.youtube.com/watch?v=4QCNWgrjJjs",
-   "views": 140,
+   "views": 144,
    "durata": 694
   },
   {
    "titolo": "45.000 anni di storia italiana in 33 minuti",
    "link": "https://www.youtube.com/watch?v=FovF7EQlsJs",
-   "views": 5,
+   "views": 6,
    "durata": 1995
   },
   {
@@ -28,37 +28,37 @@
   {
    "titolo": "I 15 comuni più ricchi d’Italia (il primo è un paesino)",
    "link": "https://www.youtube.com/watch?v=3GYvrd51y4g",
-   "views": 236,
+   "views": 239,
    "durata": 688
   },
   {
    "titolo": "Le 15 Province Più Ricche D'Italia",
    "link": "https://www.youtube.com/watch?v=H4Yl7lhlIDI",
-   "views": 1400,
+   "views": 1500,
    "durata": 964
   },
   {
    "titolo": "I 10 Fiumi Più Lunghi d'Italia",
    "link": "https://www.youtube.com/watch?v=xM_-AijO37A",
-   "views": 144,
+   "views": 145,
    "durata": 647
   },
   {
    "titolo": "I 15 Paesi Che Amano di Più Visitare L'Italia",
    "link": "https://www.youtube.com/watch?v=ALE6ONJ9cUk",
-   "views": 164,
+   "views": 167,
    "durata": 991
   },
   {
    "titolo": "I 15 Paesi che Amano di Più il Cibo Italiano",
    "link": "https://www.youtube.com/watch?v=ixqj-FUQJUM",
-   "views": 238,
+   "views": 239,
    "durata": 1021
   },
   {
    "titolo": "La Sicilia nasconde qualcosa di cui nessuno parla",
    "link": "https://www.youtube.com/watch?v=H9wcufemOIg",
-   "views": 143,
+   "views": 145,
    "durata": 768
   },
   {
@@ -82,7 +82,7 @@
   {
    "titolo": "I 25 Paesi Più Belli al Mondo - Classifica Siti Unesco",
    "link": "https://www.youtube.com/watch?v=ZOR9yuukGqw",
-   "views": 295,
+   "views": 297,
    "durata": 2661
   },
   {
@@ -130,7 +130,7 @@
   {
    "titolo": "I 10 migliori Paesi dove vivere e lavorare",
    "link": "https://www.youtube.com/watch?v=iIv9Y1BzX34",
-   "views": 506,
+   "views": 509,
    "durata": 2331
   },
   {
@@ -226,7 +226,7 @@
   {
    "titolo": "Le 5 Migliori Regioni in cui Vivere Con la Pensione Minima",
    "link": "https://www.youtube.com/watch?v=A_3v1HsBlJM",
-   "views": 325,
+   "views": 326,
    "durata": 917
   },
   {
@@ -238,7 +238,7 @@
   {
    "titolo": "10 Castelli Medievali Italiani Ancora Abitati",
    "link": "https://www.youtube.com/watch?v=a3p-B1Us0LU",
-   "views": 320,
+   "views": 322,
    "durata": 1264
   },
   {
@@ -286,7 +286,7 @@
   {
    "titolo": "Vivere nel 1980 Era Davvero Meglio? Il Confronto con il 2026",
    "link": "https://www.youtube.com/watch?v=BEBmIcg0BjY",
-   "views": 273,
+   "views": 276,
    "durata": 810
   },
   {
@@ -304,7 +304,7 @@
   {
    "titolo": "Bastano 600€ al mese per vivere in questi borghi di mare in Italia...",
    "link": "https://www.youtube.com/watch?v=EwbETbr3_Wo",
-   "views": 6200,
+   "views": 6300,
    "durata": 689
   },
   {
@@ -385,7 +385,8 @@
    "pubblicato": "2026-11-30",
    "views": {
     "1g": 93,
-    "3g": 124
+    "3g": 124,
+    "7g": 144
    }
   },
   {
@@ -540,6 +541,28 @@
    ],
    "views": null,
    "pubblicato": null
+  },
+  {
+   "data": "2026-12-07",
+   "formato": "Classifica",
+   "argomento": "I 10 Paesi che producono più vino al mondo nel 2026 (OIV, prime stime del 18/11/2026): Italia 41,0, Francia 36,5, Spagna 32,6, Stati Uniti 19,0, Sudafrica 11,3, Argentina 9,7, Cile 9,5, Australia 9,1, Germania 8,0, Portogallo 6,7 milioni di ettolitri; Francia prima nel 2023; paesaggi Unesco di Langhe-Roero-Monferrato e Prosecco",
+   "titolo": "Vino: la Sfida tra Italia e Francia per il Primo Posto al Mondo",
+   "titoli_scartati": [
+    "I 10 Paesi che Producono più Vino al Mondo (Classifica 2026)",
+    "Vendemmia 2026: il Caldo ha Tagliato il Vino Italiano"
+   ],
+   "leva": "curiosità + rivalità Italia-Francia in forma di affermazione; tema orgoglio italiano nel mondo (come 'I 10 Paesi Che Amano Di Più l'Italia', 44.000 views)",
+   "esperimento": "leva del titolo: duello Italia-Francia invece della lista neutra",
+   "durata": 620,
+   "durata_nota": "stima a 143 parole/min (1.462 parole di voce): voce non ancora generata",
+   "stato": "copione, foto, storyboard, anteprime e miniature pronti; manca la voce (LUMENON_API_KEY assente nell'ambiente cloud il 7/12, ottavo giorno)",
+   "fonti": [
+    "OIV World Wine Production Outlook, prime stime 2026 (18/11/2026)",
+    "Fondazione Migrantes RIM 2026",
+    "Wikipedia it: Langhe-Roero e Monferrato; Colline del Prosecco; Stellenbosch; Mendoza"
+   ],
+   "views": null,
+   "pubblicato": null
   }
  ],
  "idee_usate": [
@@ -627,6 +650,21 @@
    "data": "2026-12-06",
    "link": "nostro canale",
    "nota": "Classifica Dei Paesi Europei - Dalla Più Povera Alla Più Ricca (69.000) e I 10 Paesi Più Ricchi d'Europa (60.000): tema ricchezza in Europa"
+  },
+  {
+   "data": "2026-12-07",
+   "link": "https://www.oiv.int/press/oiv-releases-2026-world-wine-production-first-estimates",
+   "nota": "dati appena usciti (18/11/2026): prime stime OIV della produzione mondiale di vino 2026, classifica per Paese"
+  },
+  {
+   "data": "2026-12-07",
+   "link": "nostro canale",
+   "nota": "I 10 Paesi Che Amano Di Più l'Italia (44.000 views) e I 15 Paesi che Amano di Più il Cibo Italiano: orgoglio italiano nel mondo"
+  },
+  {
+   "data": "2026-12-07",
+   "link": "https://www.youtube.com/watch?v=vltdtVQurj0",
+   "nota": "La Familia Italiana, 'Quale regione d'Italia ha più DNA GRECO?', 178.000 views, x36: classifiche di identità italiana tirano (outlier della ricerca del 7/12)"
   }
  ],
  "esperimenti": [
@@ -636,7 +674,7 @@
    "variabile": "ritmo loading bar",
    "ipotesi": "le prime posizioni veloci fanno sentire il video rapido e la retention resta alta fino al podio",
    "misura": "views 7g vs mediana delle nostre classifiche; retention da YouTube Studio se Khadim la condivide",
-   "esito": null
+   "esito": "7/12/2026: views a 7 giorni 144 (pubblicato il 30/11 come 'I 10 Paesi Che Evadono Più Tasse in Europa.'). Mediana delle ultime 11 classifiche del canale (views totali): 145. Risultato in linea con la mediana, nessun effetto misurabile del ritmo 'loading bar' sulle views. Senza retention da YouTube Studio l'esperimento resta non concluso: tenere il ritmo come scelta di base finché non arrivano altri dati."
   },
   {
    "data": "2026-11-30",
@@ -693,6 +731,14 @@
    "ipotesi": "sul tema ricchezza, un titolo che dice cosa è successo all'Italia porta più clic (CTR) e più views a 7 giorni della classifica neutra",
    "misura": "views 7g vs mediana delle nostre classifiche",
    "esito": null
+  },
+  {
+   "data": "2026-12-07",
+   "video": "Vino: la Sfida tra Italia e Francia per il Primo Posto al Mondo",
+   "variabile": "leva del titolo: rivalità Italia-Francia (curiosità, affermazione senza svelare il vincitore) invece di 'I 10 Paesi che... (Classifica 2026)'",
+   "ipotesi": "per il pubblico 55+ la sfida con i vicini francesi su un orgoglio italiano (il vino) porta più clic della lista neutra; il loop 'chi vince?' resta aperto fino al primo posto",
+   "misura": "views 7g vs mediana delle nostre classifiche; CTR se Khadim lo condivide",
+   "esito": null
   }
  ],
  "cosa_funziona": {
@@ -714,6 +760,10 @@
   {
    "data": "2026-12-06",
    "nota": "Settimo giorno senza LUMENON_API_KEY: sette video pronti senza voce (30/11-6/12). Video IVA a 140 views a 6 giorni (esito a 7 giorni domani). Commenti YouTube di nuovo bloccati dal controllo anti-bot (il 5/12 funzionavano)."
+  },
+  {
+   "data": "2026-12-07",
+   "nota": "Ottavo giorno senza LUMENON_API_KEY: otto video pronti senza voce (30/11-7/12). Esperimento IVA valutato a 7 giorni: 144 views, in linea con la mediana delle nostre classifiche recenti (145). Commenti YouTube bloccati dal controllo anti-bot. idee.py: 326 canali, 7.570 video, 1.007 outlier, molti fuori nicchia (calcio, film)."
   }
  ]
 }

@@ -1,0 +1,4392 @@
+{
+ "format": "16:9",
+ "crf": 21,
+ "maxrate": "4500k",
+ "gap": 0.05,
+ "tail": 1.2,
+ "crossfade": 0.4,
+ "fonti": "OIV World Wine Production Outlook, prime stime 2026 (18/11/2026); Fondazione Migrantes RIM 2026; Wikipedia",
+ "geoms": {
+  "usa": {
+   "country": "United States of America"
+  },
+  "v_switzerland": {
+   "country": "Switzerland"
+  },
+  "france": {
+   "country": "France",
+   "bbox": [
+    -6,
+    41,
+    10,
+    52
+   ]
+  },
+  "southafrica": {
+   "country": "South Africa"
+  },
+  "romania": {
+   "country": "Romania"
+  },
+  "v_spain": {
+   "country": "Spain"
+  },
+  "russia": {
+   "country": "Russia"
+  },
+  "v_croatia": {
+   "country": "Croatia"
+  },
+  "australia": {
+   "country": "Australia"
+  },
+  "spain": {
+   "country": "Spain"
+  },
+  "argentina": {
+   "country": "Argentina"
+  },
+  "v_austria": {
+   "country": "Austria"
+  },
+  "germany": {
+   "country": "Germany"
+  },
+  "v_southafrica": {
+   "country": "South Africa"
+  },
+  "v_slovenia": {
+   "country": "Slovenia"
+  },
+  "china": {
+   "country": "China"
+  },
+  "v_france": {
+   "country": "France",
+   "bbox": [
+    -6,
+    41,
+    10,
+    52
+   ]
+  },
+  "portugal": {
+   "country": "Portugal"
+  },
+  "v_italy": {
+   "country": "Italy"
+  },
+  "italy": {
+   "country": "Italy"
+  },
+  "chile": {
+   "country": "Chile"
+  }
+ },
+ "scenes": [
+  {
+   "text": "Ogni anno, in mezzo mondo, si raccoglie l'uva. E alla fine qualcuno fa i conti: chi ha prodotto più vino?",
+   "tts": "Ogni anno, in mezzo mondo, si raccoglie l'uva. E alla fine qualcuno fa i conti: chi ha prodotto più vino?",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10,
+     20,
+     1.9,
+     0.1
+    ],
+    [
+     0.1,
+     10,
+     15,
+     2.7,
+     2.4
+    ],
+    [
+     2.5,
+     10,
+     15,
+     3.0500000000000003,
+     6.491608391608391
+    ]
+   ],
+   "icons": [
+    {
+     "at": 3.36,
+     "emoji": "🍇",
+     "lonlat": [
+      10,
+      44
+     ],
+     "size": 110
+    },
+    {
+     "at": 7.99,
+     "emoji": "🍷",
+     "lonlat": [
+      -100,
+      38
+     ],
+     "size": 100
+    },
+    {
+     "at": 5.83,
+     "emoji": "🍷",
+     "lonlat": [
+      140,
+      -30
+     ],
+     "size": 90
+    }
+   ],
+   "sfx": [
+    [
+     0.05,
+     "riser",
+     -8
+    ],
+    [
+     7.99,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "A novembre l'OIV, l'Organizzazione internazionale della vigna e del vino, ha pubblicato le prime stime della vendemmia 2026.",
+   "tts": "A novembre l'o i vu, l'Organizzazione internazionale della vigna e del vino, ha pubblicato le prime stime della vendemmia duemilaventisei.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/vendemmia/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Anna.Massini / Wikimedia Commons, CC BY 4.0"
+    },
+    {
+     "photo": "foto/bordeaux/06.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Pascal MOULIN / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Saint-Émilion, Francia"
+    },
+    {
+     "photo": "foto/napa/03.jpg",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "motion": "in",
+     "credit": "Foto: Brocken Inaglory / Wikimedia Commons, CC BY-SA 3.0",
+     "tag": "Napa Valley, Stati Uniti"
+    },
+    {
+     "photo": "foto/douro/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Rosino / Wikimedia Commons, CC BY-SA 2.0",
+     "tag": "Valle del Douro, Portogallo"
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.73,
+     "text": "OIV · STIME 2026",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1427,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Nel mondo si sono prodotti circa 225 milioni di ettolitri di vino: più o meno come nel 2025, e per il quarto anno di fila sotto la media.",
+   "tts": "Nel mondo si sono prodotti circa duecentoventicinque milioni di ettolitri di vino: più o meno come nel duemilaventicinque, e per il quarto anno di fila sotto la media.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10,
+     15,
+     2.6,
+     0.1
+    ],
+    [
+     0.1,
+     10,
+     15,
+     2.9,
+     2.4
+    ],
+    [
+     2.5,
+     10,
+     15,
+     3.25,
+     9.848251748251748
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.32,
+     "text": "225 MILIONI DI ETTOLITRI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1263,
+      220
+     ],
+     "size": 74
+    }
+   ],
+   "sfx": [
+    [
+     2.32,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Oggi vediamo i dieci Paesi che ne producono di più, dal decimo al primo.",
+   "tts": "Oggi vediamo i dieci Paesi che ne producono di più, dal decimo al primo.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10,
+     15,
+     3.25
+    ],
+    [
+     0.1,
+     10,
+     12,
+     2.8,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     10,
+     12,
+     3.15,
+     4.5741258741258735
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.22,
+     "text": "TOP 10 DEL VINO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1404,
+      220
+     ],
+     "size": 90
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.8,
+     "emoji": "📍",
+     "lonlat": [
+      -9.183333,
+      38.7
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.02,
+     "emoji": "📍",
+     "lonlat": [
+      13.383333,
+      52.516667
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.24,
+     "emoji": "📍",
+     "lonlat": [
+      149.133333,
+      -35.3
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.46,
+     "emoji": "📍",
+     "lonlat": [
+      -70.650333,
+      -33.437833
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.68,
+     "emoji": "📍",
+     "lonlat": [
+      -58.371944,
+      -34.608333
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.9,
+     "emoji": "📍",
+     "lonlat": [
+      18.4227,
+      -33.9264
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.12,
+     "emoji": "📍",
+     "lonlat": [
+      -77.036667,
+      38.895111
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.34,
+     "emoji": "📍",
+     "lonlat": [
+      -3.703333,
+      40.416944
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.56,
+     "emoji": "📍",
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.78,
+     "emoji": "📍",
+     "lonlat": [
+      12.482778,
+      41.893056
+     ],
+     "size": 54
+    }
+   ],
+   "sfx": [
+    [
+     1.22,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E per il primo posto c'è una sfida che dura da anni, proprio qui accanto a noi. Nel 2023 era finita in un modo. E quest'anno?",
+   "tts": "E per il primo posto c'è una sfida che dura da anni, proprio qui accanto a noi. Nel duemilaventitré era finita in un modo. E quest'anno?",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10,
+     30,
+     3.2,
+     0.1
+    ],
+    [
+     0.1,
+     5.5,
+     45.5,
+     5.0,
+     2.4
+    ],
+    [
+     2.5,
+     5.5,
+     45.5,
+     5.35,
+     9.00909090909091
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 5.21,
+     "alpha": 0.5
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.72,
+     "emoji": "❓",
+     "lonlat": [
+      3.0,
+      46.5
+     ],
+     "size": 100
+    },
+    {
+     "at": 10.03,
+     "emoji": "❓",
+     "lonlat": [
+      12.8,
+      42.6
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "text": "Decimo posto, sulla punta occidentale dell'Europa: il Portogallo, con 6,7 milioni di ettolitri.",
+   "tts": "Decimo posto, sulla punta occidentale dell'Europa: il Portogallo, con sei virgola sette milioni di ettolitri.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     5,
+     44,
+     4.4,
+     0.1
+    ],
+    [
+     0.1,
+     -8.0,
+     39.7,
+     6.3,
+     2.4
+    ],
+    [
+     2.5,
+     -8.0,
+     39.7,
+     6.6499999999999995,
+     4.393706293706293
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "portugal",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 10",
+   "chapter_sub": "Portogallo",
+   "labels": [
+    {
+     "at": 4.04,
+     "text": "6,7 MILIONI DI HL",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1401,
+      350
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -9.183333,
+      38.7
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      -9.183333,
+      38.7
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.04,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Un ettolitro sono cento litri: quindi parliamo di circa 670 milioni di litri di vino.",
+   "tts": "Un ettolitro sono cento litri: quindi parliamo di circa seicentosettanta milioni di litri di vino.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -8.0,
+     39.7,
+     6.6499999999999995
+    ],
+    [
+     0.1,
+     -8.0,
+     39.9,
+     6.6,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -8.0,
+     39.9,
+     6.949999999999999,
+     4.993706293706293
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "portugal",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.6,
+     "text": "≈ 670 MILIONI DI LITRI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1327,
+      220
+     ],
+     "size": 72
+    }
+   ],
+   "icons": [
+    {
+     "at": 1.54,
+     "emoji": "🍷",
+     "lonlat": [
+      -7.6,
+      40.4
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "E rispetto al 2025 la produzione portoghese è cresciuta del 12 per cento: le piogge dell'inverno hanno riempito di nuovo le riserve d'acqua dei terreni.",
+   "tts": "E rispetto al duemilaventicinque la produzione portoghese è cresciuta del dodici per cento: le piogge dell'inverno hanno riempito di nuovo le riserve d'acqua dei terreni.",
+   "style": "photo",
+   "photo": "foto/douro/06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Marco Varisco from Albany, New York, USA / Wikimedia Commons, CC BY-SA 2.0",
+   "tag": "Valle del Douro, Portogallo",
+   "labels": [
+    {
+     "at": 4.57,
+     "text": "+12% SUL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "sfx": [
+    [
+     4.57,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Sulla cartina, poco più a nord, c'è la città di Porto, alla foce del fiume Douro.",
+   "tts": "Sulla cartina, poco più a nord, c'è la città di Porto, alla foce del fiume Douro.",
+   "style": "street",
+   "camera": [
+    [
+     0,
+     -8.4,
+     40.6,
+     8.0,
+     0.1
+    ],
+    [
+     0.1,
+     -8.62,
+     41.15,
+     11.6,
+     2.4
+    ],
+    [
+     2.5,
+     -8.62,
+     41.15,
+     11.95,
+     4.813286713286713
+    ]
+   ],
+   "labels": [
+    {
+     "at": 3.98,
+     "text": "PORTO",
+     "lonlat": [
+      -8.633333,
+      41.15
+     ],
+     "dy": -60,
+     "size": 46
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -8.633333,
+      41.15
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -8.633333,
+      41.15
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Subito fuori dalla classifica c'è la Russia, con 5,4 milioni di ettolitri. Della Cina, invece, non ci sono ancora i dati del 2026: nel 2025 si era fermata a 2,2 milioni.",
+   "tts": "Subito fuori dalla classifica c'è la Russia, con cinque virgola quattro milioni di ettolitri. Della Cina, invece, non ci sono ancora i dati del duemilaventisei: nel duemilaventicinque si era fermata a due virgola due milioni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10,
+     45,
+     3.4,
+     0.1
+    ],
+    [
+     0.1,
+     75,
+     45,
+     2.9,
+     2.4
+    ],
+    [
+     2.5,
+     75,
+     45,
+     3.25,
+     12.785314685314686
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "russia",
+     "color": "tan",
+     "at": 2.41,
+     "alpha": 0.5
+    },
+    {
+     "geom": "china",
+     "color": "tan",
+     "at": 6.53,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.41,
+     "text": "RUSSIA 5,4",
+     "lonlat": [
+      60,
+      58
+     ],
+     "dy": -40,
+     "size": 42,
+     "tag": true,
+     "bg": "red"
+    },
+    {
+     "at": 6.53,
+     "text": "CINA: DATI 2026 N.D.",
+     "lonlat": [
+      103,
+      34
+     ],
+     "dy": -40,
+     "size": 40,
+     "tag": true,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "text": "Spostandoci verso il centro dell'Europa, nono posto: la Germania, con 8 milioni di ettolitri.",
+   "tts": "Spostandoci verso il centro dell'Europa, nono posto: la Germania, con otto milioni di ettolitri.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -8,
+     40,
+     4.6,
+     0.1
+    ],
+    [
+     0.1,
+     10.4,
+     51.0,
+     5.9,
+     2.4
+    ],
+    [
+     2.5,
+     10.4,
+     51.0,
+     6.25,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "portugal",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 9",
+   "chapter_sub": "Germania",
+   "labels": [
+    {
+     "at": 4.28,
+     "text": "8 MILIONI DI HL",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1454,
+      350
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      13.383333,
+      52.516667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      13.383333,
+      52.516667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.28,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "È il Paese più a nord di questa classifica. E rispetto al 2025 la sua produzione è cresciuta del 6 per cento.",
+   "tts": "È il Paese più a nord di questa classifica. E rispetto al duemilaventicinque la sua produzione è cresciuta del sei per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.4,
+     51.0,
+     5.9,
+     0.1
+    ],
+    [
+     0.1,
+     10.4,
+     51.2,
+     5.4,
+     2.4
+    ],
+    [
+     2.5,
+     10.4,
+     51.2,
+     5.75,
+     7.330769230769231
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 8.2,
+     "text": "+6% SUL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 1.26,
+     "emoji": "🧭",
+     "lonlat": [
+      10.4,
+      54.6
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Sulla cartina, qui vicino a Treviri, scorre la Mosella, tra colline coperte di vigne.",
+   "tts": "Sulla cartina, qui vicino a Treviri, scorre la Mosella, tra colline coperte di vigne.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.0,
+     50.5,
+     6.4,
+     0.1
+    ],
+    [
+     0.1,
+     6.9,
+     49.9,
+     8.6,
+     2.4
+    ],
+    [
+     2.5,
+     6.9,
+     49.9,
+     8.95,
+     3.9741258741258743
+    ]
+   ],
+   "labels": [
+    {
+     "at": 1.94,
+     "text": "TREVIRI",
+     "lonlat": [
+      6.63935,
+      49.75565
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 3.25,
+     "text": "MOSELLA",
+     "lonlat": [
+      7.15,
+      50.02
+     ],
+     "dy": -40,
+     "size": 40
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      6.63935,
+      49.75565
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      6.63935,
+      49.75565
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Anche in Germania l'estate è stata calda e secca. L'uva è maturata in fretta, e la vendemmia è arrivata molto presto.",
+   "tts": "Anche in Germania l'estate è stata calda e secca. L'uva è maturata in fretta, e la vendemmia è arrivata molto presto.",
+   "style": "photo",
+   "photo": "foto/mosel/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Berthold Werner / Wikimedia Commons, Public domain",
+   "tag": "Bernkastel-Kues, Mosella"
+  },
+  {
+   "text": "E tra i Paesi europei fuori dai primi dieci, la crescita più forte è della Romania: più 40 per cento rispetto al 2025.",
+   "tts": "E tra i Paesi europei fuori dai primi dieci, la crescita più forte è della Romania: più quaranta per cento rispetto al duemilaventicinque.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.4,
+     51.0,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     20.0,
+     46.5,
+     5.2,
+     2.4
+    ],
+    [
+     2.5,
+     20.0,
+     46.5,
+     5.55,
+     7.75034965034965
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "germany",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "romania",
+     "color": "orange",
+     "at": 5.24,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.24,
+     "text": "ROMANIA +40%",
+     "lonlat": [
+      25.0,
+      45.9
+     ],
+     "dy": -40,
+     "size": 42,
+     "tag": true,
+     "bg": "red"
+    }
+   ],
+   "sfx": [
+    [
+     6.15,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ora facciamo un salto dall'altra parte del mondo. Ottavo posto: l'Australia, con 9,1 milioni di ettolitri.",
+   "tts": "Ora facciamo un salto dall'altra parte del mondo. Ottavo posto: l'Australia, con nove virgola uno milioni di ettolitri.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     60,
+     10,
+     2.6,
+     0.1
+    ],
+    [
+     0.1,
+     134,
+     -27,
+     4.0,
+     2.4
+    ],
+    [
+     2.5,
+     134,
+     -27,
+     4.35,
+     5.652447552447553
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "australia",
+     "color": "red",
+     "at": 2.0,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 8",
+   "chapter_sub": "Australia",
+   "labels": [
+    {
+     "at": 5.14,
+     "text": "9,1 MILIONI DI HL",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1401,
+      350
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      149.133333,
+      -35.3
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      149.133333,
+      -35.3
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     5.14,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ed è il calo più forte tra i primi dieci: meno 19 per cento rispetto al 2025.",
+   "tts": "Ed è il calo più forte tra i primi dieci: meno diciannove per cento rispetto al duemilaventicinque.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     134,
+     -27,
+     4.35
+    ],
+    [
+     0.1,
+     134,
+     -28,
+     4.3,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     134,
+     -28,
+     4.6499999999999995,
+     5.832867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "australia",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.39,
+     "text": "-19% SUL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1489,
+      220
+     ],
+     "size": 84
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.58,
+     "emoji": "📉",
+     "lonlat": [
+      128,
+      -24
+     ],
+     "size": 100
+    }
+   ],
+   "sfx": [
+    [
+     3.39,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Quest'anno è mancata la pioggia, a fine primavera sono arrivate le gelate, poi le ondate di calore e in alcune zone perfino le alluvioni.",
+   "tts": "Quest'anno è mancata la pioggia, a fine primavera sono arrivate le gelate, poi le ondate di calore e in alcune zone perfino le alluvioni.",
+   "style": "photo",
+   "photo": "foto/barossa/05.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Olivier Lemoine (https://Photo-Terroir.fr) / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Barossa Valley, Australia"
+  },
+  {
+   "text": "Le vigne australiane stanno soprattutto nel sud del Paese: in Australia Meridionale, qui intorno ad Adelaide, e negli Stati di Victoria e del Nuovo Galles del Sud.",
+   "tts": "Le vigne australiane stanno soprattutto nel sud del Paese: in Australia Meridionale, qui intorno ad Adelaide, e negli Stati di Victoria e del Nuovo Galles del Sud.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     134,
+     -28,
+     4.3,
+     0.1
+    ],
+    [
+     0.1,
+     141,
+     -35,
+     5.3,
+     2.4
+    ],
+    [
+     2.5,
+     141,
+     -35,
+     5.6499999999999995,
+     9.428671328671328
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "australia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.35
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.95,
+     "text": "ADELAIDE",
+     "lonlat": [
+      138.601,
+      -34.916667
+     ],
+     "dy": -60,
+     "size": 44
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      138.601,
+      -34.916667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      138.601,
+      -34.916667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "E qui la vendemmia si chiude nella prima metà dell'anno: quando da noi è inverno o primavera, nell'emisfero sud si raccoglie l'uva.",
+   "tts": "E qui la vendemmia si chiude nella prima metà dell'anno: quando da noi è inverno o primavera, nell'emisfero sud si raccoglie l'uva.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     141,
+     -35,
+     4.0,
+     0.1
+    ],
+    [
+     0.1,
+     70,
+     2,
+     2.85,
+     2.4
+    ],
+    [
+     2.5,
+     70,
+     2,
+     3.2,
+     7.330769230769231
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "australia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "icons": [
+    {
+     "at": 5.14,
+     "emoji": "❄️",
+     "lonlat": [
+      12.5,
+      46
+     ],
+     "size": 90
+    },
+    {
+     "at": 8.95,
+     "emoji": "🍇",
+     "lonlat": [
+      134,
+      -26
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "text": "Nel complesso, l'emisfero sud ha prodotto 47 milioni di ettolitri: circa il 21 per cento del vino del mondo.",
+   "tts": "Nel complesso, l'emisfero sud ha prodotto quarantasette milioni di ettolitri: circa il ventuno per cento del vino del mondo.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     70,
+     2,
+     2.85,
+     0.1
+    ],
+    [
+     0.1,
+     40,
+     2,
+     2.8,
+     2.4
+    ],
+    [
+     2.5,
+     40,
+     2,
+     3.15,
+     6.072027972027971
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "australia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "chile",
+     "color": "orange",
+     "at": 0.6,
+     "alpha": 0.5
+    },
+    {
+     "geom": "argentina",
+     "color": "orange",
+     "at": 0.6,
+     "alpha": 0.5
+    },
+    {
+     "geom": "southafrica",
+     "color": "orange",
+     "at": 0.6,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.59,
+     "text": "EMISFERO SUD ≈ 21%",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1434,
+      220
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Settimo posto, in Sud America: il Cile, con 9,5 milioni di ettolitri.",
+   "tts": "Settimo posto, in Sud America: il Cile, con nove virgola cinque milioni di ettolitri.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -30,
+     -20,
+     2.8,
+     0.1
+    ],
+    [
+     0.1,
+     -71.0,
+     -35.5,
+     4.6,
+     2.4
+    ],
+    [
+     2.5,
+     -71.0,
+     -35.5,
+     4.949999999999999,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "australia",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "chile",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 7",
+   "chapter_sub": "Cile",
+   "labels": [
+    {
+     "at": 3.04,
+     "text": "9,5 MILIONI DI HL",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1401,
+      350
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -70.650333,
+      -33.437833
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      -70.650333,
+      -33.437833
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.04,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Il Cile è una striscia di terra lunghissima, stretta tra le Ande e l'oceano Pacifico.",
+   "tts": "Il Cile è una striscia di terra lunghissima, stretta tra le Ande e l'oceano Pacifico.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -71.0,
+     -35.5,
+     4.6,
+     0.1
+    ],
+    [
+     0.1,
+     -71.0,
+     -33.0,
+     4.0,
+     2.4
+    ],
+    [
+     2.5,
+     -71.0,
+     -33.0,
+     4.35,
+     4.393706293706293
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "chile",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.44,
+     "text": "ANDE",
+     "lonlat": [
+      -68.5,
+      -30.0
+     ],
+     "dy": 0,
+     "size": 40
+    },
+    {
+     "at": 5.63,
+     "text": "OCEANO PACIFICO",
+     "lonlat": [
+      -80.0,
+      -33.0
+     ],
+     "dy": 0,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "text": "Quest'anno la produzione è risalita del 13 per cento. Ma per il terzo anno di fila resta bassa, per il caldo e la scarsità d'acqua.",
+   "tts": "Quest'anno la produzione è risalita del tredici per cento. Ma per il terzo anno di fila resta bassa, per il caldo e la scarsità d'acqua.",
+   "style": "photo",
+   "photo": "foto/chile/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Psommaruga / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Valle di Colchagua, Cile",
+   "labels": [
+    {
+     "at": 3.09,
+     "text": "+13% SUL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "E qui, sulla cartina, c'è la capitale, Santiago, con le vigne tutto intorno nelle valli tra le montagne.",
+   "tts": "E qui, sulla cartina, c'è la capitale, Santiago, con le vigne tutto intorno nelle valli tra le montagne.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -71.0,
+     -34.0,
+     6.0,
+     0.1
+    ],
+    [
+     0.1,
+     -70.65,
+     -33.44,
+     8.4,
+     2.4
+    ],
+    [
+     2.5,
+     -70.65,
+     -33.44,
+     8.75,
+     5.652447552447553
+    ]
+   ],
+   "labels": [
+    {
+     "at": 2.83,
+     "text": "SANTIAGO",
+     "lonlat": [
+      -70.650333,
+      -33.437833
+     ],
+     "dy": -60,
+     "size": 46
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -70.650333,
+      -33.437833
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -70.650333,
+      -33.437833
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Sesto posto, appena dall'altra parte delle Ande: l'Argentina, con 9,7 milioni di ettolitri.",
+   "tts": "Sesto posto, appena dall'altra parte delle Ande: l'Argentina, con nove virgola sette milioni di ettolitri.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -70.6,
+     -33.4,
+     6.0,
+     0.1
+    ],
+    [
+     0.1,
+     -65.5,
+     -36.0,
+     4.4,
+     2.4
+    ],
+    [
+     2.5,
+     -65.5,
+     -36.0,
+     4.75,
+     4.393706293706293
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "chile",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "argentina",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 6",
+   "chapter_sub": "Argentina",
+   "labels": [
+    {
+     "at": 3.92,
+     "text": "9,7 MILIONI DI HL",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1401,
+      350
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -58.371944,
+      -34.608333
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      -58.371944,
+      -34.608333
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.92,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Al Cile mancano appena duecentomila ettolitri per superarla.",
+   "tts": "Al Cile mancano appena duecentomila ettolitri per superarla.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -65.5,
+     -36.0,
+     4.75
+    ],
+    [
+     0.1,
+     -68.5,
+     -34.0,
+     5.0,
+     1.3426573426573427
+    ],
+    [
+     1.4426573426573428,
+     -68.5,
+     -34.0,
+     5.35,
+     2.5139860139860137
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "chile",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "argentina",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.29,
+     "text": "DIFFERENZA: 0,2 MILIONI",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1349,
+      220
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "La regione del vino più importante è Mendoza, ai piedi delle Ande. E quest'anno proprio lì gelate e grandine hanno colpito le vigne: la produzione argentina è scesa del 10 per cento.",
+   "tts": "La regione del vino più importante è Mendoza, ai piedi delle Ande. E quest'anno proprio lì gelate e grandine hanno colpito le vigne: la produzione argentina è scesa del dieci per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -66,
+     -34,
+     5.4,
+     0.1
+    ],
+    [
+     0.1,
+     -68.84,
+     -32.89,
+     8.0,
+     2.4
+    ],
+    [
+     2.5,
+     -68.84,
+     -32.89,
+     8.35,
+     11.526573426573426
+    ]
+   ],
+   "labels": [
+    {
+     "at": 2.69,
+     "text": "MENDOZA",
+     "lonlat": [
+      -68.844444,
+      -32.889722
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 12.27,
+     "text": "-10% SUL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -68.844444,
+      -32.889722
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -68.844444,
+      -32.889722
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Ogni anno, a Mendoza, si celebra la Festa della Vendemmia, e si incorona perfino una regina della vendemmia.",
+   "tts": "Ogni anno, a Mendoza, si celebra la Festa della Vendemmia, e si incorona perfino una regina della vendemmia.",
+   "style": "photo",
+   "photo": "foto/mendoza/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Beatrice Murch / Wikimedia Commons, CC BY-SA 2.0",
+   "tag": "Mendoza, Argentina"
+  },
+  {
+   "text": "E in Argentina l'Italia è di casa: secondo la Fondazione Migrantes, ci vivono più di un milione di cittadini italiani. Nessun altro Paese al mondo ne ha di più.",
+   "tts": "E in Argentina l'Italia è di casa: secondo la Fondazione Migrantes, ci vivono più di un milione di cittadini italiani. Nessun altro Paese al mondo ne ha di più.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -30,
+     10,
+     2.6,
+     0.1
+    ],
+    [
+     0.1,
+     -62,
+     -35,
+     4.2,
+     2.4
+    ],
+    [
+     2.5,
+     -62,
+     -35,
+     4.55,
+     10.267832167832166
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "argentina",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.46,
+     "text": "+1 MILIONE DI ITALIANI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1341,
+      220
+     ],
+     "size": 70
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.8,
+     "emoji": "🇮🇹",
+     "lonlat": [
+      -61,
+      -33
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Quinto posto: il Sudafrica, con 11,3 milioni di ettolitri.",
+   "tts": "Quinto posto: il Sudafrica, con undici virgola tre milioni di ettolitri.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -40,
+     -25,
+     2.8,
+     0.1
+    ],
+    [
+     0.1,
+     24.0,
+     -29.5,
+     5.2,
+     2.307692307692308
+    ],
+    [
+     2.407692307692308,
+     24.0,
+     -29.5,
+     5.55,
+     2.807692307692308
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "argentina",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "chile",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "southafrica",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 5",
+   "chapter_sub": "Sudafrica",
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "11,3 MILIONI DI HL",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1374,
+      350
+     ],
+     "size": 80
+    }
+   ],
+   "sfx": [
+    [
+     2.05,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "È la vendemmia più abbondante degli ultimi dieci anni. E con questa il Sudafrica ha superato Argentina e Australia: oggi è il primo produttore dell'emisfero sud.",
+   "tts": "È la vendemmia più abbondante degli ultimi dieci anni. E con questa il Sudafrica ha superato Argentina e Australia: oggi è il primo produttore dell'emisfero sud.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     24.0,
+     -29.5,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     40,
+     2,
+     2.8,
+     2.4
+    ],
+    [
+     2.5,
+     40,
+     2,
+     3.15,
+     9.00909090909091
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "southafrica",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "argentina",
+     "color": "tan",
+     "at": 6.3,
+     "alpha": 0.5
+    },
+    {
+     "geom": "australia",
+     "color": "tan",
+     "at": 7.11,
+     "alpha": 0.5
+    },
+    {
+     "geom": "chile",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.91,
+     "text": "RECORD DA 10 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1423,
+      220
+     ],
+     "size": 76
+    }
+   ],
+   "icons": [
+    {
+     "at": 8.54,
+     "emoji": "🏆",
+     "lonlat": [
+      24,
+      -24
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "text": "Merito di un inizio di stagione favorevole, e delle piogge di febbraio, che hanno dato acqua alle vigne.",
+   "tts": "Merito di un inizio di stagione favorevole, e delle piogge di febbraio, che hanno dato acqua alle vigne.",
+   "style": "photo",
+   "photo": "foto/stellenbosch/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Matthias Bethke / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Stellenbosch, Sudafrica",
+   "labels": [
+    {
+     "at": 4.5,
+     "text": "+10% SUL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "La zona del vino più importante è vicino a Città del Capo: è il distretto delle Cape Winelands, con Stellenbosch, Paarl e Franschhoek.",
+   "tts": "La zona del vino più importante è vicino a Città del Capo: è il distretto delle Cape Winelands, con Stellenbosch, Paarl e Franschhoek.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     21,
+     -32,
+     6.0,
+     0.1
+    ],
+    [
+     0.1,
+     18.75,
+     -33.85,
+     8.6,
+     2.4
+    ],
+    [
+     2.5,
+     18.75,
+     -33.85,
+     8.95,
+     7.75034965034965
+    ]
+   ],
+   "labels": [
+    {
+     "at": 3.1,
+     "text": "CITTÀ DEL CAPO",
+     "lonlat": [
+      18.4227,
+      -33.9264
+     ],
+     "dy": -60,
+     "size": 42
+    },
+    {
+     "at": 7.2,
+     "text": "STELLENBOSCH",
+     "lonlat": [
+      18.86,
+      -33.92
+     ],
+     "dy": 60,
+     "size": 40
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      18.4227,
+      -33.9264
+     ],
+     "size": 70
+    },
+    {
+     "at": 0.9,
+     "emoji": "📍",
+     "lonlat": [
+      18.86,
+      -33.92
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      18.4227,
+      -33.9264
+     ],
+     "r": 40,
+     "pulse": true
+    },
+    {
+     "at": 1.1,
+     "lonlat": [
+      18.86,
+      -33.92
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Stellenbosch fu fondata nel 1679 dal governatore olandese Simon van der Stel. Poi arrivarono anche i francesi ugonotti, e furono soprattutto loro a cominciare a coltivare la vite nella valle.",
+   "tts": "Stellenbosch fu fondata nel milleseicentosettantanove dal governatore olandese Simon van der Stel. Poi arrivarono anche i francesi ugonotti, e furono soprattutto loro a cominciare a coltivare la vite nella valle.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_southafrica"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "1679",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     18.86,
+     -33.9,
+     6.6,
+     0.6
+    ],
+    [
+     0.6,
+     18.9,
+     -33.9,
+     7.0,
+     11.987412587412587
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "STELLENBOSCH",
+     "lonlat": [
+      18.86,
+      -33.92
+     ],
+     "dy": -50,
+     "size": 56,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Quarto posto, con un bel salto in avanti: gli Stati Uniti, con 19 milioni di ettolitri.",
+   "tts": "Quarto posto, con un bel salto in avanti: gli Stati Uniti, con diciannove milioni di ettolitri.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -30,
+     10,
+     2.6,
+     0.1
+    ],
+    [
+     0.1,
+     -98,
+     39,
+     3.9,
+     2.4
+    ],
+    [
+     2.5,
+     -98,
+     39,
+     4.25,
+     4.813286713286713
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "southafrica",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "usa",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 4",
+   "chapter_sub": "Stati Uniti",
+   "labels": [
+    {
+     "at": 4.45,
+     "text": "19 MILIONI DI HL",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1427,
+      350
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -77.036667,
+      38.895111
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      -77.036667,
+      38.895111
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.45,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Lo Stato del vino è la California: secondo l'OIV è la principale zona di produzione del Paese.",
+   "tts": "Lo Stato del vino è la California: secondo l'o i vu è la principale zona di produzione del Paese.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -98,
+     39,
+     3.9,
+     0.1
+    ],
+    [
+     0.1,
+     -119.5,
+     37.0,
+     5.6,
+     2.4
+    ],
+    [
+     2.5,
+     -119.5,
+     37.0,
+     5.949999999999999,
+     5.232867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "usa",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.75,
+     "text": "CALIFORNIA",
+     "lonlat": [
+      -119.5,
+      37.2
+     ],
+     "dy": 0,
+     "size": 50
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.99,
+     "emoji": "🍇",
+     "lonlat": [
+      -121,
+      39.5
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Qui siamo nella valle di Napa, a nord di San Francisco: una delle mete del turismo del vino più conosciute d'America.",
+   "tts": "Qui siamo nella valle di Napa, a nord di San Francisco: una delle mete del turismo del vino più conosciute d'America.",
+   "style": "photo",
+   "photo": "foto/napa/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Brocken Inaglory / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Napa Valley, California"
+  },
+  {
+   "text": "Ma per il terzo anno di fila la vendemmia americana è stata piccola: meno 5 per cento rispetto al 2025, e il 18 per cento sotto la media degli ultimi cinque anni.",
+   "tts": "Ma per il terzo anno di fila la vendemmia americana è stata piccola: meno cinque per cento rispetto al duemilaventicinque, e il diciotto per cento sotto la media degli ultimi cinque anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -120,
+     37.5,
+     6.0,
+     0.1
+    ],
+    [
+     0.1,
+     -122.3,
+     38.3,
+     8.4,
+     2.4
+    ],
+    [
+     2.5,
+     -122.3,
+     38.3,
+     8.75,
+     11.526573426573426
+    ]
+   ],
+   "labels": [
+    {
+     "at": 3.02,
+     "text": "NAPA",
+     "lonlat": [
+      -122.298889,
+      38.304722
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 5.31,
+     "text": "-5% SUL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 76
+    },
+    {
+     "at": 9.19,
+     "text": "-18% SULLA MEDIA",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      340
+     ],
+     "size": 66
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -122.298889,
+      38.304722
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -122.298889,
+      38.304722
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "La pioggia e il vento forte sono arrivati proprio quando le viti erano in fiore.",
+   "tts": "La pioggia e il vento forte sono arrivati proprio quando le viti erano in fiore.",
+   "style": "photo",
+   "photo": "foto/napa/05.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Rhododendrites / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Napa Valley, California"
+  },
+  {
+   "text": "E dal quarto al terzo posto il salto è grande: più di 13 milioni di ettolitri.",
+   "tts": "E dal quarto al terzo posto il salto è grande: più di tredici milioni di ettolitri.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -98,
+     39,
+     3.6,
+     0.1
+    ],
+    [
+     0.1,
+     -45,
+     40,
+     3.0,
+     2.4
+    ],
+    [
+     2.5,
+     -45,
+     40,
+     3.35,
+     4.813286713286713
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "usa",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 2.51,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.37,
+     "text": "+13,6 MILIONI DI HL",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1411,
+      220
+     ],
+     "size": 70
+    }
+   ],
+   "sfx": [
+    [
+     2.51,
+     "riser",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Torniamo in Europa. Terzo posto: la Spagna, con 32,6 milioni di ettolitri.",
+   "tts": "Torniamo in Europa. Terzo posto: la Spagna, con trentadue virgola sei milioni di ettolitri.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -30,
+     40,
+     3.4,
+     0.1
+    ],
+    [
+     0.1,
+     -3.7,
+     40.2,
+     5.9,
+     2.4
+    ],
+    [
+     2.5,
+     -3.7,
+     40.2,
+     6.25,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "portugal",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 3",
+   "chapter_sub": "Spagna",
+   "labels": [
+    {
+     "at": 3.1,
+     "text": "32,6 MILIONI DI HL",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1374,
+      350
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -3.703333,
+      40.416944
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      -3.703333,
+      40.416944
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.1,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Rispetto al 2025 è cresciuta del 13 per cento: quasi quattro milioni di ettolitri in più.",
+   "tts": "Rispetto al duemilaventicinque è cresciuta del tredici per cento: quasi quattro milioni di ettolitri in più.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.7,
+     40.2,
+     6.25
+    ],
+    [
+     0.1,
+     -3.7,
+     40.3,
+     6.2,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -3.7,
+     40.3,
+     6.55,
+     5.413286713286713
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.92,
+     "text": "+13% SUL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.05,
+     "emoji": "📈",
+     "lonlat": [
+      -4.5,
+      41.5
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "text": "E tra i primi quattro della classifica, è l'unico Paese con una vendemmia sopra la media degli ultimi cinque anni.",
+   "tts": "E tra i primi quattro della classifica, è l'unico Paese con una vendemmia sopra la media degli ultimi cinque anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.7,
+     40.3,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     -30,
+     40,
+     2.9,
+     2.4
+    ],
+    [
+     2.5,
+     -30,
+     40,
+     3.25,
+     6.491608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "france",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "usa",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.24,
+     "text": "SPAGNA +2% SULLA MEDIA",
+     "lonlat": [
+      -3.7,
+      40.3
+     ],
+     "dy": -40,
+     "size": 38,
+     "tag": true,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "text": "Una ripresa che arriva dopo tre vendemmie piccole, colpite dalla siccità.",
+   "tts": "Una ripresa che arriva dopo tre vendemmie piccole, colpite dalla siccità.",
+   "style": "photo",
+   "photo": "foto/rioja/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Nicolás Pérez Gimilio / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "La Rioja, Spagna"
+  },
+  {
+   "text": "Qui siamo nella Rioja, nel nord della Spagna, intorno a Logroño.",
+   "tts": "Qui siamo nella Rioja, nel nord della Spagna, intorno a Logroño.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.2,
+     41.5,
+     6.8,
+     0.1
+    ],
+    [
+     0.1,
+     -2.45,
+     42.47,
+     9.6,
+     2.307692307692308
+    ],
+    [
+     2.407692307692308,
+     -2.45,
+     42.47,
+     9.95,
+     2.807692307692308
+    ]
+   ],
+   "labels": [
+    {
+     "at": 4.04,
+     "text": "LOGROÑO",
+     "lonlat": [
+      -2.45,
+      42.466667
+     ],
+     "dy": -60,
+     "size": 46
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -2.45,
+      42.466667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -2.45,
+      42.466667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "E anche in Spagna il caldo ha anticipato tutto: secondo l'OIV, è stata una delle vendemmie più precoci di sempre.",
+   "tts": "E anche in Spagna il caldo ha anticipato tutto: secondo l'o i vu, è stata una delle vendemmie più precoci di sempre.",
+   "style": "photo",
+   "photo": "foto/lamancha/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Adan Israel / Wikimedia Commons, Public domain",
+   "tag": "Castiglia-La Mancia, Spagna"
+  },
+  {
+   "text": "Restano due Paesi. E la sfida per il primo posto, come quasi ogni anno, è tra noi e i nostri vicini.",
+   "tts": "Restano due Paesi. E la sfida per il primo posto, come quasi ogni anno, è tra noi e i nostri vicini.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.7,
+     40.4,
+     5.4,
+     0.1
+    ],
+    [
+     0.1,
+     6.5,
+     45.0,
+     5.0,
+     2.4
+    ],
+    [
+     2.5,
+     6.5,
+     45.0,
+     5.35,
+     6.911188811188811
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 0.6,
+     "alpha": 0.5
+    },
+    {
+     "geom": "spain",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    }
+   ],
+   "icons": [
+    {
+     "at": 3.26,
+     "emoji": "❓",
+     "lonlat": [
+      2.5,
+      46.6
+     ],
+     "size": 100
+    },
+    {
+     "at": 8.19,
+     "emoji": "❓",
+     "lonlat": [
+      12.8,
+      42.6
+     ],
+     "size": 100
+    }
+   ],
+   "sfx": [
+    [
+     2.11,
+     "riser",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Secondo posto: la Francia, con 36,5 milioni di ettolitri.",
+   "tts": "Secondo posto: la Francia, con trentasei virgola cinque milioni di ettolitri.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     6.5,
+     45.0,
+     4.6,
+     0.1
+    ],
+    [
+     0.1,
+     2.4,
+     46.6,
+     5.8,
+     2.307692307692308
+    ],
+    [
+     2.407692307692308,
+     2.4,
+     46.6,
+     6.1499999999999995,
+     2.807692307692308
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "spain",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 2",
+   "chapter_sub": "Francia",
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "36,5 MILIONI DI HL",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1374,
+      350
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     1.86,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Rispetto al 2025 è cresciuta un poco, del 2 per cento. Ma per il terzo anno di fila la vendemmia francese resta bassa: il 10 per cento sotto la media degli ultimi cinque anni.",
+   "tts": "Rispetto al duemilaventicinque è cresciuta un poco, del due per cento. Ma per il terzo anno di fila la vendemmia francese resta bassa: il dieci per cento sotto la media degli ultimi cinque anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.4,
+     46.6,
+     6.1499999999999995
+    ],
+    [
+     0.1,
+     2.4,
+     46.7,
+     6.1,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     2.4,
+     46.7,
+     6.449999999999999,
+     12.965734265734264
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.12,
+     "text": "+2% SUL 2025",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 76
+    },
+    {
+     "at": 10.15,
+     "text": "-10% SULLA MEDIA",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      340
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Secondo il servizio europeo Copernicus, quella del 2026 è stata l'estate più calda mai registrata nell'Europa occidentale.",
+   "tts": "Secondo il servizio europeo Copernicus, quella del duemilaventisei è stata l'estate più calda mai registrata nell'Europa occidentale.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.4,
+     46.7,
+     6.0,
+     0.1
+    ],
+    [
+     0.1,
+     3.0,
+     46.0,
+     4.9,
+     2.4
+    ],
+    [
+     2.5,
+     3.0,
+     46.0,
+     5.25,
+     5.232867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "spain",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "portugal",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "icons": [
+    {
+     "at": 4.13,
+     "emoji": "🌡️",
+     "lonlat": [
+      2.0,
+      47.5
+     ],
+     "size": 110
+    }
+   ]
+  },
+  {
+   "text": "L'estate del 2026 in Francia è stata caldissima: secondo Météo-France, tra giugno e agosto le temperature sono state 3,6 gradi sopra la media degli anni dal 1991 al 2020.",
+   "tts": "L'estate del duemilaventisei in Francia è stata caldissima: secondo Meteo France, tra giugno e agosto le temperature sono state tre virgola sei gradi sopra la media degli anni dal millenovecentonovantuno al duemilaventi.",
+   "style": "photo",
+   "photo": "foto/bordeaux/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Adam Baker / Wikimedia Commons, CC BY 2.0",
+   "tag": "Saint-Émilion, Francia",
+   "labels": [
+    {
+     "at": 7.57,
+     "text": "+3,6 °C D'ESTATE",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1427,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "sfx": [
+    [
+     7.57,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Qui siamo a Saint-Émilion, vicino a Bordeaux, nel sud-ovest della Francia.",
+   "tts": "Qui siamo a Saint-Émilion, vicino a Bordeaux, nel sud-ovest della Francia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     1.5,
+     46.0,
+     6.0,
+     0.1
+    ],
+    [
+     0.1,
+     -0.4,
+     44.9,
+     8.4,
+     2.307692307692308
+    ],
+    [
+     2.407692307692308,
+     -0.4,
+     44.9,
+     8.75,
+     2.807692307692308
+    ]
+   ],
+   "labels": [
+    {
+     "at": 2.25,
+     "text": "BORDEAUX",
+     "lonlat": [
+      -0.578334,
+      44.838611
+     ],
+     "dy": -60,
+     "size": 46
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -0.578334,
+      44.838611
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -0.578334,
+      44.838611
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "E poco più in alto sulla cartina, a est di Parigi, c'è la Champagne.",
+   "tts": "E poco più in alto sulla cartina, a est di Parigi, c'è la Champagne.",
+   "style": "photo",
+   "photo": "foto/champagne/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: INRA DIST from France / Wikimedia Commons, CC BY 2.0",
+   "tag": "Hautvillers, Champagne"
+  },
+  {
+   "text": "Una volta, però, il primo posto era loro. Nel 2023 la Francia aveva prodotto 47,2 milioni di ettolitri, e l'Italia solo 38,3.",
+   "tts": "Una volta, però, il primo posto era loro. Nel duemilaventitré la Francia aveva prodotto quarantasette virgola due milioni di ettolitri, e l'Italia solo trentotto virgola tre.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_france",
+    "v_italy",
+    "v_spain",
+    "v_switzerland"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2023",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     6.894439367138168,
+     45.0,
+     5.199999999999999,
+     0.6
+    ],
+    [
+     0.6,
+     7.0,
+     45.0,
+     5.6,
+     10.30909090909091
+    ]
+   ],
+   "labels": [
+    {
+     "at": 4.08,
+     "text": "FRANCIA 47,2",
+     "lonlat": [
+      2.4,
+      46.8
+     ],
+     "dy": 0,
+     "size": 54,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 8.78,
+     "text": "ITALIA 38,3",
+     "lonlat": [
+      12.6,
+      42.8
+     ],
+     "dy": 0,
+     "size": 54,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Quest'anno, invece, alla Francia mancano 4,5 milioni di ettolitri per il primo posto.",
+   "tts": "Quest'anno, invece, alla Francia mancano quattro virgola cinque milioni di ettolitri per il primo posto.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     7.0,
+     45.0,
+     4.8,
+     0.1
+    ],
+    [
+     0.1,
+     7.0,
+     45.0,
+     5.2,
+     2.4
+    ],
+    [
+     2.5,
+     7.0,
+     45.0,
+     5.55,
+     4.393706293706293
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.48,
+     "text": "-4,5 MILIONI DI HL",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1374,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "sfx": [
+    [
+     5.57,
+     "riser",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Primo posto: l'Italia, con 41 milioni di ettolitri. Il nostro Paese è il primo produttore di vino al mondo.",
+   "tts": "Primo posto: l'Italia, con quarantuno milioni di ettolitri. Il nostro Paese è il primo produttore di vino al mondo.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     7.0,
+     45.0,
+     4.6,
+     0.1
+    ],
+    [
+     0.1,
+     12.5,
+     42.4,
+     5.8,
+     2.4
+    ],
+    [
+     2.5,
+     12.5,
+     42.4,
+     6.1499999999999995,
+     6.072027972027971
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "france",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "spain",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 1.8,
+     "alpha": 0.75
+    }
+   ],
+   "chapter": "Posizione 1",
+   "chapter_sub": "Italia",
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "41 MILIONI DI HL",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1395,
+      350
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      12.482778,
+      41.893056
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      12.482778,
+      41.893056
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     1.87,
+     "boom",
+     -6
+    ],
+    [
+     5.62,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Sono circa quattro miliardi e cento milioni di litri: più o meno cinque miliardi e mezzo di bottiglie da tre quarti.",
+   "tts": "Sono circa quattro miliardi e cento milioni di litri: più o meno cinque miliardi e mezzo di bottiglie da tre quarti.",
+   "style": "photo",
+   "photo": "foto/langhe2/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Christoph Strässler / Wikimedia Commons, CC BY-SA 2.0",
+   "tag": "Barolo, Piemonte",
+   "labels": [
+    {
+     "at": 4.94,
+     "text": "≈ 5,5 MILIARDI DI BOTTIGLIE",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1297,
+      220
+     ],
+     "size": 62
+    }
+   ]
+  },
+  {
+   "text": "Vuol dire circa il 18 per cento di tutto il vino del mondo. E insieme, Italia, Francia e Spagna ne fanno quasi la metà.",
+   "tts": "Vuol dire circa il diciotto per cento di tutto il vino del mondo. E insieme, Italia, Francia e Spagna ne fanno quasi la metà.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.4,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     10,
+     25,
+     2.8,
+     2.4
+    ],
+    [
+     2.5,
+     10,
+     25,
+     3.15,
+     8.16993006993007
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.7
+    },
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 6.85,
+     "alpha": 0.5
+    },
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 7.65,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.53,
+     "text": "ITALIA ≈ 18% DEL MONDO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1385,
+      220
+     ],
+     "size": 64
+    },
+    {
+     "at": 9.67,
+     "text": "PODIO ≈ 49%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1460,
+      340
+     ],
+     "size": 64
+    }
+   ]
+  },
+  {
+   "text": "Ma non è stata un'annata facile. Rispetto al 2025 la produzione italiana è scesa dell'8 per cento.",
+   "tts": "Ma non è stata un'annata facile. Rispetto al duemilaventicinque la produzione italiana è scesa dell'otto per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10,
+     30,
+     3.6,
+     0.1
+    ],
+    [
+     0.1,
+     12.5,
+     42.4,
+     5.6,
+     2.4
+    ],
+    [
+     2.5,
+     12.5,
+     42.4,
+     5.949999999999999,
+     5.232867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.7
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.2,
+     "text": "-8% SUL 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 5.52,
+     "emoji": "📉",
+     "lonlat": [
+      14.5,
+      41.0
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "text": "Secondo l'OIV è la seconda vendemmia più piccola dal 2000. Più piccola è stata solo quella del 2023.",
+   "tts": "Secondo l'o i vu è la seconda vendemmia più piccola dal duemila. Più piccola è stata solo quella del duemilaventitré.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_italy",
+    "v_france",
+    "v_switzerland",
+    "v_austria",
+    "v_slovenia",
+    "v_croatia"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2023",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     12.378742674679168,
+     42.4,
+     5.0,
+     0.6
+    ],
+    [
+     0.6,
+     12.5,
+     42.4,
+     5.4,
+     6.952447552447554
+    ]
+   ],
+   "labels": [
+    {
+     "at": 6.49,
+     "text": "2023: 38,3",
+     "lonlat": [
+      12.6,
+      43.0
+     ],
+     "dy": 0,
+     "size": 54,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "text": "E rispetto alla media degli ultimi cinque anni, la produzione italiana è più bassa del 10 per cento.",
+   "tts": "E rispetto alla media degli ultimi cinque anni, la produzione italiana è più bassa del dieci per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.4,
+     5.4,
+     0.1
+    ],
+    [
+     0.1,
+     12.2,
+     42.6,
+     5.9,
+     2.4
+    ],
+    [
+     2.5,
+     12.2,
+     42.6,
+     6.25,
+     5.652447552447553
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.38,
+     "text": "-10% SULLA MEDIA",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1448,
+      220
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "Secondo l'Aeronautica Militare, in Italia l'estate è stata 2,8 gradi più calda della media degli anni dal 1991 al 2020.",
+   "tts": "Secondo l'Aeronautica Militare, in Italia l'estate è stata due virgola otto gradi più calda della media degli anni dal millenovecentonovantuno al duemilaventi.",
+   "style": "photo",
+   "photo": "foto/chianti/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Tom Chance / Wikimedia Commons, CC BY-SA 2.0",
+   "tag": "Chianti, Toscana",
+   "labels": [
+    {
+     "at": 3.43,
+     "text": "+2,8 °C D'ESTATE",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1427,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "sfx": [
+    [
+     3.43,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E con il caldo e la siccità l'uva è maturata prima: anche da noi la vendemmia è arrivata in anticipo.",
+   "tts": "E con il caldo e la siccità l'uva è maturata prima: anche da noi la vendemmia è arrivata in anticipo.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.4,
+     5.6,
+     0.1
+    ],
+    [
+     0.1,
+     12.2,
+     42.8,
+     6.2,
+     2.4
+    ],
+    [
+     2.5,
+     12.2,
+     42.8,
+     6.55,
+     6.491608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.75,
+     "emoji": "☀️",
+     "lonlat": [
+      14.8,
+      41.2
+     ],
+     "size": 100
+    },
+    {
+     "at": 2.49,
+     "emoji": "🍇",
+     "lonlat": [
+      11.0,
+      44.0
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Una volta le vendemmie italiane erano più grandi: nel 2021 avevamo prodotto più di 50 milioni di ettolitri.",
+   "tts": "Una volta le vendemmie italiane erano più grandi: nel duemilaventuno avevamo prodotto più di cinquanta milioni di ettolitri.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.4,
+     5.9,
+     0.1
+    ],
+    [
+     0.1,
+     12.5,
+     42.4,
+     5.5,
+     2.4
+    ],
+    [
+     2.5,
+     12.5,
+     42.4,
+     5.85,
+     5.652447552447553
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.29,
+     "text": "2021: 50,2 MILIONI",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1434,
+      220
+     ],
+     "size": 70
+    },
+    {
+     "at": 5.66,
+     "text": "2026: 41,0 MILIONI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1434,
+      340
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "E da noi le vigne fanno anche il paesaggio. Spostandoci in Piemonte, ecco le Langhe.",
+   "tts": "E da noi le vigne fanno anche il paesaggio. Spostandoci in Piemonte, ecco le Langhe.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.5,
+     44.0,
+     6.4,
+     0.1
+    ],
+    [
+     0.1,
+     8.0,
+     44.65,
+     8.8,
+     2.4
+    ],
+    [
+     2.5,
+     8.0,
+     44.65,
+     9.15,
+     4.393706293706293
+    ]
+   ],
+   "labels": [
+    {
+     "at": 5.77,
+     "text": "LANGHE",
+     "lonlat": [
+      7.994167,
+      44.651944
+     ],
+     "dy": -60,
+     "size": 46
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      7.994167,
+      44.651944
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      7.994167,
+      44.651944
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Dal 2014 le Langhe, il Roero e il Monferrato sono patrimonio dell'umanità Unesco.",
+   "tts": "Dal duemilaquattordici le Langhe, il Roero e il Monferrato sono patrimonio dell'umanità Unesco.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/langhe2/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Christoph Strässler / Wikimedia Commons, CC BY-SA 2.0",
+     "tag": "La Morra, Langhe"
+    },
+    {
+     "photo": "foto/langhe2/05.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Megan Mallen / Wikimedia Commons, CC BY 2.0",
+     "tag": "Barolo, Langhe"
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.23,
+     "text": "UNESCO 2014",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "E dal 2019 lo sono anche le colline del Prosecco di Conegliano e Valdobbiadene, in Veneto.",
+   "tts": "E dal duemiladiciannove lo sono anche le colline del Prosecco di Conegliano e Valdobbiadene, in Veneto.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     9.0,
+     45.2,
+     6.4,
+     0.1
+    ],
+    [
+     0.1,
+     12.1,
+     45.93,
+     9.4,
+     2.4
+    ],
+    [
+     2.5,
+     12.1,
+     45.93,
+     9.75,
+     4.813286713286713
+    ]
+   ],
+   "labels": [
+    {
+     "at": 5.08,
+     "text": "VALDOBBIADENE",
+     "lonlat": [
+      12.014165,
+      45.9163
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 0.39,
+     "text": "UNESCO 2019",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      12.014165,
+      45.9163
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      12.014165,
+      45.9163
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Sono colline ripide, e i filari seguono la forma del terreno.",
+   "tts": "Sono colline ripide, e i filari seguono la forma del terreno.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/prosecco2/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Patafisik / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Valdobbiadene, Veneto"
+    },
+    {
+     "photo": "foto/prosecco/06.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Civvì / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Santo Stefano di Valdobbiadene"
+    }
+   ]
+  },
+  {
+   "text": "E da Nord a Sud le vigne continuano: qui, per esempio, siamo a Montalcino, in Toscana.",
+   "tts": "E da Nord a Sud le vigne continuano: qui, per esempio, siamo a Montalcino, in Toscana.",
+   "style": "photo",
+   "photo": "foto/montalcino/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Graeme Maclean from Glasgow, UK / Wikimedia Commons, CC BY 2.0",
+   "tag": "Montalcino, Toscana"
+  },
+  {
+   "text": "Numeri alla mano, il podio del vino resta europeo: Italia, Francia e Spagna. E l'Unione europea, da sola, fa circa il 61 per cento del vino del mondo.",
+   "tts": "Numeri alla mano, il podio del vino resta europeo: Italia, Francia e Spagna. E l'Unione europea, da sola, fa circa il sessantuno per cento del vino del mondo.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.4,
+     4.4,
+     0.1
+    ],
+    [
+     0.1,
+     10,
+     30,
+     2.9,
+     2.4
+    ],
+    [
+     2.5,
+     10,
+     30,
+     3.25,
+     9.848251748251748
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.7
+    },
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 0.4,
+     "alpha": 0.5
+    },
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 0.4,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 8.77,
+     "text": "UE ≈ 61% DEL VINO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1457,
+      220
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Ma per l'Unione europea il 2024, il 2025 e il 2026 sono le tre vendemmie più piccole di questo secolo. E nel mondo, dal 2020, le vigne si sono ridotte di quasi il 5 per cento.",
+   "tts": "Ma per l'Unione europea il duemilaventiquattro, il duemilaventicinque e il duemilaventisei sono le tre vendemmie più piccole di questo secolo. E nel mondo, dal duemilaventi, le vigne si sono ridotte di quasi il cinque per cento.",
+   "style": "photo",
+   "photo": "foto/chianti/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Matthew Hutchinson / Wikimedia Commons, CC BY 2.0",
+   "tag": "Chianti, Toscana",
+   "labels": [
+    {
+     "at": 13.98,
+     "text": "VIGNETI DAL 2020: -4,8%",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1379,
+      220
+     ],
+     "size": 62
+    }
+   ]
+  },
+  {
+   "text": "E tu, quale vino della tua regione porteresti a tavola per far conoscere l'Italia? Scrivilo nei commenti. E se ti piace scoprire l'Italia e il mondo mappa per mappa, iscriviti al canale.",
+   "tts": "E tu, quale vino della tua regione porteresti a tavola per far conoscere l'Italia? Scrivilo nei commenti. E se ti piace scoprire l'Italia e il mondo mappa per mappa, iscriviti al canale.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/prosecco2/06.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Patafisik / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Valdobbiadene, Veneto"
+    },
+    {
+     "photo": "foto/langhe2/03.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Neq00 / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "La Morra, Langhe"
+    },
+    {
+     "photo": "foto/montalcino/05.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Graeme Maclean from Glasgow, UK / Wikimedia Commons, CC BY 2.0",
+     "tag": "Montalcino, Toscana"
+    },
+    {
+     "photo": "foto/chianti/06.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Matthew Hutchinson / Wikimedia Commons, CC BY 2.0",
+     "tag": "Chianti, Toscana"
+    }
+   ]
+  },
+  {
+   "text": "Ci vediamo alla prossima classifica.",
+   "tts": "Ci vediamo alla prossima classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10,
+     30,
+     3.25
+    ],
+    [
+     0.1,
+     12.4,
+     42.2,
+     5.6,
+     0.8391608391608392
+    ],
+    [
+     0.9391608391608391,
+     12.4,
+     42.2,
+     5.949999999999999,
+     1.7587412587412588
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "IL BEL PAESE",
+     "xy": [
+      960,
+      170
+     ],
+     "size": 92
+    },
+    {
+     "at": 0.8,
+     "text": "L'Italia e il mondo, mappa per mappa",
+     "xy": [
+      960,
+      270
+     ],
+     "size": 46,
+     "serif": true
+    }
+   ]
+  }
+ ]
+}

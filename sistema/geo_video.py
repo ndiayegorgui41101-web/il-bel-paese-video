@@ -172,6 +172,9 @@ def load_geoms(names):
             g = MultiPolygon([p for p in ps if p.geom_type == "Polygon"])
         else:
             g = unary_union(list(gpd.read_file(os.path.join(DATA, spec["file"])).geometry))
+        if spec.get("bbox"):  # [lon_min, lat_min, lon_max, lat_max]: taglia i territori lontani (es. Guyana francese)
+            from shapely.geometry import box
+            g = g.intersection(box(*spec["bbox"]))
         if g.is_empty:
             raise SystemExit(f"geometria vuota: {nm} {spec}")
         g = shp_transform(lambda x, y, z=None: merc_np(x, y), g)

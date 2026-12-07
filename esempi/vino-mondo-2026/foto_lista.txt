@@ -1,0 +1,18 @@
+langhe|Langhe vineyards Barolo
+prosecco|Valdobbiadene vineyards hills
+chianti|Chianti vineyards Tuscany
+montalcino|Montalcino vineyards
+vendemmia|grape harvest Italy vendemmia
+bordeaux|Saint-Emilion vineyards
+champagne|Champagne vineyards Hautvillers
+rioja|La Rioja vineyards Spain
+lamancha|La Mancha vineyards
+napa|Napa Valley vineyards
+stellenbosch|Stellenbosch vineyards
+mendoza|Mendoza vineyards Andes
+chile|Colchagua Valley vineyards
+barossa|Barossa Valley vineyards
+mosel|Mosel vineyards Bernkastel
+douro|Douro Valley vineyards
+porto|Porto Ribeira Douro river
+cantina|wine barrels cellar Italy

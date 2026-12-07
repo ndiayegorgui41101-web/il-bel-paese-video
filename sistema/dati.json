@@ -5472,6 +5472,614 @@
      "views": 312000
     }
    ]
+  },
+  {
+   "data": "2026-12-07",
+   "canali": 326,
+   "video_analizzati": 7570,
+   "outlier_trovati": 1007,
+   "migliori": [
+    {
+     "id": "sOrgc_eNQ5Y",
+     "punteggio": 123.8,
+     "score": 123.8,
+     "views": 1300000
+    },
+    {
+     "id": "_TKitJd4W6I",
+     "punteggio": 110.28,
+     "score": 367.6,
+     "views": 2500000
+    },
+    {
+     "id": "pxaozYQOzjc",
+     "punteggio": 97.05,
+     "score": 323.5,
+     "views": 2200000
+    },
+    {
+     "id": "qL_NFcddk0s",
+     "punteggio": 85.0,
+     "score": 85.0,
+     "views": 1700000
+    },
+    {
+     "id": "9BbcZsNNzUY",
+     "punteggio": 79.23,
+     "score": 264.1,
+     "views": 449000
+    },
+    {
+     "id": "98241iPRpUQ",
+     "punteggio": 57.36,
+     "score": 191.2,
+     "views": 1300000
+    },
+    {
+     "id": "CnfYB1ciIgc",
+     "punteggio": 52.38,
+     "score": 174.6,
+     "views": 323000
+    },
+    {
+     "id": "d2QZ8Zkp3sA",
+     "punteggio": 47.67,
+     "score": 158.9,
+     "views": 977000
+    },
+    {
+     "id": "vRUUPfzoRv8",
+     "punteggio": 39.3,
+     "score": 39.3,
+     "views": 55000
+    },
+    {
+     "id": "ugArlOrUQO8",
+     "punteggio": 39.0,
+     "score": 39.0,
+     "views": 240000
+    },
+    {
+     "id": "94ss9rCx6dQ",
+     "punteggio": 38.5,
+     "score": 38.5,
+     "views": 177000
+    },
+    {
+     "id": "vltdtVQurj0",
+     "punteggio": 36.3,
+     "score": 36.3,
+     "views": 178000
+    },
+    {
+     "id": "U6E8uUpiWKw",
+     "punteggio": 36.1,
+     "score": 36.1,
+     "views": 65000
+    },
+    {
+     "id": "Smpj9Y0OCpw",
+     "punteggio": 35.3,
+     "score": 35.3,
+     "views": 238000
+    },
+    {
+     "id": "jkMT1habyT8",
+     "punteggio": 34.2,
+     "score": 34.2,
+     "views": 993000
+    },
+    {
+     "id": "CNK7e1PUk24",
+     "punteggio": 33.3,
+     "score": 33.3,
+     "views": 60000
+    },
+    {
+     "id": "D1oOava9c3s",
+     "punteggio": 32.9,
+     "score": 32.9,
+     "views": 51000
+    },
+    {
+     "id": "NzXI4kJdgAc",
+     "punteggio": 31.1,
+     "score": 31.1,
+     "views": 255000
+    },
+    {
+     "id": "GTL4ELCqpRU",
+     "punteggio": 30.8,
+     "score": 30.8,
+     "views": 57000
+    },
+    {
+     "id": "O6FO51YWbhM",
+     "punteggio": 30.7,
+     "score": 30.7,
+     "views": 43000
+    },
+    {
+     "id": "JJX6EB539AM",
+     "punteggio": 29.55,
+     "score": 98.5,
+     "views": 670000
+    },
+    {
+     "id": "siHiUH-FdJY",
+     "punteggio": 29.1,
+     "score": 29.1,
+     "views": 179000
+    },
+    {
+     "id": "HqOxBCkRV9o",
+     "punteggio": 28.14,
+     "score": 93.8,
+     "views": 638000
+    },
+    {
+     "id": "X9MuXJb2xb4",
+     "punteggio": 26.16,
+     "score": 87.2,
+     "views": 205000
+    },
+    {
+     "id": "M2M8jasF_AQ",
+     "punteggio": 25.6,
+     "score": 25.6,
+     "views": 155000
+    },
+    {
+     "id": "7j5mwrM6Ges",
+     "punteggio": 25.5,
+     "score": 25.5,
+     "views": 246000
+    },
+    {
+     "id": "IjTyIRcbBbk",
+     "punteggio": 25.2,
+     "score": 25.2,
+     "views": 39000
+    },
+    {
+     "id": "NJ4sF-JB0vI",
+     "punteggio": 24.8,
+     "score": 24.8,
+     "views": 182000
+    },
+    {
+     "id": "mXOsJLneHxE",
+     "punteggio": 24.8,
+     "score": 24.8,
+     "views": 150000
+    },
+    {
+     "id": "6I2FapDf_tI",
+     "punteggio": 24.5,
+     "score": 24.5,
+     "views": 130000
+    },
+    {
+     "id": "wt6HRhtIQHQ",
+     "punteggio": 23.73,
+     "score": 79.1,
+     "views": 174000
+    },
+    {
+     "id": "2I4qMBiK6hg",
+     "punteggio": 22.9,
+     "score": 22.9,
+     "views": 2900000
+    },
+    {
+     "id": "RQpzZba77sM",
+     "punteggio": 22.83,
+     "score": 76.1,
+     "views": 468000
+    },
+    {
+     "id": "YdO1erEI5k4",
+     "punteggio": 21.63,
+     "score": 72.1,
+     "views": 2200000
+    },
+    {
+     "id": "TKaz9VXNX0s",
+     "punteggio": 21.2,
+     "score": 21.2,
+     "views": 104000
+    },
+    {
+     "id": "MuDgSVzD17Y",
+     "punteggio": 20.4,
+     "score": 20.4,
+     "views": 193000
+    },
+    {
+     "id": "C7RzWgBo8SY",
+     "punteggio": 20.3,
+     "score": 20.3,
+     "views": 192000
+    },
+    {
+     "id": "8vjs1XrTR-E",
+     "punteggio": 20.1,
+     "score": 20.1,
+     "views": 283000
+    },
+    {
+     "id": "a3mD8q--0SU",
+     "punteggio": 19.89,
+     "score": 66.3,
+     "views": 209000
+    },
+    {
+     "id": "P0LU_RyCSJ4",
+     "punteggio": 19.5,
+     "score": 19.5,
+     "views": 596000
+    },
+    {
+     "id": "GeF-LCrWsbk",
+     "punteggio": 19.0,
+     "score": 19.0,
+     "views": 199000
+    },
+    {
+     "id": "I5QMtbO-DNk",
+     "punteggio": 18.5,
+     "score": 18.5,
+     "views": 11000000
+    },
+    {
+     "id": "Okrqo0yHW50",
+     "punteggio": 18.4,
+     "score": 18.4,
+     "views": 91000
+    },
+    {
+     "id": "Envq_6wfDcQ",
+     "punteggio": 18.3,
+     "score": 18.3,
+     "views": 43000
+    },
+    {
+     "id": "nxpDQvBQLLg",
+     "punteggio": 18.0,
+     "score": 18.0,
+     "views": 88000
+    },
+    {
+     "id": "dUQfFAZU4-c",
+     "punteggio": 18.0,
+     "score": 60.0,
+     "views": 369000
+    },
+    {
+     "id": "Zzbl3A2TtLI",
+     "punteggio": 17.9,
+     "score": 17.9,
+     "views": 67000
+    },
+    {
+     "id": "d77vRhbtWVw",
+     "punteggio": 17.9,
+     "score": 17.9,
+     "views": 108000
+    },
+    {
+     "id": "QfJ4uph-_8w",
+     "punteggio": 17.8,
+     "score": 17.8,
+     "views": 32000
+    },
+    {
+     "id": "la6Li_OeoBA",
+     "punteggio": 17.6,
+     "score": 17.6,
+     "views": 81000
+    },
+    {
+     "id": "oDBGuTua6RI",
+     "punteggio": 17.1,
+     "score": 17.1,
+     "views": 6200000
+    },
+    {
+     "id": "v4D_Njls0Sg",
+     "punteggio": 16.5,
+     "score": 16.5,
+     "views": 28000
+    },
+    {
+     "id": "tccO12GkrGI",
+     "punteggio": 16.02,
+     "score": 53.4,
+     "views": 748000
+    },
+    {
+     "id": "RwG3ch10Gec",
+     "punteggio": 15.9,
+     "score": 15.9,
+     "views": 73000
+    },
+    {
+     "id": "5j760tkcO-M",
+     "punteggio": 15.6,
+     "score": 15.6,
+     "views": 280000
+    },
+    {
+     "id": "0JG8MR_RlB0",
+     "punteggio": 15.4,
+     "score": 15.4,
+     "views": 741000
+    },
+    {
+     "id": "QRJzkiiT-jA",
+     "punteggio": 15.39,
+     "score": 51.3,
+     "views": 770000
+    },
+    {
+     "id": "NT2fuU3Rtq4",
+     "punteggio": 15.24,
+     "score": 50.8,
+     "views": 61000
+    },
+    {
+     "id": "2Abrpfj3Aa4",
+     "punteggio": 15.24,
+     "score": 50.8,
+     "views": 1500000
+    },
+    {
+     "id": "7eu4CU3IxU4",
+     "punteggio": 15.0,
+     "score": 15.0,
+     "views": 1900000
+    },
+    {
+     "id": "S654hj7sUJw",
+     "punteggio": 14.9,
+     "score": 14.9,
+     "views": 499000
+    },
+    {
+     "id": "EpS3tfN1wfY",
+     "punteggio": 14.9,
+     "score": 14.9,
+     "views": 141000
+    },
+    {
+     "id": "4VOVd4UITJg",
+     "punteggio": 14.7,
+     "score": 14.7,
+     "views": 581000
+    },
+    {
+     "id": "-q7Fs0-KI0g",
+     "punteggio": 14.7,
+     "score": 14.7,
+     "views": 435000
+    },
+    {
+     "id": "fKmem7Epk8E",
+     "punteggio": 14.5,
+     "score": 14.5,
+     "views": 2500000
+    },
+    {
+     "id": "aI-rK93yudU",
+     "punteggio": 14.3,
+     "score": 14.3,
+     "views": 117000
+    },
+    {
+     "id": "yPh80s3S-pI",
+     "punteggio": 14.2,
+     "score": 14.2,
+     "views": 199000
+    },
+    {
+     "id": "yy-tDSvoczk",
+     "punteggio": 14.01,
+     "score": 46.7,
+     "views": 1400000
+    },
+    {
+     "id": "XNcOxYGoJGo",
+     "punteggio": 14.01,
+     "score": 46.7,
+     "views": 1400000
+    },
+    {
+     "id": "ZTwoE8FCb7E",
+     "punteggio": 13.9,
+     "score": 13.9,
+     "views": 32000
+    },
+    {
+     "id": "gyJY0__01nI",
+     "punteggio": 13.9,
+     "score": 13.9,
+     "views": 153000
+    },
+    {
+     "id": "sh_WZMqcvAw",
+     "punteggio": 13.8,
+     "score": 13.8,
+     "views": 96000
+    },
+    {
+     "id": "dVx39gzXteQ",
+     "punteggio": 13.6,
+     "score": 13.6,
+     "views": 163000
+    },
+    {
+     "id": "ZxaNqHPXkzY",
+     "punteggio": 13.5,
+     "score": 13.5,
+     "views": 66000
+    },
+    {
+     "id": "YFH9NN2CQO8",
+     "punteggio": 13.3,
+     "score": 13.3,
+     "views": 293000
+    },
+    {
+     "id": "GPsVtuRmWL4",
+     "punteggio": 13.3,
+     "score": 13.3,
+     "views": 65000
+    },
+    {
+     "id": "-0YSvx8tneU",
+     "punteggio": 13.1,
+     "score": 13.1,
+     "views": 91000
+    },
+    {
+     "id": "NiGKPXm-fOg",
+     "punteggio": 13.02,
+     "score": 43.4,
+     "views": 267000
+    },
+    {
+     "id": "uRP7y-pETPs",
+     "punteggio": 13.0,
+     "score": 13.0,
+     "views": 130000
+    },
+    {
+     "id": "tU8G1ZhNsRk",
+     "punteggio": 13.0,
+     "score": 13.0,
+     "views": 436000
+    },
+    {
+     "id": "qgRs9igfxLo",
+     "punteggio": 13.0,
+     "score": 13.0,
+     "views": 339000
+    },
+    {
+     "id": "nagW6n39jCs",
+     "punteggio": 12.93,
+     "score": 43.1,
+     "views": 293000
+    },
+    {
+     "id": "M1S3G2sd8tU",
+     "punteggio": 12.8,
+     "score": 12.8,
+     "views": 105000
+    },
+    {
+     "id": "yity7r3zvGg",
+     "punteggio": 12.5,
+     "score": 12.5,
+     "views": 74000
+    },
+    {
+     "id": "ob2x-RUXCYU",
+     "punteggio": 12.4,
+     "score": 12.4,
+     "views": 61000
+    },
+    {
+     "id": "-Xt46GrPSAY",
+     "punteggio": 12.4,
+     "score": 12.4,
+     "views": 4500000
+    },
+    {
+     "id": "hk7K4WRQymw",
+     "punteggio": 12.2,
+     "score": 12.2,
+     "views": 74000
+    },
+    {
+     "id": "hB7dGK8kbC4",
+     "punteggio": 11.9,
+     "score": 11.9,
+     "views": 1500000
+    },
+    {
+     "id": "GddAL6c__nE",
+     "punteggio": 11.9,
+     "score": 11.9,
+     "views": 440000
+    },
+    {
+     "id": "LAA5LHhiWXo",
+     "punteggio": 11.8,
+     "score": 11.8,
+     "views": 20000
+    },
+    {
+     "id": "CDTzJuziGgk",
+     "punteggio": 11.7,
+     "score": 11.7,
+     "views": 44000
+    },
+    {
+     "id": "hktWcDbUQmk",
+     "punteggio": 11.7,
+     "score": 11.7,
+     "views": 81000
+    },
+    {
+     "id": "m8C2y24DdNg",
+     "punteggio": 11.6,
+     "score": 11.6,
+     "views": 162000
+    },
+    {
+     "id": "I16Z-DGPW0g",
+     "punteggio": 11.6,
+     "score": 11.6,
+     "views": 57000
+    },
+    {
+     "id": "4lUpk6rWvlE",
+     "punteggio": 11.6,
+     "score": 11.6,
+     "views": 557000
+    },
+    {
+     "id": "F4jKkaFsp9A",
+     "punteggio": 11.2,
+     "score": 11.2,
+     "views": 42000
+    },
+    {
+     "id": "SsPxr9f8cWc",
+     "punteggio": 11.19,
+     "score": 37.3,
+     "views": 82000
+    },
+    {
+     "id": "6m2_dpUA7xU",
+     "punteggio": 11.1,
+     "score": 11.1,
+     "views": 67000
+    },
+    {
+     "id": "miZebpZ7jw4",
+     "punteggio": 11.01,
+     "score": 36.7,
+     "views": 551000
+    },
+    {
+     "id": "qjDj8sNW1kI",
+     "punteggio": 11.0,
+     "score": 11.0,
+     "views": 593000
+    }
+   ]
   }
  ],
  "video_nicchia": {
@@ -5793,6 +6401,11 @@
      "2026-12-06",
      2500000,
      367.6
+    ],
+    [
+     "2026-12-07",
+     2500000,
+     367.6
     ]
    ],
    "mediana_canale": 6800
@@ -5832,6 +6445,11 @@
     ],
     [
      "2026-12-06",
+     2200000,
+     323.5
+    ],
+    [
+     "2026-12-07",
      2200000,
      323.5
     ]
@@ -5894,6 +6512,11 @@
     ],
     [
      "2026-12-05",
+     1700000,
+     85.0
+    ],
+    [
+     "2026-12-07",
      1700000,
      85.0
     ]
@@ -6142,6 +6765,11 @@
      "2026-12-06",
      1300000,
      191.2
+    ],
+    [
+     "2026-12-07",
+     1300000,
+     191.2
     ]
    ],
    "mediana_canale": 6800
@@ -6199,9 +6827,14 @@
      "2026-12-04",
      322000,
      153.3
+    ],
+    [
+     "2026-12-07",
+     323000,
+     174.6
     ]
    ],
-   "mediana_canale": 2100
+   "mediana_canale": 1850
   },
   "wRx7lLf_qrY": {
    "titolo": "Maps of 45,000 Surnames in Italy",
@@ -6298,6 +6931,11 @@
      "2026-12-06",
      177000,
      38.5
+    ],
+    [
+     "2026-12-07",
+     177000,
+     38.5
     ]
    ],
    "mediana_canale": 4600
@@ -6342,6 +6980,11 @@
     ],
     [
      "2026-12-06",
+     65000,
+     36.1
+    ],
+    [
+     "2026-12-07",
      65000,
      36.1
     ]
@@ -6416,6 +7059,11 @@
      "2026-12-06",
      993000,
      34.2
+    ],
+    [
+     "2026-12-07",
+     993000,
+     34.2
     ]
    ],
    "mediana_canale": 29000
@@ -6465,6 +7113,11 @@
     ],
     [
      "2026-12-06",
+     51000,
+     32.9
+    ],
+    [
+     "2026-12-07",
      51000,
      32.9
     ]
@@ -6559,6 +7212,11 @@
      "2026-12-06",
      60000,
      33.3
+    ],
+    [
+     "2026-12-07",
+     60000,
+     33.3
     ]
    ],
    "mediana_canale": 1800
@@ -6610,6 +7268,11 @@
      "2026-12-06",
      176000,
      35.9
+    ],
+    [
+     "2026-12-07",
+     178000,
+     36.3
     ]
    ],
    "mediana_canale": 4900
@@ -6723,9 +7386,14 @@
      "2026-12-06",
      254000,
      31.4
+    ],
+    [
+     "2026-12-07",
+     255000,
+     31.1
     ]
    ],
-   "mediana_canale": 8100
+   "mediana_canale": 8200
   },
   "2ms7808Amrg": {
    "titolo": "Perché l'Italia è quattro paesi che fingono di essere uno solo",
@@ -6842,6 +7510,11 @@
      "2026-12-06",
      670000,
      98.5
+    ],
+    [
+     "2026-12-07",
+     670000,
+     98.5
     ]
    ],
    "mediana_canale": 6800
@@ -6897,6 +7570,11 @@
     ],
     [
      "2026-12-06",
+     638000,
+     93.8
+    ],
+    [
+     "2026-12-07",
      638000,
      93.8
     ]
@@ -6971,9 +7649,14 @@
      "2026-12-04",
      56000,
      26.7
+    ],
+    [
+     "2026-12-07",
+     57000,
+     30.8
     ]
    ],
-   "mediana_canale": 2100
+   "mediana_canale": 1850
   },
   "lgfMJ4lqZRE": {
    "titolo": "Il carcere messicano più duro al confine con gli USA | Free Doc Bites",
@@ -7043,6 +7726,11 @@
      "2026-12-06",
      38000,
      24.5
+    ],
+    [
+     "2026-12-07",
+     39000,
+     25.2
     ]
    ],
    "mediana_canale": 1550
@@ -7084,9 +7772,14 @@
      "2026-12-06",
      154000,
      28.8
+    ],
+    [
+     "2026-12-07",
+     155000,
+     25.6
     ]
    ],
-   "mediana_canale": 5350
+   "mediana_canale": 6050
   },
   "7j5mwrM6Ges": {
    "titolo": "Meraviglie della Siberia | I Luoghi più Incredibili della Siberia | 4K Guida di Viaggio",
@@ -7135,9 +7828,14 @@
      "2026-12-06",
      244000,
      24.8
+    ],
+    [
+     "2026-12-07",
+     246000,
+     25.5
     ]
    ],
-   "mediana_canale": 9850
+   "mediana_canale": 9650
   },
   "X9MuXJb2xb4": {
    "titolo": "Indonesia: l'ex stella nascente dell'Asia ora è in declino",
@@ -7186,6 +7884,11 @@
      "2026-12-06",
      205000,
      87.2
+    ],
+    [
+     "2026-12-07",
+     205000,
+     87.2
     ]
    ],
    "mediana_canale": 2350
@@ -7225,6 +7928,11 @@
     ],
     [
      "2026-12-05",
+     174000,
+     79.1
+    ],
+    [
+     "2026-12-07",
      174000,
      79.1
     ]
@@ -7268,9 +7976,14 @@
      "2026-12-06",
      149000,
      27.9
+    ],
+    [
+     "2026-12-07",
+     150000,
+     24.8
     ]
    ],
-   "mediana_canale": 5350
+   "mediana_canale": 6050
   },
   "15XQb3JKa10": {
    "titolo": "Perché gli italiani all’estero non tornano più",
@@ -7583,9 +8296,14 @@
      "2026-12-05",
      438000,
      15.1
+    ],
+    [
+     "2026-12-07",
+     440000,
+     11.9
     ]
    ],
-   "mediana_canale": 29000
+   "mediana_canale": 37000
   },
   "00O3yVeUYCU": {
    "titolo": "L'Odissea: la storia completa SPIEGATA",
@@ -7680,9 +8398,14 @@
      "2026-12-05",
      91000,
      20.2
+    ],
+    [
+     "2026-12-07",
+     91000,
+     18.4
     ]
    ],
-   "mediana_canale": 4500
+   "mediana_canale": 4950
   },
   "8vjs1XrTR-E": {
    "titolo": "✅ “Israele e Palestina: La Storia del Conflitto in 15 Minuti”",
@@ -7729,6 +8452,11 @@
     ],
     [
      "2026-12-06",
+     283000,
+     20.1
+    ],
+    [
+     "2026-12-07",
      283000,
      20.1
     ]
@@ -7874,6 +8602,11 @@
      "2026-12-06",
      103000,
      21.0
+    ],
+    [
+     "2026-12-07",
+     104000,
+     21.2
     ]
    ],
    "mediana_canale": 4900
@@ -7961,9 +8694,14 @@
      "2026-12-06",
      2900000,
      22.6
+    ],
+    [
+     "2026-12-07",
+     2900000,
+     22.9
     ]
    ],
-   "mediana_canale": 128500
+   "mediana_canale": 126500
   },
   "lzZcAdlIDKE": {
    "titolo": "Perché L’ITALIA ODIA i VIDEOGIOCHI",
@@ -8042,6 +8780,11 @@
     ],
     [
      "2026-12-06",
+     1500000,
+     50.8
+    ],
+    [
+     "2026-12-07",
      1500000,
      50.8
     ]
@@ -8132,6 +8875,11 @@
      "2026-12-06",
      81000,
      17.6
+    ],
+    [
+     "2026-12-07",
+     81000,
+     17.6
     ]
    ],
    "mediana_canale": 4600
@@ -8181,6 +8929,11 @@
     ],
     [
      "2026-12-06",
+     435000,
+     14.7
+    ],
+    [
+     "2026-12-07",
      435000,
      14.7
     ]
@@ -8250,6 +9003,11 @@
      "2026-12-06",
      31000,
      17.2
+    ],
+    [
+     "2026-12-07",
+     32000,
+     17.8
     ]
    ],
    "mediana_canale": 1800
@@ -8301,6 +9059,11 @@
      "2026-12-06",
      43000,
      18.3
+    ],
+    [
+     "2026-12-07",
+     43000,
+     18.3
     ]
    ],
    "mediana_canale": 2350
@@ -8347,9 +9110,14 @@
      "2026-12-06",
      293000,
      13.6
+    ],
+    [
+     "2026-12-07",
+     293000,
+     13.3
     ]
    ],
-   "mediana_canale": 21500
+   "mediana_canale": 22000
   },
   "tEGxP6Y8GNg": {
    "titolo": "Why Canada's Economy Is Quietly Falling Apart",
@@ -8424,6 +9192,11 @@
      "2026-12-06",
      73000,
      15.9
+    ],
+    [
+     "2026-12-07",
+     73000,
+     15.9
     ]
    ],
    "mediana_canale": 4600
@@ -8475,6 +9248,11 @@
      "2026-12-06",
      86000,
      17.6
+    ],
+    [
+     "2026-12-07",
+     88000,
+     18.0
     ]
    ],
    "mediana_canale": 4900
@@ -8521,9 +9299,14 @@
      "2026-12-06",
      498000,
      15.1
+    ],
+    [
+     "2026-12-07",
+     499000,
+     14.9
     ]
    ],
-   "mediana_canale": 33000
+   "mediana_canale": 33500
   },
   "riR0qptWLdM": {
    "titolo": "Quanto conosci la Storia? 🏛️📜 Quiz di Cultura Generale sulla Storia Mondiale 🌍📚",
@@ -8588,9 +9371,14 @@
      "2026-12-06",
      108000,
      18.0
+    ],
+    [
+     "2026-12-07",
+     108000,
+     17.9
     ]
    ],
-   "mediana_canale": 6000
+   "mediana_canale": 6050
   },
   "7lDbIbReHlk": {
    "titolo": "Partido completo de la CONMEBOL Copa América 2024: Argentina 1 (4) vs. (2) 1 Ecuador",
@@ -8660,9 +9448,14 @@
      "2026-12-06",
      116000,
      14.3
+    ],
+    [
+     "2026-12-07",
+     117000,
+     14.3
     ]
    ],
-   "mediana_canale": 8100
+   "mediana_canale": 8200
   },
   "gD319NmeSSM": {
    "titolo": "Gli ultimi luoghi sulla Terra scoperti dall'uomo",
@@ -8793,9 +9586,14 @@
      "2026-12-06",
      1900000,
      14.8
+    ],
+    [
+     "2026-12-07",
+     1900000,
+     15.0
     ]
    ],
-   "mediana_canale": 128500
+   "mediana_canale": 126500
   },
   "MjlDEz7wkSk": {
    "titolo": "30 incredibili curiosità sulla geografia che ti sorprenderanno!",
@@ -8885,6 +9683,11 @@
      "2026-12-06",
      32000,
      13.9
+    ],
+    [
+     "2026-12-07",
+     32000,
+     13.9
     ]
    ],
    "mediana_canale": 2300
@@ -8967,6 +9770,11 @@
      "2026-12-06",
      65000,
      13.3
+    ],
+    [
+     "2026-12-07",
+     65000,
+     13.3
     ]
    ],
    "mediana_canale": 4900
@@ -9013,9 +9821,14 @@
      "2026-12-06",
      435000,
      13.2
+    ],
+    [
+     "2026-12-07",
+     436000,
+     13.0
     ]
    ],
-   "mediana_canale": 33000
+   "mediana_canale": 33500
   },
   "ke-wIkT1l7Y": {
    "titolo": "¡OTRA REMONTADA AGÓNICA DEL MADRID! 😱DAVO XENEIZE REACCIONA AL 3-2 VS AEK",
@@ -9111,6 +9924,11 @@
      "2026-12-06",
      130000,
      13.0
+    ],
+    [
+     "2026-12-07",
+     130000,
+     13.0
     ]
    ],
    "mediana_canale": 10000
@@ -9152,9 +9970,14 @@
      "2026-12-06",
      105000,
      13.0
+    ],
+    [
+     "2026-12-07",
+     105000,
+     12.8
     ]
    ],
-   "mediana_canale": 8100
+   "mediana_canale": 8200
   },
   "ZxaNqHPXkzY": {
    "titolo": "Le 5 famiglie più ricche di CAGLIARI (le conosci già?)",
@@ -9203,6 +10026,11 @@
      "2026-12-06",
      65000,
      13.3
+    ],
+    [
+     "2026-12-07",
+     66000,
+     13.5
     ]
    ],
    "mediana_canale": 4900
@@ -9283,6 +10111,11 @@
     ],
     [
      "2026-12-06",
+     293000,
+     43.1
+    ],
+    [
+     "2026-12-07",
      293000,
      43.1
     ]
@@ -9420,6 +10253,11 @@
      "2026-12-06",
      238000,
      35.3
+    ],
+    [
+     "2026-12-07",
+     238000,
+     35.3
     ]
    ],
    "mediana_canale": 6750
@@ -9539,6 +10377,11 @@
      "2026-12-06",
      177000,
      24.1
+    ],
+    [
+     "2026-12-07",
+     182000,
+     24.8
     ]
    ],
    "mediana_canale": 7350
@@ -9578,6 +10421,11 @@
     ],
     [
      "2026-12-06",
+     209000,
+     66.3
+    ],
+    [
+     "2026-12-07",
      209000,
      66.3
     ]
@@ -9642,6 +10490,11 @@
      "2026-12-06",
      61000,
      50.8
+    ],
+    [
+     "2026-12-07",
+     61000,
+     50.8
     ]
    ],
    "mediana_canale": 1200
@@ -9688,6 +10541,11 @@
      "2026-12-06",
      152000,
      13.8
+    ],
+    [
+     "2026-12-07",
+     153000,
+     13.9
     ]
    ],
    "mediana_canale": 11000
@@ -9734,9 +10592,14 @@
      "2026-12-06",
      96000,
      14.3
+    ],
+    [
+     "2026-12-07",
+     96000,
+     13.8
     ]
    ],
-   "mediana_canale": 6700
+   "mediana_canale": 6950
   },
   "vZHWTVBdahw": {
    "titolo": "I 10 migliori paesi in cui andare in pensione nel 2026 (economici, sicuri e ideali per le famiglie)",
@@ -9786,6 +10649,11 @@
      "2026-12-06",
      338000,
      13.0
+    ],
+    [
+     "2026-12-07",
+     339000,
+     13.0
     ]
    ],
    "mediana_canale": 26000
@@ -9832,9 +10700,14 @@
      "2026-12-06",
      91000,
      13.6
+    ],
+    [
+     "2026-12-07",
+     91000,
+     13.1
     ]
    ],
-   "mediana_canale": 6700
+   "mediana_canale": 6950
   },
   "g6Zb6uOKNMg": {
    "titolo": "Ser Duncan l'Alto - Storia completa della sua vita (Il Trono di Spade)",
@@ -9940,9 +10813,14 @@
      "2026-12-05",
      60000,
      12.4
+    ],
+    [
+     "2026-12-07",
+     61000,
+     12.4
     ]
    ],
-   "mediana_canale": 4850
+   "mediana_canale": 4900
   },
   "_r2pJKAquGo": {
    "titolo": "10 Isole ITALIANE Dimenticate Dove Vivere Spendendo Poco",
@@ -10012,9 +10890,14 @@
      "2026-12-05",
      81000,
      19.3
+    ],
+    [
+     "2026-12-07",
+     81000,
+     11.7
     ]
    ],
-   "mediana_canale": 4200
+   "mediana_canale": 6950
   },
   "IdqtVmlznyE": {
    "titolo": "I 10 migliori stati in cui vivere negli Stati Uniti nel 2026 🇺🇸 (Lavoro + Stipendi $)",
@@ -10249,9 +11132,14 @@
      "2026-11-30",
      592000,
      10.4
+    ],
+    [
+     "2026-12-07",
+     593000,
+     11.0
     ]
    ],
-   "mediana_canale": 57000
+   "mediana_canale": 54000
   },
   "sOrgc_eNQ5Y": {
    "titolo": "perché hai bisogno di un mini progetto creativo",
@@ -10280,6 +11168,11 @@
      "2026-12-05",
      1200000,
      114.3
+    ],
+    [
+     "2026-12-07",
+     1300000,
+     123.8
     ]
    ],
    "mediana_canale": 10500
@@ -10311,6 +11204,11 @@
      "2026-12-05",
      129000,
      24.3
+    ],
+    [
+     "2026-12-07",
+     130000,
+     24.5
     ]
    ],
    "mediana_canale": 5300
@@ -10366,6 +11264,11 @@
     ],
     [
      "2026-12-05",
+     199000,
+     19.0
+    ],
+    [
+     "2026-12-07",
      199000,
      19.0
     ]
@@ -10435,9 +11338,14 @@
      "2026-12-06",
      6200000,
      17.2
+    ],
+    [
+     "2026-12-07",
+     6200000,
+     17.1
     ]
    ],
-   "mediana_canale": 361500
+   "mediana_canale": 362500
   },
   "NeG9Ps0mS0Y": {
    "titolo": "Why the US & China both Need Malaysia",
@@ -10487,6 +11395,11 @@
      "2026-12-06",
      2500000,
      14.5
+    ],
+    [
+     "2026-12-07",
+     2500000,
+     14.5
     ]
    ],
    "mediana_canale": 173000
@@ -10528,6 +11441,11 @@
      "2026-12-06",
      199000,
      14.2
+    ],
+    [
+     "2026-12-07",
+     199000,
+     14.2
     ]
    ],
    "mediana_canale": 14000
@@ -10564,6 +11482,11 @@
      "2026-12-06",
      574000,
      14.5
+    ],
+    [
+     "2026-12-07",
+     581000,
+     14.7
     ]
    ],
    "mediana_canale": 39500
@@ -10699,9 +11622,14 @@
      "2026-12-05",
      4500000,
      12.5
+    ],
+    [
+     "2026-12-07",
+     4500000,
+     12.4
     ]
    ],
-   "mediana_canale": 361000
+   "mediana_canale": 362500
   },
   "m8C2y24DdNg": {
    "titolo": "The Hard Truth About European WEALTH (31 Countries Ranked)",
@@ -10730,6 +11658,11 @@
      "2026-12-04",
      161000,
      11.5
+    ],
+    [
+     "2026-12-07",
+     162000,
+     11.6
     ]
    ],
    "mediana_canale": 14000
@@ -10777,6 +11710,11 @@
      "2026-12-05",
      2200000,
      72.1
+    ],
+    [
+     "2026-12-07",
+     2200000,
+     72.1
     ]
    ],
    "mediana_canale": 30500
@@ -10803,9 +11741,14 @@
      "2026-12-04",
      11000000,
      19.7
+    ],
+    [
+     "2026-12-07",
+     11000000,
+     18.5
     ]
    ],
-   "mediana_canale": 557500
+   "mediana_canale": 594000
   },
   "Zzbl3A2TtLI": {
    "titolo": "Il vero motivo per cui 300.000 americani si sono trasferiti nelle Filippine | Pro e contro",
@@ -10837,6 +11780,11 @@
     ],
     [
      "2026-12-06",
+     67000,
+     17.9
+    ],
+    [
+     "2026-12-07",
      67000,
      17.9
     ]
@@ -10928,9 +11876,14 @@
      "2026-12-05",
      66000,
      12.6
+    ],
+    [
+     "2026-12-07",
+     67000,
+     11.1
     ]
    ],
-   "mediana_canale": 5250
+   "mediana_canale": 6050
   },
   "CDTzJuziGgk": {
    "titolo": "How Much You REALLY Need to Retire in South America (All Countries Ranked) | Lowest Cost of Living",
@@ -10952,6 +11905,11 @@
     ],
     [
      "2026-12-04",
+     44000,
+     11.7
+    ],
+    [
+     "2026-12-07",
      44000,
      11.7
     ]
@@ -11033,6 +11991,11 @@
      "2026-12-05",
      1400000,
      46.7
+    ],
+    [
+     "2026-12-07",
+     1400000,
+     46.7
     ]
    ],
    "mediana_canale": 30000
@@ -11057,6 +12020,11 @@
     ],
     [
      "2026-12-05",
+     1400000,
+     46.7
+    ],
+    [
+     "2026-12-07",
      1400000,
      46.7
     ]
@@ -11190,9 +12158,14 @@
      "2026-12-03",
      481000,
      11.1
+    ],
+    [
+     "2026-12-07",
+     557000,
+     11.6
     ]
    ],
-   "mediana_canale": 43500
+   "mediana_canale": 48000
   },
   "I16Z-DGPW0g": {
    "titolo": "Le 20 famiglie di VICENZA più RICCHE (Le conosci tutte?)",
@@ -11211,9 +12184,14 @@
      "2026-12-04",
      54000,
      11.1
+    ],
+    [
+     "2026-12-07",
+     57000,
+     11.6
     ]
    ],
-   "mediana_canale": 4850
+   "mediana_canale": 4900
   },
   "SsPxr9f8cWc": {
    "titolo": "🐒 Indovina l'Animale Esotico dalla Sagoma 🐊",
@@ -11227,6 +12205,11 @@
      "2026-12-03",
      80000,
      36.4
+    ],
+    [
+     "2026-12-07",
+     82000,
+     37.3
     ]
    ],
    "mediana_canale": 2200
@@ -11248,6 +12231,11 @@
      "2026-12-04",
      41000,
      10.9
+    ],
+    [
+     "2026-12-07",
+     42000,
+     11.2
     ]
    ],
    "mediana_canale": 3750
@@ -11306,9 +12294,14 @@
      "2026-12-06",
      71000,
      20.3
+    ],
+    [
+     "2026-12-07",
+     74000,
+     12.5
     ]
    ],
-   "mediana_canale": 3500
+   "mediana_canale": 5900
   },
   "f6JquHdChT0": {
    "titolo": "PARTITI IN 7, MORTI IN 4, BONATTI E LA TRAGEDIA DEL PILONE CENTRALE",
@@ -11507,9 +12500,14 @@
      "2026-12-05",
      745000,
      41.4
+    ],
+    [
+     "2026-12-07",
+     748000,
+     53.4
     ]
    ],
-   "mediana_canale": 18000
+   "mediana_canale": 14000
   },
   "llMW9tzKPNA": {
    "titolo": "Guerra Peruano-Ecuatoriana 1941, el Frente Americano de la II Guerra Mundial",
@@ -11544,9 +12542,14 @@
      "2026-12-06",
      975000,
      162.5
+    ],
+    [
+     "2026-12-07",
+     977000,
+     158.9
     ]
    ],
-   "mediana_canale": 6000
+   "mediana_canale": 6150
   },
   "siHiUH-FdJY": {
    "titolo": "Every Pirate Lord Explained and Ranked",
@@ -11565,9 +12568,14 @@
      "2026-12-06",
      175000,
      29.2
+    ],
+    [
+     "2026-12-07",
+     179000,
+     29.1
     ]
    ],
-   "mediana_canale": 6000
+   "mediana_canale": 6150
   },
   "er3tgDfbsmM": {
    "titolo": "NORVEGIA 2026: il Paese che sembra di un ALTRO PIANETA! 😍❄️ La vera vita fra fiordi e aurore",
@@ -11607,9 +12615,14 @@
      "2026-12-06",
      456000,
      76.0
+    ],
+    [
+     "2026-12-07",
+     468000,
+     76.1
     ]
    ],
-   "mediana_canale": 6000
+   "mediana_canale": 6150
   },
   "u4gUwY6Ay-0": {
    "titolo": "Vannacci contro tutti: Zelensky \"mentitore seriale\" e bordata a Crosetto. Su Sanchez e Mattarella...",
@@ -11644,9 +12657,14 @@
      "2026-12-06",
      188000,
      31.3
+    ],
+    [
+     "2026-12-07",
+     240000,
+     39.0
     ]
    ],
-   "mediana_canale": 6000
+   "mediana_canale": 6150
   },
   "dUQfFAZU4-c": {
    "titolo": "The Whole Pirate Code and Captain Teague Explained",
@@ -11665,9 +12683,14 @@
      "2026-12-06",
      351000,
      58.5
+    ],
+    [
+     "2026-12-07",
+     369000,
+     60.0
     ]
    ],
-   "mediana_canale": 6000
+   "mediana_canale": 6150
   },
   "tQvaUzaxpHc": {
    "titolo": "E.636 — Perché l'Italia costruì 469 locomotive elettriche e le tenne per 66 anni?",
@@ -11739,6 +12762,11 @@
      "2026-12-06",
      280000,
      15.6
+    ],
+    [
+     "2026-12-07",
+     280000,
+     15.6
     ]
    ],
    "mediana_canale": 18000
@@ -11771,9 +12799,14 @@
      "2026-12-05",
      162000,
      14.1
+    ],
+    [
+     "2026-12-07",
+     163000,
+     13.6
     ]
    ],
-   "mediana_canale": 11500
+   "mediana_canale": 12000
   },
   "sqR4vQ3xmpU": {
    "titolo": "Perché l'Etiopia orientale si trova sul terreno più prezioso della storia umana",
@@ -11819,9 +12852,14 @@
      "2026-12-05",
      74000,
      12.3
+    ],
+    [
+     "2026-12-07",
+     74000,
+     12.2
     ]
    ],
-   "mediana_canale": 6000
+   "mediana_canale": 6050
   },
   "8J5YzTS_uZo": {
    "titolo": "10 Veri Giganti del Pianeta",
@@ -11918,6 +12956,230 @@
     ]
    ],
    "mediana_canale": 1300
+  },
+  "9BbcZsNNzUY": {
+   "titolo": "10 motivi sorprendenti per cui nessuno si trasferisce in Lussemburgo",
+   "canale": "Citizen of the World",
+   "link": "https://www.youtube.com/watch?v=9BbcZsNNzUY",
+   "formato": "Altro",
+   "durata": 726,
+   "prima_volta": "2026-12-07",
+   "rilevazioni": [
+    [
+     "2026-12-07",
+     449000,
+     264.1
+    ]
+   ],
+   "mediana_canale": 1700
+  },
+  "vRUUPfzoRv8": {
+   "titolo": "Brasil 0 vs Argentina 1 - Eliminatorias Sudamericanas Mundial 2026 - Partido Completo",
+   "canale": "Todo Fútbol",
+   "link": "https://www.youtube.com/watch?v=vRUUPfzoRv8",
+   "formato": "Confronto / vs",
+   "durata": 6203,
+   "prima_volta": "2026-12-07",
+   "rilevazioni": [
+    [
+     "2026-12-07",
+     55000,
+     39.3
+    ]
+   ],
+   "mediana_canale": 1400
+  },
+  "O6FO51YWbhM": {
+   "titolo": "Uruguay 2 vs Brasil 0 - Eliminatorias Sudamericanas Mundial 2026 - Partido Completo",
+   "canale": "Todo Fútbol",
+   "link": "https://www.youtube.com/watch?v=O6FO51YWbhM",
+   "formato": "Confronto / vs",
+   "durata": 6333,
+   "prima_volta": "2026-12-07",
+   "rilevazioni": [
+    [
+     "2026-12-07",
+     43000,
+     30.7
+    ]
+   ],
+   "mediana_canale": 1400
+  },
+  "MuDgSVzD17Y": {
+   "titolo": "Perché gli scienziati credono che l'Appalachia nasconda più storia di quanto avessimo mai immaginato",
+   "canale": "Rust & Hollow",
+   "link": "https://www.youtube.com/watch?v=MuDgSVzD17Y",
+   "formato": "Classifica",
+   "durata": 5204,
+   "prima_volta": "2026-12-07",
+   "rilevazioni": [
+    [
+     "2026-12-07",
+     193000,
+     20.4
+    ]
+   ],
+   "mediana_canale": 9450
+  },
+  "C7RzWgBo8SY": {
+   "titolo": "I 45 incontri di stregoneria più inquietanti degli Appalachi di cui non hai mai sentito parlare",
+   "canale": "Rust & Hollow",
+   "link": "https://www.youtube.com/watch?v=C7RzWgBo8SY",
+   "formato": "Classifica",
+   "durata": 6398,
+   "prima_volta": "2026-12-07",
+   "rilevazioni": [
+    [
+     "2026-12-07",
+     192000,
+     20.3
+    ]
+   ],
+   "mediana_canale": 9450
+  },
+  "P0LU_RyCSJ4": {
+   "titolo": "🇪🇸 SPAIN vs GERMANY | WHAT A FINAL! 🏆 Spain Defend Their Nations League Crown! Full Highlights !",
+   "canale": "GOALSPHERE🌍",
+   "link": "https://www.youtube.com/watch?v=P0LU_RyCSJ4",
+   "formato": "Confronto / vs",
+   "durata": 830,
+   "prima_volta": "2026-12-07",
+   "rilevazioni": [
+    [
+     "2026-12-07",
+     596000,
+     19.5
+    ]
+   ],
+   "mediana_canale": 30500
+  },
+  "v4D_Njls0Sg": {
+   "titolo": "PERCHÉ il 91% degli americani si pente di essersi trasferito in Danimarca? (SORPRENDENTE!)",
+   "canale": "Citizen of the World",
+   "link": "https://www.youtube.com/watch?v=v4D_Njls0Sg",
+   "formato": "Perché…?",
+   "durata": 758,
+   "prima_volta": "2026-12-07",
+   "rilevazioni": [
+    [
+     "2026-12-07",
+     28000,
+     16.5
+    ]
+   ],
+   "mediana_canale": 1700
+  },
+  "0JG8MR_RlB0": {
+   "titolo": "Man vs. Abandoned House: 2-Year Timelapse",
+   "canale": "Operation Sicily",
+   "link": "https://www.youtube.com/watch?v=0JG8MR_RlB0",
+   "formato": "Confronto / vs",
+   "durata": 2512,
+   "prima_volta": "2026-12-07",
+   "rilevazioni": [
+    [
+     "2026-12-07",
+     741000,
+     15.4
+    ]
+   ],
+   "mediana_canale": 48000
+  },
+  "QRJzkiiT-jA": {
+   "titolo": "BONIFICO A TE STESSO: ATTENZIONE A QUESTI ERRORI!| Avv. Angelo Greco",
+   "canale": "Angelo Greco",
+   "link": "https://www.youtube.com/watch?v=QRJzkiiT-jA",
+   "formato": "Altro",
+   "durata": 299,
+   "prima_volta": "2026-12-07",
+   "rilevazioni": [
+    [
+     "2026-12-07",
+     770000,
+     51.3
+    ]
+   ],
+   "mediana_canale": 15000
+  },
+  "EpS3tfN1wfY": {
+   "titolo": "I 25 luoghi più sorvegliati degli Appalachi in cui non puoi entrare",
+   "canale": "Rust & Hollow",
+   "link": "https://www.youtube.com/watch?v=EpS3tfN1wfY",
+   "formato": "Classifica",
+   "durata": 6033,
+   "prima_volta": "2026-12-07",
+   "rilevazioni": [
+    [
+     "2026-12-07",
+     141000,
+     14.9
+    ]
+   ],
+   "mediana_canale": 9450
+  },
+  "NiGKPXm-fOg": {
+   "titolo": "Every Jack Sparrow Genius Move in Curse of the Black Pearl Explained",
+   "canale": "Sagas Explained",
+   "link": "https://www.youtube.com/watch?v=NiGKPXm-fOg",
+   "formato": "Altro",
+   "durata": 1716,
+   "prima_volta": "2026-12-07",
+   "rilevazioni": [
+    [
+     "2026-12-07",
+     267000,
+     43.4
+    ]
+   ],
+   "mediana_canale": 6150
+  },
+  "hB7dGK8kbC4": {
+   "titolo": "Private jets - How the richest travel | DW Documentary",
+   "canale": "DW Documentary",
+   "link": "https://www.youtube.com/watch?v=hB7dGK8kbC4",
+   "formato": "Classifica",
+   "durata": 3072,
+   "prima_volta": "2026-12-07",
+   "rilevazioni": [
+    [
+     "2026-12-07",
+     1500000,
+     11.9
+    ]
+   ],
+   "mediana_canale": 126500
+  },
+  "LAA5LHhiWXo": {
+   "titolo": "Guyana vs Venezuela War: American Expats Trapped in Warzone?",
+   "canale": "Citizen of the World",
+   "link": "https://www.youtube.com/watch?v=LAA5LHhiWXo",
+   "formato": "Storia",
+   "durata": 816,
+   "prima_volta": "2026-12-07",
+   "rilevazioni": [
+    [
+     "2026-12-07",
+     20000,
+     11.8
+    ]
+   ],
+   "mediana_canale": 1700
+  },
+  "miZebpZ7jw4": {
+   "titolo": "CHI NON PUÒ PAGARE NON PAGHERÀ PIÙ.| Avv. Angelo Greco",
+   "canale": "Angelo Greco",
+   "link": "https://www.youtube.com/watch?v=miZebpZ7jw4",
+   "formato": "Altro",
+   "durata": 329,
+   "prima_volta": "2026-12-07",
+   "rilevazioni": [
+    [
+     "2026-12-07",
+     551000,
+     36.7
+    ]
+   ],
+   "mediana_canale": 15000
   }
  },
  "nostri_video": {
@@ -11970,6 +13232,12 @@
     [
      "2026-12-06",
      5,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
+     6,
      null,
      null
     ]
@@ -12029,6 +13297,12 @@
      62,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     62,
+     null,
+     null
     ]
    ],
    "durata": 1242,
@@ -12082,6 +13356,12 @@
     ],
     [
      "2026-12-06",
+     37,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      37,
      null,
      null
@@ -12141,6 +13421,12 @@
      236,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     239,
+     null,
+     null
     ]
    ],
    "durata": 688,
@@ -12195,6 +13481,12 @@
     [
      "2026-12-06",
      1400,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
+     1500,
      null,
      null
     ]
@@ -12253,6 +13545,12 @@
      144,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     145,
+     null,
+     null
     ]
    ],
    "durata": 647,
@@ -12307,6 +13605,12 @@
     [
      "2026-12-06",
      164,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
+     167,
      null,
      null
     ]
@@ -12365,6 +13669,12 @@
      238,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     239,
+     null,
+     null
     ]
    ],
    "durata": 1021,
@@ -12421,6 +13731,12 @@
      143,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     145,
+     null,
+     null
     ]
    ],
    "durata": 768,
@@ -12474,6 +13790,12 @@
     ],
     [
      "2026-12-06",
+     69,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      69,
      null,
      null
@@ -12533,6 +13855,12 @@
      76,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     76,
+     null,
+     null
     ]
    ],
    "durata": 1699,
@@ -12586,6 +13914,12 @@
     ],
     [
      "2026-12-06",
+     471,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      471,
      null,
      null
@@ -12645,6 +13979,12 @@
      295,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     297,
+     null,
+     null
     ]
    ],
    "durata": 2661,
@@ -12698,6 +14038,12 @@
     ],
     [
      "2026-12-06",
+     166,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      166,
      null,
      null
@@ -12757,6 +14103,12 @@
      118,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     118,
+     null,
+     null
     ]
    ],
    "durata": 860,
@@ -12810,6 +14162,12 @@
     ],
     [
      "2026-12-06",
+     44000,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      44000,
      null,
      null
@@ -12869,6 +14227,12 @@
      174,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     174,
+     null,
+     null
     ]
    ],
    "durata": 849,
@@ -12922,6 +14286,12 @@
     ],
     [
      "2026-12-06",
+     651,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      651,
      null,
      null
@@ -12981,6 +14351,12 @@
      358,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     358,
+     null,
+     null
     ]
    ],
    "durata": 988,
@@ -13034,6 +14410,12 @@
     ],
     [
      "2026-12-06",
+     404,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      404,
      null,
      null
@@ -13093,6 +14475,12 @@
      506,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     509,
+     null,
+     null
     ]
    ],
    "durata": 2331,
@@ -13146,6 +14534,12 @@
     ],
     [
      "2026-12-06",
+     74000,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      74000,
      null,
      null
@@ -13205,6 +14599,12 @@
      69000,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     69000,
+     null,
+     null
     ]
    ],
    "durata": 1695,
@@ -13258,6 +14658,12 @@
     ],
     [
      "2026-12-06",
+     164000,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      164000,
      null,
      null
@@ -13317,6 +14723,12 @@
      27000,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     27000,
+     null,
+     null
     ]
    ],
    "durata": 706,
@@ -13370,6 +14782,12 @@
     ],
     [
      "2026-12-06",
+     2200,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      2200,
      null,
      null
@@ -13429,6 +14847,12 @@
      3500,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     3500,
+     null,
+     null
     ]
    ],
    "durata": 744,
@@ -13482,6 +14906,12 @@
     ],
     [
      "2026-12-06",
+     45000,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      45000,
      null,
      null
@@ -13541,6 +14971,12 @@
      2700,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     2700,
+     null,
+     null
     ]
    ],
    "durata": 856,
@@ -13594,6 +15030,12 @@
     ],
     [
      "2026-12-06",
+     1100,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      1100,
      null,
      null
@@ -13653,6 +15095,12 @@
      60000,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     60000,
+     null,
+     null
     ]
    ],
    "durata": 687,
@@ -13706,6 +15154,12 @@
     ],
     [
      "2026-12-06",
+     17000,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      17000,
      null,
      null
@@ -13765,6 +15219,12 @@
      27000,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     27000,
+     null,
+     null
     ]
    ],
    "durata": 520,
@@ -13818,6 +15278,12 @@
     ],
     [
      "2026-12-06",
+     2000,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      2000,
      null,
      null
@@ -13877,6 +15343,12 @@
      581,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     581,
+     null,
+     null
     ]
    ],
    "durata": 848,
@@ -13930,6 +15402,12 @@
     ],
     [
      "2026-12-06",
+     8800,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      8800,
      null,
      null
@@ -13989,6 +15467,12 @@
      325,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     326,
+     null,
+     null
     ]
    ],
    "durata": 917,
@@ -14042,6 +15526,12 @@
     ],
     [
      "2026-12-06",
+     3000,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      3000,
      null,
      null
@@ -14101,6 +15591,12 @@
      320,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     322,
+     null,
+     null
     ]
    ],
    "durata": 1264,
@@ -14154,6 +15650,12 @@
     ],
     [
      "2026-12-06",
+     1800,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      1800,
      null,
      null
@@ -14213,6 +15715,12 @@
      193,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     193,
+     null,
+     null
     ]
    ],
    "durata": 742,
@@ -14266,6 +15774,12 @@
     ],
     [
      "2026-12-06",
+     4800,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      4800,
      null,
      null
@@ -14325,6 +15839,12 @@
      8100,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     8100,
+     null,
+     null
     ]
    ],
    "durata": 767,
@@ -14378,6 +15898,12 @@
     ],
     [
      "2026-12-06",
+     34000,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      34000,
      null,
      null
@@ -14437,6 +15963,12 @@
      18000,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     18000,
+     null,
+     null
     ]
    ],
    "durata": 974,
@@ -14490,6 +16022,12 @@
     ],
     [
      "2026-12-06",
+     8300,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      8300,
      null,
      null
@@ -14549,6 +16087,12 @@
      273,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     276,
+     null,
+     null
     ]
    ],
    "durata": 810,
@@ -14602,6 +16146,12 @@
     ],
     [
      "2026-12-06",
+     8800,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      8800,
      null,
      null
@@ -14661,6 +16211,12 @@
      3800,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     3800,
+     null,
+     null
     ]
    ],
    "durata": 802,
@@ -14717,6 +16273,12 @@
      6200,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     6300,
+     null,
+     null
     ]
    ],
    "durata": 689,
@@ -14770,6 +16332,12 @@
     ],
     [
      "2026-12-06",
+     18000,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      18000,
      null,
      null
@@ -14829,6 +16397,12 @@
      9300,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     9300,
+     null,
+     null
     ]
    ],
    "durata": 702,
@@ -14882,6 +16456,12 @@
     ],
     [
      "2026-12-06",
+     428,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      428,
      null,
      null
@@ -14941,6 +16521,12 @@
      2600,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     2600,
+     null,
+     null
     ]
    ],
    "durata": 680,
@@ -14994,6 +16580,12 @@
     ],
     [
      "2026-12-06",
+     2500,
+     null,
+     null
+    ],
+    [
+     "2026-12-07",
      2500,
      null,
      null
@@ -15053,6 +16645,12 @@
      366,
      null,
      null
+    ],
+    [
+     "2026-12-07",
+     366,
+     null,
+     null
     ]
    ],
    "durata": 486,
@@ -15095,6 +16693,12 @@
     [
      "2026-12-06",
      140,
+     1,
+     null
+    ],
+    [
+     "2026-12-07",
+     144,
      1,
      null
     ]
