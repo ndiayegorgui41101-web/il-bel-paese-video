@@ -1,0 +1,24 @@
+{
+ "nota": "Shorts pubblicati dal sistema (uno per riga). Mai ripetere un argomento.",
+ "shorts": [
+  {
+   "data": "2026-12-07",
+   "ora": "19:06",
+   "argomento": "Livigno, zona extradoganale senza IVA (e Trepalle)",
+   "titolo": "In Italia C'è un Paese Dove Non Si Paga l'IVA 🇮🇹",
+   "fonti": [
+    "it.wikipedia Livigno",
+    "it.wikipedia Trepalle",
+    "Legge 17 luglio 1910 n. 516"
+   ],
+   "file": "shorts/2026-12-07_livigno.mp4",
+   "facebook": "https://www.facebook.com/reel/1447346324136517",
+   "tiktok": "https://www.tiktok.com/@il_bel_paese/video/7716624927410916647",
+   "youtube": "Metricool, in pubblicazione",
+   "stato": "pubblicato"
+  }
+ ],
+ "argomenti_gia_fatti_prima": [
+  "Campione d'Italia"
+ ]
+}

@@ -1,0 +1,616 @@
+{
+ "format": "9:16",
+ "crf": 23,
+ "gap": 0.05,
+ "tail": 0.8,
+ "crossfade": 0.4,
+ "geoms": {
+  "italy": {
+   "country": "Italy"
+  },
+  "switzerland": {
+   "country": "Switzerland"
+  },
+  "livigno": {
+   "comune": [
+    "Livigno"
+   ]
+  },
+  "lombardia": {
+   "region": [
+    "Lombardia"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "In Italia c'è un paese dove non si paga l'IVA... e non è un errore.",
+   "tts": "In Italia c'è un paese dove non si paga l'IVA... e non è un errore.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.8,
+     5.0
+    ],
+    [
+     0.1,
+     12.5,
+     42.8,
+     5.6,
+     1.4
+    ],
+    [
+     1.8,
+     10.14,
+     46.54,
+     7.6,
+     1.8
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.3,
+     "alpha": 0.5
+    },
+    {
+     "geom": "switzerland",
+     "color": "red",
+     "at": 2.2,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.5,
+     "text": "IVA 0%?",
+     "xy": [
+      540,
+      420
+     ],
+     "size": 120,
+     "tag": true,
+     "bg": "red"
+    }
+   ],
+   "rings": [
+    {
+     "at": 3.0,
+     "lonlat": [
+      10.14,
+      46.54
+     ],
+     "r": 60,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Siamo a Livigno, in provincia di Sondrio, a 1.816 metri di quota, stretto contro la Svizzera.",
+   "tts": "Siamo a Livigno, in provincia di Sondrio, a milleottocentosedici metri di quota, stretto contro la Svizzera.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.14,
+     46.54,
+     7.6
+    ],
+    [
+     0.1,
+     10.15,
+     46.55,
+     10.2,
+     2.2
+    ],
+    [
+     2.4,
+     10.12,
+     46.6,
+     9.6,
+     3.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "livigno",
+     "color": "blue",
+     "at": 0.6,
+     "alpha": 0.55
+    },
+    {
+     "geom": "switzerland",
+     "color": "red",
+     "at": 4.2,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.7,
+     "text": "LIVIGNO",
+     "lonlat": [
+      10.14,
+      46.54
+     ],
+     "size": 80
+    },
+    {
+     "at": 2.8,
+     "text": "1.816 m",
+     "lonlat": [
+      10.14,
+      46.54
+     ],
+     "dy": 100,
+     "size": 60,
+     "tag": true,
+     "bg": "blue"
+    },
+    {
+     "at": 4.4,
+     "text": "SVIZZERA",
+     "lonlat": [
+      10.03,
+      46.68
+     ],
+     "size": 64
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      10.136,
+      46.538
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Qui perfino l'acqua va dall'altra parte: il torrente finisce nell'Inn, poi nel Danubio... fino al Mar Nero.",
+   "tts": "Qui perfino l'acqua va dall'altra parte: il torrente finisce nell'Inn, poi nel Danubio... fino al Mar Nero.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.14,
+     46.54,
+     9.6
+    ],
+    [
+     0.1,
+     13.0,
+     47.3,
+     6.2,
+     1.8
+    ],
+    [
+     2.0,
+     20.0,
+     46.5,
+     5.6,
+     3.6
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.2,
+     "alpha": 0.4
+    }
+   ],
+   "routes": [
+    {
+     "id": "fiume",
+     "at": 0.8,
+     "dur": 5.2,
+     "pts": [
+      [
+       10.136,
+       46.538
+      ],
+      [
+       10.0997,
+       46.6997
+      ],
+      [
+       11.3933,
+       47.2683
+      ],
+      [
+       13.461,
+       48.5748
+      ],
+      [
+       16.3725,
+       48.2083
+      ],
+      [
+       19.0408,
+       47.4983
+      ],
+      [
+       20.4622,
+       44.8206
+      ],
+      [
+       29.65,
+       45.15
+      ]
+     ]
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.8,
+     "emoji": "💧",
+     "follow": "fiume",
+     "size": 70
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.4,
+     "text": "INN",
+     "lonlat": [
+      11.39,
+      47.27
+     ],
+     "dy": 60,
+     "size": 56
+    },
+    {
+     "at": 3.4,
+     "text": "DANUBIO",
+     "lonlat": [
+      19.04,
+      47.5
+     ],
+     "dy": -60,
+     "size": 56
+    },
+    {
+     "at": 5.2,
+     "text": "MAR NERO",
+     "lonlat": [
+      29.65,
+      45.15
+     ],
+     "dx": -40,
+     "dy": -70,
+     "size": 62,
+     "tag": true,
+     "bg": "blue"
+    }
+   ]
+  },
+  {
+   "text": "Per secoli, con la prima neve, il paese restava isolato fino a primavera. Il passo del Foscagno è aperto d'inverno solo dal 1952.",
+   "tts": "Per secoli, con la prima neve, il paese restava isolato fino a primavera. Il passo del Foscagno è aperto d'inverno solo dal millenovecentocinquantadue.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/01.jpg",
+     "tag": "Livigno",
+     "motion": "in",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "credit": "Foto: qwesy qwesy / Wikimedia Commons, CC BY 3.0"
+    },
+    {
+     "photo": "foto/04.jpg",
+     "tag": "Val di Livigno",
+     "motion": "out",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "credit": "Foto: Marcin Sulikowski / Wikimedia Commons, CC BY-SA 3.0"
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.2,
+     "text": "ISOLATI",
+     "xy": [
+      540,
+      520
+     ],
+     "size": 96,
+     "tag": true,
+     "bg": "blue"
+    },
+    {
+     "at": 8.4,
+     "text": "1952",
+     "xy": [
+      540,
+      760
+     ],
+     "size": 150
+    }
+   ],
+   "icons": [
+    {
+     "at": 1.3,
+     "emoji": "❄️",
+     "xy": [
+      540,
+      380
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "text": "Per questo, già dal 1538, gli abitanti ottennero esenzioni dai dazi. Le confermarono Napoleone, poi l'Austria... e nel 1910 una legge italiana.",
+   "tts": "Per questo, già dal millecinquecentotrentotto, gli abitanti ottennero esenzioni dai dazi. Le confermarono Napoleone, poi l'Austria... e nel millenovecentodieci una legge italiana.",
+   "style": "vintage",
+   "camera": [
+    [
+     0,
+     10.4,
+     46.4,
+     6.6
+    ],
+    [
+     0.1,
+     10.2,
+     46.5,
+     7.6,
+     10.0
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "livigno",
+     "color": "terra",
+     "at": 0.5,
+     "alpha": 0.7
+    }
+   ],
+   "year": {
+    "at": 1.4,
+    "text": "1538",
+    "y": 170,
+    "size": 130
+   },
+   "labels": [
+    {
+     "at": 4.6,
+     "text": "NAPOLEONE",
+     "xy": [
+      540,
+      640
+     ],
+     "size": 70,
+     "serif": true,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 6.0,
+     "text": "AUSTRIA",
+     "xy": [
+      540,
+      760
+     ],
+     "size": 70,
+     "serif": true,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 8.6,
+     "text": "ITALIA 1910",
+     "xy": [
+      540,
+      880
+     ],
+     "size": 80,
+     "tag": true,
+     "bg": "blue"
+    }
+   ]
+  },
+  {
+   "text": "Così oggi Livigno è zona extradoganale: niente IVA su carburante, tabacchi e alcolici.",
+   "tts": "Così oggi Livigno è zona extradoganale: niente IVA su carburante, tabacchi e alcolici.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/03.jpg",
+     "tag": "Livigno",
+     "motion": "in",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "credit": "Foto: Maurizio Moro5153 / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+     "photo": "foto/06.jpg",
+     "tag": "Livigno",
+     "motion": "out",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "credit": "Foto: Maurizio Moro5153 / Wikimedia Commons, CC BY-SA 4.0"
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.4,
+     "text": "ZONA EXTRADOGANALE",
+     "xy": [
+      540,
+      470
+     ],
+     "size": 68,
+     "tag": true,
+     "bg": "red"
+    },
+    {
+     "at": 3.6,
+     "text": "IVA 0%",
+     "xy": [
+      540,
+      900
+     ],
+     "size": 120,
+     "tag": true,
+     "bg": "blue"
+    }
+   ],
+   "icons": [
+    {
+     "at": 3.0,
+     "emoji": "⛽",
+     "xy": [
+      340,
+      700
+     ],
+     "size": 110
+    },
+    {
+     "at": 3.3,
+     "emoji": "🚬",
+     "xy": [
+      540,
+      700
+     ],
+     "size": 110
+    },
+    {
+     "at": 3.6,
+     "emoji": "🍷",
+     "xy": [
+      740,
+      700
+     ],
+     "size": 110
+    }
+   ]
+  },
+  {
+   "text": "E poco più in alto c'è Trepalle, a 2.250 metri: il paese con più di cento abitanti più alto d'Europa.",
+   "tts": "E poco più in alto c'è Trepalle, a duemiladuecentocinquanta metri: il paese con più di cento abitanti più alto d'Europa.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10.15,
+     46.54,
+     10.4
+    ],
+    [
+     0.1,
+     10.183,
+     46.533,
+     12.2,
+     2.4
+    ]
+   ],
+   "icons": [
+    {
+     "at": 0.9,
+     "emoji": "🏔️",
+     "lonlat": [
+      10.1833,
+      46.5333
+     ],
+     "size": 90
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.0,
+     "text": "TREPALLE",
+     "lonlat": [
+      10.1833,
+      46.5333
+     ],
+     "dy": -110,
+     "size": 76
+    },
+    {
+     "at": 2.6,
+     "text": "2.250 m",
+     "lonlat": [
+      10.1833,
+      46.5333
+     ],
+     "dy": 110,
+     "size": 64,
+     "tag": true,
+     "bg": "blue"
+    },
+    {
+     "at": 5.0,
+     "text": "N°1 IN EUROPA",
+     "xy": [
+      540,
+      420
+     ],
+     "size": 84,
+     "tag": true,
+     "bg": "red"
+    }
+   ],
+   "rings": [
+    {
+     "at": 1.0,
+     "lonlat": [
+      10.1833,
+      46.5333
+     ],
+     "r": 60,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Tu lo sapevi? Seguici: l'Italia e il mondo, mappa per mappa.",
+   "tts": "Tu lo sapevi? Seguici: l'Italia e il mondo, mappa per mappa.",
+   "style": "photo",
+   "photo": "foto/t01.jpg",
+   "motion": "in",
+   "focus": [
+    0.45,
+    0.75
+   ],
+   "tag": "Trepalle",
+   "credit": "Foto: MatthewGhera / Wikimedia Commons, CC BY 3.0",
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "LO SAPEVI?",
+     "xy": [
+      540,
+      480
+     ],
+     "size": 110,
+     "tag": true,
+     "bg": "blue"
+    }
+   ]
+  }
+ ],
+ "maxrate": "3500k"
+}
