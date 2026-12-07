@@ -1,4 +1,6 @@
-# Il Bel Paese — Shorts di mappe (stile GeoGlobeTales)
+# Il Bel Paese — Shorts: ricetta base (motore attuale su GitHub)
+
+Nota: il sistema automatico degli Shorts (attività programmata "Shorts mappe") usa sistema/stile_shorts.md, che arriva con l'aggiornamento "qualità GeoGlobeTales" (look ggt, lente, personaggi 3D). Questo file vale solo per il comando /short con il motore attuale.
 
 Formato e regole degli Shorts (9:16, 40–60 secondi) che il sistema fa e pubblica da solo 5 volte al giorno.
 Valgono anche tutte le regole fisse di CLAUDE.md (zero fatti inventati, coordinate da Wikipedia, foto con licenza commerciale, Bibbia del brand).
