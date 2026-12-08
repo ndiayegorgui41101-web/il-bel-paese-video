@@ -1,0 +1,167 @@
+{
+ "intro1": [
+  "nizza",
+  "01",
+  "Nizza"
+ ],
+ "intro2": [
+  "dubrovnik",
+  "03",
+  "Dubrovnik"
+ ],
+ "intro3": [
+  "palma",
+  "02",
+  "Palma di Maiorca"
+ ],
+ "intro4": [
+  "eiffel",
+  "05",
+  "Parigi"
+ ],
+ "venezia": [
+  "venezia",
+  "01",
+  "Venezia"
+ ],
+ "valencia": [
+  "valencia",
+  "02",
+  "Valencia"
+ ],
+ "benidorm": [
+  "benidorm",
+  "03",
+  "Benidorm"
+ ],
+ "roma": [
+  "roma",
+  "01",
+  "Roma"
+ ],
+ "firenze": [
+  "firenze",
+  "03",
+  "Firenze"
+ ],
+ "milano": [
+  "milano2",
+  "01",
+  "Milano"
+ ],
+ "lione": [
+  "lione",
+  "01",
+  "Lione"
+ ],
+ "chamonix": [
+  "chamonix",
+  "01",
+  "Monte Bianco"
+ ],
+ "nizza": [
+  "nizza",
+  "02",
+  "Nizza"
+ ],
+ "garda": [
+  "garda",
+  "01",
+  "Lago di Garda"
+ ],
+ "venezia2": [
+  "venezia",
+  "03",
+  "Venezia"
+ ],
+ "jesolo": [
+  "jesolo",
+  "03",
+  "Jesolo"
+ ],
+ "palma": [
+  "palma",
+  "04",
+  "Palma di Maiorca"
+ ],
+ "ibiza": [
+  "ibiza",
+  "03",
+  "Ibiza"
+ ],
+ "alhambra": [
+  "alhambra",
+  "01",
+  "Alhambra"
+ ],
+ "malaga": [
+  "malaga",
+  "04",
+  "Malaga"
+ ],
+ "eiffel": [
+  "eiffel",
+  "02",
+  "Parigi"
+ ],
+ "versailles": [
+  "versailles",
+  "06",
+  "Versailles"
+ ],
+ "spalato": [
+  "spalato",
+  "03",
+  "Spalato"
+ ],
+ "dubrovnik": [
+  "dubrovnik",
+  "02",
+  "Dubrovnik"
+ ],
+ "sagrada": [
+  "sagrada2",
+  "02",
+  "Sagrada Família"
+ ],
+ "costabrava": [
+  "costabrava",
+  "03",
+  "Tossa de Mar"
+ ],
+ "teide": [
+  "teide",
+  "06",
+  "Teide"
+ ],
+ "laspalmas": [
+  "laspalmas",
+  "03",
+  "Las Palmas"
+ ],
+ "dolomiti": [
+  "dolomiti",
+  "03",
+  "Dolomiti"
+ ],
+ "chiusura1": [
+  "venezia",
+  "04",
+  "Venezia"
+ ],
+ "chiusura2": [
+  "firenze",
+  "01",
+  "Firenze"
+ ],
+ "chiusura3": [
+  "roma",
+  "01",
+  "Roma"
+ ],
+ "chiusura4": [
+  "garda",
+  "02",
+  "Lago di Garda"
+ ]
+}

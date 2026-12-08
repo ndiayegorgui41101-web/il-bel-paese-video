@@ -4,7 +4,7 @@
   {
    "titolo": "I 10 Paesi Che Evadono Più Tasse in Europa.",
    "link": "https://www.youtube.com/watch?v=4QCNWgrjJjs",
-   "views": 144,
+   "views": 151,
    "durata": 694
   },
   {
@@ -28,7 +28,7 @@
   {
    "titolo": "I 15 comuni più ricchi d’Italia (il primo è un paesino)",
    "link": "https://www.youtube.com/watch?v=3GYvrd51y4g",
-   "views": 239,
+   "views": 244,
    "durata": 688
   },
   {
@@ -46,7 +46,7 @@
   {
    "titolo": "I 15 Paesi Che Amano di Più Visitare L'Italia",
    "link": "https://www.youtube.com/watch?v=ALE6ONJ9cUk",
-   "views": 167,
+   "views": 170,
    "durata": 991
   },
   {
@@ -58,7 +58,7 @@
   {
    "titolo": "La Sicilia nasconde qualcosa di cui nessuno parla",
    "link": "https://www.youtube.com/watch?v=H9wcufemOIg",
-   "views": 145,
+   "views": 152,
    "durata": 768
   },
   {
@@ -112,7 +112,7 @@
   {
    "titolo": "Qual è il Paese migliore d'Europa? La classifica completa",
    "link": "https://www.youtube.com/watch?v=FQE0t9NOjuM",
-   "views": 651,
+   "views": 652,
    "durata": 1688
   },
   {
@@ -130,7 +130,7 @@
   {
    "titolo": "I 10 migliori Paesi dove vivere e lavorare",
    "link": "https://www.youtube.com/watch?v=iIv9Y1BzX34",
-   "views": 509,
+   "views": 511,
    "durata": 2331
   },
   {
@@ -238,7 +238,7 @@
   {
    "titolo": "10 Castelli Medievali Italiani Ancora Abitati",
    "link": "https://www.youtube.com/watch?v=a3p-B1Us0LU",
-   "views": 322,
+   "views": 324,
    "durata": 1264
   },
   {
@@ -274,7 +274,7 @@
   {
    "titolo": "Dalla Più Povera alla Più Ricca - Classifica Regioni d'Italia",
    "link": "https://www.youtube.com/watch?v=aOhYi-DnP3g",
-   "views": 18000,
+   "views": 19000,
    "durata": 974
   },
   {
@@ -286,7 +286,7 @@
   {
    "titolo": "Vivere nel 1980 Era Davvero Meglio? Il Confronto con il 2026",
    "link": "https://www.youtube.com/watch?v=BEBmIcg0BjY",
-   "views": 276,
+   "views": 277,
    "durata": 810
   },
   {
@@ -340,7 +340,7 @@
   {
    "titolo": "Dove Vivere in Italia? L'Analisi Definitiva su Costi, Stipendi e Qualità della Vita",
    "link": "https://www.youtube.com/watch?v=Zsot_msIrdM",
-   "views": 366,
+   "views": 368,
    "durata": 486
   }
  ],
@@ -563,6 +563,29 @@
    ],
    "views": null,
    "pubblicato": null
+  },
+  {
+   "data": "2026-12-08",
+   "formato": "Classifica",
+   "argomento": "Le 10 regioni dell'Unione europea con più notti di turisti nel 2024 (Eurostat tour_occ_nin2, uguale all'Istat per l'Italia): Canarie 99,5, Catalogna 88,7, Croazia adriatica 88,4, Île-de-France 83,7, Andalusia 77,3, Baleari 73,8, Veneto 73,5, Provenza-Costa Azzurra 56,6, Rodano-Alpi 54,4, Comunità Valenciana 53,7 milioni; fuori classifica Lazio 51,8, Toscana 46,2, Lombardia 45,1; Veneto più della Svizzera (60,1), Canarie più del Portogallo (88,1)",
+   "titolo": "Le 10 Regioni d'Europa con Più Turisti (Solo Una è Italiana)",
+   "titoli_scartati": [
+    "Turismo: Una Regione Italiana Batte la Svizzera Intera",
+    "Le 10 Regioni d'Europa con Più Turisti (Classifica Eurostat)"
+   ],
+   "leva": "classifica + scarsità/curiosità sull'Italia tra parentesi (stessa struttura del 2/12, '3 Sono Italiane'); tema turismo come 'Quali Regioni Attraggono Più Turisti?' (34.000 views)",
+   "esperimento": "intro 'a confronto': si apre con due paragoni a sorpresa (una regione italiana contro la Svizzera, un arcipelago contro il Portogallo) senza dire quali",
+   "durata": 615,
+   "durata_nota": "stima a 143 parole/min (1.455 parole di voce): voce non ancora generata",
+   "stato": "copione, foto, storyboard, anteprime e miniature pronti; manca la voce (LUMENON_API_KEY assente nell'ambiente cloud l'8/12, nono giorno)",
+   "fonti": [
+    "Eurostat tour_occ_nin2 (2024, aggiornata il 20/10/2026)",
+    "Istat, I flussi turistici - Anno 2024 (9/3/2026)",
+    "Eurostat demo_r_d2jan",
+    "Wikipedia it"
+   ],
+   "views": null,
+   "pubblicato": null
   }
  ],
  "idee_usate": [
@@ -665,6 +688,21 @@
    "data": "2026-12-07",
    "link": "https://www.youtube.com/watch?v=vltdtVQurj0",
    "nota": "La Familia Italiana, 'Quale regione d'Italia ha più DNA GRECO?', 178.000 views, x36: classifiche di identità italiana tirano (outlier della ricerca del 7/12)"
+  },
+  {
+   "data": "2026-12-08",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_nin2/default/table",
+   "nota": "Eurostat tour_occ_nin2 aggiornata il 20/10/2026: notti di turisti per regione NUTS 2; usato il 2024 (il 2025 per l'Italia non è in linea con l'Istat)"
+  },
+  {
+   "data": "2026-12-08",
+   "link": "https://www.youtube.com/watch?v=6I2FapDf_tI",
+   "nota": "Abbo, 'Ho visitato tutti i paesi d'Europa. Ecco la mia classifica', 130.000 views, x24,5 (outlier della ricerca dell'8/12): classifiche di viaggio in Europa"
+  },
+  {
+   "data": "2026-12-08",
+   "link": "nostro canale",
+   "nota": "'Quali Regioni Attraggono Più Turisti?' (34.000 views) e 'Quali Regioni Attirano più Turisti Stranieri?' (17.000): tema turismo, qui allargato all'Europa"
   }
  ],
  "esperimenti": [
@@ -739,6 +777,14 @@
    "ipotesi": "per il pubblico 55+ la sfida con i vicini francesi su un orgoglio italiano (il vino) porta più clic della lista neutra; il loop 'chi vince?' resta aperto fino al primo posto",
    "misura": "views 7g vs mediana delle nostre classifiche; CTR se Khadim lo condivide",
    "esito": null
+  },
+  {
+   "data": "2026-12-08",
+   "video": "Le 10 Regioni d'Europa con Più Turisti (Solo Una è Italiana)",
+   "variabile": "tipo di intro: apertura con due confronti a sorpresa (Veneto più della Svizzera, Canarie più del Portogallo) senza svelare le regioni, ripresi quando arrivano in classifica",
+   "ipotesi": "un paragone concreto con un Paese intero incuriosisce più di una domanda generica: più retention nei primi 30 secondi e più durata media",
+   "misura": "views 7g vs mediana delle nostre classifiche; retention a 30 s se Khadim la condivide",
+   "esito": null
   }
  ],
  "cosa_funziona": {
@@ -764,6 +810,10 @@
   {
    "data": "2026-12-07",
    "nota": "Ottavo giorno senza LUMENON_API_KEY: otto video pronti senza voce (30/11-7/12). Esperimento IVA valutato a 7 giorni: 144 views, in linea con la mediana delle nostre classifiche recenti (145). Commenti YouTube bloccati dal controllo anti-bot. idee.py: 326 canali, 7.570 video, 1.007 outlier, molti fuori nicchia (calcio, film)."
+  },
+  {
+   "data": "2026-12-08",
+   "nota": "Nono giorno senza LUMENON_API_KEY: nove video pronti senza voce (30/11-8/12). Video IVA a 151 views (8 giorni). Commenti YouTube bloccati dal controllo anti-bot. idee.py: 332 canali, 7.623 video, 986 outlier. Eurostat tour_occ_nin2 2025 per l'Italia (+15%) non coincide con l'Istat (+2,3%): usato il 2024."
   }
  ]
 }

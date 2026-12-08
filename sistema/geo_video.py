@@ -9,6 +9,7 @@ import json, math, os, subprocess, sys, argparse, io, time, urllib.request, hash
 from concurrent.futures import ThreadPoolExecutor
 from multiprocessing import Pool
 import numpy as np
+import shapely
 import cairo
 import geopandas as gpd
 from shapely.geometry import shape, mapping
@@ -177,7 +178,8 @@ def load_geoms(names):
             g = g.intersection(box(*spec["bbox"]))
         if g.is_empty:
             raise SystemExit(f"geometria vuota: {nm} {spec}")
-        g = shp_transform(lambda x, y, z=None: merc_np(x, y), g)
+        # shapely 2: trasformazione vettoriale (prima shapely.ops.transform: deprecata, centinaia di avvisi nel log)
+        g = shapely.transform(g, lambda c: np.column_stack(merc_np(c[:, 0], c[:, 1])))
         GEOMS[nm] = {"g": g, "lv": {}}
 
 

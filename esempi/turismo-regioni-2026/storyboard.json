@@ -1,0 +1,4849 @@
+{
+ "format": "16:9",
+ "crf": 21,
+ "maxrate": "4500k",
+ "gap": 0.05,
+ "tail": 1.2,
+ "crossfade": 0.4,
+ "fonti": "Eurostat tour_occ_nin2 (2024, agg. 20/10/2026); Istat, I flussi turistici - Anno 2024 (9/3/2026); Eurostat demo_r_d2jan; Wikipedia",
+ "geoms": {
+  "catalogna": {
+   "nuts": [
+    "ES51"
+   ]
+  },
+  "toscana": {
+   "nuts": [
+    "ITI1"
+   ]
+  },
+  "v_bosnia": {
+   "country": "Bosnia and Herzegovina"
+  },
+  "rhonealpes": {
+   "nuts": [
+    "FRK2"
+   ]
+  },
+  "andalusia": {
+   "nuts": [
+    "ES61"
+   ]
+  },
+  "hr_adriatica": {
+   "nuts": [
+    "HR03"
+   ]
+  },
+  "v_italy": {
+   "country": "Italy"
+  },
+  "v_austria": {
+   "country": "Austria"
+  },
+  "switzerland": {
+   "country": "Switzerland"
+  },
+  "v_slovenia": {
+   "country": "Slovenia"
+  },
+  "v_switzerland": {
+   "country": "Switzerland"
+  },
+  "v_france": {
+   "country": "France",
+   "bbox": [
+    -6,
+    41,
+    10,
+    52
+   ]
+  },
+  "portugal": {
+   "country": "Portugal"
+  },
+  "croatia": {
+   "country": "Croatia"
+  },
+  "italy": {
+   "country": "Italy"
+  },
+  "spain": {
+   "country": "Spain"
+  },
+  "turkey": {
+   "country": "Turkey"
+  },
+  "lombardia": {
+   "nuts": [
+    "ITC4"
+   ]
+  },
+  "v_croatia": {
+   "country": "Croatia"
+  },
+  "veneto": {
+   "nuts": [
+    "ITH3"
+   ]
+  },
+  "idf": {
+   "nuts": [
+    "FR10"
+   ]
+  },
+  "france": {
+   "country": "France",
+   "bbox": [
+    -6,
+    41,
+    10,
+    52
+   ]
+  },
+  "valenciana": {
+   "nuts": [
+    "ES52"
+   ]
+  },
+  "baleari": {
+   "nuts": [
+    "ES53"
+   ]
+  },
+  "lazio": {
+   "nuts": [
+    "ITI4"
+   ]
+  },
+  "paca": {
+   "nuts": [
+    "FRL0"
+   ]
+  },
+  "canarie": {
+   "nuts": [
+    "ES70"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "text": "Una sola regione italiana, in un anno, ospita più notti di turisti di tutta la Svizzera.",
+   "tts": "Una sola regione italiana, in un anno, ospita più notti di turisti di tutta la Svizzera.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10,
+     40,
+     2.8,
+     0.1
+    ],
+    [
+     0.1,
+     10.5,
+     46.3,
+     5.6,
+     2.4
+    ],
+    [
+     2.5,
+     10.5,
+     46.3,
+     5.949999999999999,
+     4.813286713286713
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "switzerland",
+     "color": "red",
+     "at": 6.03,
+     "alpha": 0.55
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.69,
+     "emoji": "❓",
+     "lonlat": [
+      12.4,
+      43.2
+     ],
+     "size": 100
+    }
+   ],
+   "sfx": [
+    [
+     0.05,
+     "riser",
+     -8
+    ],
+    [
+     6.03,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E un arcipelago, da solo, ne ospita più del Portogallo intero.",
+   "tts": "E un arcipelago, da solo, ne ospita più del Portogallo intero.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/nizza/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Spike / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Nizza"
+    },
+    {
+     "photo": "foto/dubrovnik/03.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Diego Delso / Wikimedia Commons, CC BY-SA 3.0",
+     "tag": "Dubrovnik"
+    },
+    {
+     "photo": "foto/palma/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 de",
+     "tag": "Palma di Maiorca"
+    },
+    {
+     "photo": "foto/eiffel/05.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Maksim Sokolov (maxergon.com) / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Parigi"
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.37,
+     "text": "PIÙ DEL PORTOGALLO",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1398,
+      220
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "Oggi, numeri alla mano, vediamo le dieci regioni dell'Unione europea che ospitano più turisti, dalla decima alla prima.",
+   "tts": "Oggi, numeri alla mano, vediamo le dieci regioni dell'Unione europea che ospitano più turisti, dalla decima alla prima.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     10,
+     46,
+     5.4,
+     0.1
+    ],
+    [
+     0.1,
+     4,
+     44,
+     4.3,
+     2.4
+    ],
+    [
+     2.5,
+     4,
+     44,
+     4.6499999999999995,
+     5.652447552447553
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.22,
+     "text": "TOP 10 DEL TURISMO",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1315,
+      220
+     ],
+     "size": 90
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.8,
+     "emoji": "📍",
+     "lonlat": [
+      -0.366667,
+      39.483333
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.02,
+     "emoji": "📍",
+     "lonlat": [
+      4.834167,
+      45.766944
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.24,
+     "emoji": "📍",
+     "lonlat": [
+      7.268333,
+      43.701944
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.46,
+     "emoji": "📍",
+     "lonlat": [
+      12.331944,
+      45.439722
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.68,
+     "emoji": "📍",
+     "lonlat": [
+      2.65,
+      39.566667
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.9,
+     "emoji": "📍",
+     "lonlat": [
+      -3.6,
+      37.183333
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.12,
+     "emoji": "📍",
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.34,
+     "emoji": "📍",
+     "lonlat": [
+      18.108333,
+      42.640278
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.56,
+     "emoji": "📍",
+     "lonlat": [
+      2.176944,
+      41.3825
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.78,
+     "emoji": "📍",
+     "lonlat": [
+      -15.4167,
+      28.15
+     ],
+     "size": 54
+    }
+   ],
+   "sfx": [
+    [
+     2.22,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Contiamo le notti passate dai turisti in alberghi, campeggi e case vacanza, secondo i dati Eurostat del 2024: per l'Italia coincidono con quelli dell'Istat.",
+   "tts": "Contiamo le notti passate dai turisti in alberghi, campeggi e case vacanza, secondo i dati Eurostat del duemilaventiquattro: per l'Italia coincidono con quelli dell'Istat.",
+   "style": "photo",
+   "photo": "foto/venezia/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Martin Falbisoner / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Venezia",
+   "labels": [
+    {
+     "at": 5.36,
+     "text": "EUROSTAT · DATI 2024",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1322,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "E alla fine scopriamo anche quante italiane ci sono, tra le prime dieci.",
+   "tts": "E alla fine scopriamo anche quante italiane ci sono, tra le prime dieci.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     4,
+     44,
+     4.6,
+     0.1
+    ],
+    [
+     0.1,
+     12.4,
+     42.6,
+     5.6,
+     2.4
+    ],
+    [
+     2.5,
+     12.4,
+     42.6,
+     5.949999999999999,
+     3.554545454545455
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.65
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.65,
+     "emoji": "❓",
+     "lonlat": [
+      12.6,
+      42.6
+     ],
+     "size": 110
+    }
+   ],
+   "sfx": [
+    [
+     4.55,
+     "riser",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Decimo posto, sulla costa orientale della Spagna: la Comunità Valenciana, con 53,7 milioni di notti.",
+   "tts": "Decimo posto, sulla costa orientale della Spagna: la Comunità Valenciana, con cinquantatré virgola sette milioni di notti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     5,
+     44,
+     4.6,
+     0.1
+    ],
+    [
+     0.1,
+     -0.6,
+     39.3,
+     6.9,
+     2.4
+    ],
+    [
+     2.5,
+     -0.6,
+     39.3,
+     7.25,
+     5.232867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "valenciana",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.55
+    }
+   ],
+   "chapter": "Posizione 10",
+   "chapter_sub": "Comunità Valenciana",
+   "labels": [
+    {
+     "at": 4.56,
+     "text": "53,7 MILIONI DI NOTTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1323,
+      350
+     ],
+     "size": 76
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -0.366667,
+      39.483333
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      -0.366667,
+      39.483333
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.56,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Il capoluogo è Valencia, la terza città della Spagna per abitanti, dopo Madrid e Barcellona.",
+   "tts": "Il capoluogo è Valencia, la terza città della Spagna per abitanti, dopo Madrid e Barcellona.",
+   "style": "street",
+   "camera": [
+    [
+     0,
+     -0.6,
+     39.3,
+     8.0,
+     0.1
+    ],
+    [
+     0.1,
+     -0.37,
+     39.47,
+     11.6,
+     2.4
+    ],
+    [
+     2.5,
+     -0.37,
+     39.47,
+     11.95,
+     4.393706293706293
+    ]
+   ],
+   "labels": [
+    {
+     "at": 1.03,
+     "text": "VALENCIA",
+     "lonlat": [
+      -0.366667,
+      39.483333
+     ],
+     "dy": -60,
+     "size": 46
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -0.366667,
+      39.483333
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -0.366667,
+      39.483333
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Qui c'è la Città delle Arti e delle Scienze, con i suoi edifici bianchi sull'acqua.",
+   "tts": "Qui c'è la Città delle Arti e delle Scienze, con i suoi edifici bianchi sull'acqua.",
+   "style": "photo",
+   "photo": "foto/valencia/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Ermell / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Valencia"
+  },
+  {
+   "text": "Spostandoci verso sud, lungo la costa, c'è Benidorm. Secondo Wikipedia è la città con più grattacieli per abitante del mondo.",
+   "tts": "Spostandoci verso sud, lungo la costa, c'è Benidorm. Secondo Wikipedia è la città con più grattacieli per abitante del mondo.",
+   "style": "street",
+   "camera": [
+    [
+     0,
+     -0.4,
+     39.2,
+     7.6,
+     0.1
+    ],
+    [
+     0.1,
+     -0.13,
+     38.54,
+     11.4,
+     2.4
+    ],
+    [
+     2.5,
+     -0.13,
+     38.54,
+     11.75,
+     6.491608391608391
+    ]
+   ],
+   "labels": [
+    {
+     "at": 2.89,
+     "text": "BENIDORM",
+     "lonlat": [
+      -0.131389,
+      38.534167
+     ],
+     "dy": -60,
+     "size": 46
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -0.131389,
+      38.534167
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -0.131389,
+      38.534167
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Un muro di torri sul mare, costruito per chi arriva in vacanza.",
+   "tts": "Un muro di torri sul mare, costruito per chi arriva in vacanza.",
+   "style": "photo",
+   "photo": "foto/benidorm/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Francesc Fort / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Benidorm"
+  },
+  {
+   "text": "E qui poco più della metà delle notti è di turisti stranieri: 29,4 milioni su 53,7.",
+   "tts": "E qui poco più della metà delle notti è di turisti stranieri: ventinove virgola quattro milioni su cinquantatré virgola sette.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -0.13,
+     38.54,
+     9.0,
+     0.1
+    ],
+    [
+     0.1,
+     -0.6,
+     39.2,
+     7.2,
+     2.4
+    ],
+    [
+     2.5,
+     -0.6,
+     39.2,
+     7.55,
+     6.491608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "valenciana",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.13,
+     "text": "STRANIERI 29,4 MILIONI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1341,
+      220
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Prima di salire, guardiamo chi è rimasto appena fuori. All'undicesimo posto c'è il Lazio, con 51,8 milioni di notti.",
+   "tts": "Prima di salire, guardiamo chi è rimasto appena fuori. All'undicesimo posto c'è il Lazio, con cinquantuno virgola otto milioni di notti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -0.4,
+     39.3,
+     4.8,
+     0.1
+    ],
+    [
+     0.1,
+     12.6,
+     42.0,
+     6.9,
+     2.4
+    ],
+    [
+     2.5,
+     12.6,
+     42.0,
+     7.25,
+     6.911188811188811
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "lazio",
+     "color": "orange",
+     "at": 5.38,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.09,
+     "text": "11° LAZIO · 51,8 MILIONI",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1327,
+      220
+     ],
+     "size": 66
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      12.482778,
+      41.893056
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      12.482778,
+      41.893056
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Quasi tutte a Roma: secondo l'Istat, la capitale da sola ne conta 42,7 milioni. È il primo comune d'Italia per presenze turistiche.",
+   "tts": "Quasi tutte a Roma: secondo l'Istat, la capitale da sola ne conta quarantadue virgola sette milioni. È il primo comune d'Italia per presenze turistiche.",
+   "style": "photo",
+   "photo": "foto/roma/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: NikonZ7II / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Roma",
+   "labels": [
+    {
+     "at": 4.37,
+     "text": "ROMA · 42,7 MILIONI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1373,
+      220
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "Al dodicesimo posto la Toscana, con 46,2 milioni. E al tredicesimo la Lombardia, con 45,1.",
+   "tts": "Al dodicesimo posto la Toscana, con quarantasei virgola due milioni. E al tredicesimo la Lombardia, con quarantacinque virgola uno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.6,
+     42.0,
+     6.6,
+     0.1
+    ],
+    [
+     0.1,
+     10.6,
+     44.6,
+     6.5,
+     2.4
+    ],
+    [
+     2.5,
+     10.6,
+     44.6,
+     6.85,
+     6.072027972027971
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "lazio",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "toscana",
+     "color": "orange",
+     "at": 1.4,
+     "alpha": 0.6
+    },
+    {
+     "geom": "lombardia",
+     "color": "orange",
+     "at": 5.42,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.4,
+     "text": "12° TOSCANA 46,2",
+     "lonlat": [
+      11.255833,
+      43.771389
+     ],
+     "dy": 60,
+     "size": 38,
+     "tag": true,
+     "bg": "red"
+    },
+    {
+     "at": 5.42,
+     "text": "13° LOMBARDIA 45,1",
+     "lonlat": [
+      9.19,
+      45.4669
+     ],
+     "dy": -60,
+     "size": 38,
+     "tag": true,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "text": "In Toscana pesa Firenze, quarto comune d'Italia con 9,2 milioni di notti. E in Lombardia Milano, che con 14,1 milioni è seconda solo a Roma.",
+   "tts": "In Toscana pesa Firenze, quarto comune d'Italia con nove virgola due milioni di notti. E in Lombardia Milano, che con quattordici virgola uno milioni è seconda solo a Roma.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/firenze/03.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Lauramcr92 / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Firenze"
+    },
+    {
+     "photo": "foto/milano2/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Steffen Schmitz / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Milano"
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.68,
+     "text": "FIRENZE 9,2 · MILANO 14,1",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1322,
+      220
+     ],
+     "size": 64
+    }
+   ]
+  },
+  {
+   "text": "Il Lazio, una volta, era molto più indietro. Nel 2014 le notti erano 30,8 milioni: in dieci anni sono cresciute di due terzi.",
+   "tts": "Il Lazio, una volta, era molto più indietro. Nel duemilaquattordici le notti erano trenta virgola otto milioni: in dieci anni sono cresciute di due terzi.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_italy"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2014",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     12.539371337339583,
+     42.0,
+     6.0,
+     0.6
+    ],
+    [
+     0.6,
+     12.6,
+     42.0,
+     6.4,
+     9.889510489510489
+    ]
+   ],
+   "labels": [
+    {
+     "at": 5.65,
+     "text": "LAZIO 2014: 30,8 MILIONI",
+     "lonlat": [
+      12.6,
+      42.3
+     ],
+     "dy": 0,
+     "size": 52,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Torniamo alla classifica. Nono posto, appena oltre le Alpi: il Rodano-Alpi, in Francia, con 54,4 milioni di notti.",
+   "tts": "Torniamo alla classifica. Nono posto, appena oltre le Alpi: il Rodano-Alpi, in Francia, con cinquantaquattro virgola quattro milioni di notti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.6,
+     42.0,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     5.8,
+     45.6,
+     6.9,
+     2.4
+    ],
+    [
+     2.5,
+     5.8,
+     45.6,
+     7.25,
+     6.491608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "valenciana",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "rhonealpes",
+     "color": "red",
+     "at": 2.0,
+     "alpha": 0.55
+    }
+   ],
+   "chapter": "Posizione 9",
+   "chapter_sub": "Rodano-Alpi",
+   "labels": [
+    {
+     "at": 5.44,
+     "text": "54,4 MILIONI DI NOTTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1323,
+      350
+     ],
+     "size": 76
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      4.834167,
+      45.766944
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      4.834167,
+      45.766944
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     5.44,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Oggi fa parte della regione Alvernia-Rodano-Alpi, ma nelle statistiche europee si conta ancora da sola. Il suo capoluogo è Lione.",
+   "tts": "Oggi fa parte della regione Alvernia-Rodano-Alpi, ma nelle statistiche europee si conta ancora da sola. Il suo capoluogo è Lione.",
+   "style": "street",
+   "camera": [
+    [
+     0,
+     5.4,
+     45.6,
+     8.0,
+     0.1
+    ],
+    [
+     0.1,
+     4.83,
+     45.76,
+     11.8,
+     2.4
+    ],
+    [
+     2.5,
+     4.83,
+     45.76,
+     12.15,
+     6.491608391608391
+    ]
+   ],
+   "labels": [
+    {
+     "at": 8.0,
+     "text": "LIONE",
+     "lonlat": [
+      4.834167,
+      45.766944
+     ],
+     "dy": -60,
+     "size": 46
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      4.834167,
+      45.766944
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      4.834167,
+      45.766944
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "E qui, al contrario delle isole spagnole, sette notti su dieci sono di turisti francesi.",
+   "tts": "E qui, al contrario delle isole spagnole, sette notti su dieci sono di turisti francesi.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     4.83,
+     45.76,
+     9.0,
+     0.1
+    ],
+    [
+     0.1,
+     5.8,
+     45.6,
+     7.2,
+     2.4
+    ],
+    [
+     2.5,
+     5.8,
+     45.6,
+     7.55,
+     4.393706293706293
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "rhonealpes",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.0,
+     "text": "70% FRANCESI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "E dal 1998 il sito storico di Lione è patrimonio dell'umanità Unesco.",
+   "tts": "E dal millenovecentonovantotto il sito storico di Lione è patrimonio dell'umanità Unesco.",
+   "style": "photo",
+   "photo": "foto/lione/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Sebleouf / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Lione"
+  },
+  {
+   "text": "Poco più in là c'è il Monte Bianco, la montagna più alta delle Alpi, proprio sul confine tra noi e la Francia.",
+   "tts": "Poco più in là c'è il Monte Bianco, la montagna più alta delle Alpi, proprio sul confine tra noi e la Francia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     6.0,
+     45.7,
+     7.6,
+     0.1
+    ],
+    [
+     0.1,
+     6.88,
+     45.86,
+     9.6,
+     2.4
+    ],
+    [
+     2.5,
+     6.88,
+     45.86,
+     9.95,
+     7.330769230769231
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "rhonealpes",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.85,
+     "text": "MONTE BIANCO",
+     "lonlat": [
+      6.865,
+      45.832778
+     ],
+     "dy": -60,
+     "size": 44
+    }
+   ],
+   "icons": [
+    {
+     "at": 1.85,
+     "emoji": "🏔️",
+     "lonlat": [
+      6.865,
+      45.832778
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Sotto la montagna passa il traforo del Monte Bianco: 11,6 chilometri, aperto nel 1965, da Courmayeur a Chamonix.",
+   "tts": "Sotto la montagna passa il traforo del Monte Bianco: undici virgola sei chilometri, aperto nel millenovecentosessantacinque, da Courmayeur a Chamonix.",
+   "style": "street",
+   "camera": [
+    [
+     0,
+     6.88,
+     45.86,
+     9.6,
+     0.1
+    ],
+    [
+     0.1,
+     6.9,
+     45.86,
+     10.4,
+     2.4
+    ],
+    [
+     2.5,
+     6.9,
+     45.86,
+     10.75,
+     6.491608391608391
+    ]
+   ],
+   "labels": [
+    {
+     "at": 2.97,
+     "text": "TRAFORO · 11,6 KM",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1423,
+      220
+     ],
+     "size": 76
+    },
+    {
+     "at": 7.89,
+     "text": "CHAMONIX",
+     "lonlat": [
+      6.866667,
+      45.916667
+     ],
+     "dy": -60,
+     "size": 42
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      6.92138,
+      45.84673
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      6.92138,
+      45.84673
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "E questa è la vista dall'Aiguille du Midi, sopra Chamonix: in fondo, la cima del Monte Bianco.",
+   "tts": "E questa è la vista dall'Aiguille du Midi, sopra Chamonix: in fondo, la cima del Monte Bianco.",
+   "style": "photo",
+   "photo": "foto/chamonix/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Christian David / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Monte Bianco"
+  },
+  {
+   "text": "Ottavo posto, scendendo verso il mare: Provenza-Alpi-Costa Azzurra, con 56,6 milioni di notti.",
+   "tts": "Ottavo posto, scendendo verso il mare: Provenza-Alpi-Costa Azzurra, con cinquantasei virgola sei milioni di notti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     6.0,
+     45.6,
+     6.4,
+     0.1
+    ],
+    [
+     0.1,
+     6.2,
+     43.9,
+     7.0,
+     2.4
+    ],
+    [
+     2.5,
+     6.2,
+     43.9,
+     7.35,
+     4.393706293706293
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "rhonealpes",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "paca",
+     "color": "red",
+     "at": 2.0,
+     "alpha": 0.55
+    }
+   ],
+   "chapter": "Posizione 8",
+   "chapter_sub": "Provenza-Costa Azzurra",
+   "labels": [
+    {
+     "at": 3.97,
+     "text": "56,6 MILIONI DI NOTTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1323,
+      350
+     ],
+     "size": 76
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      5.377223,
+      43.2975
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      5.377223,
+      43.2975
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.97,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "È la regione di Marsiglia, di Cannes e di Nizza, a pochi chilometri dalla Liguria.",
+   "tts": "È la regione di Marsiglia, di Cannes e di Nizza, a pochi chilometri dalla Liguria.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     6.2,
+     43.9,
+     7.2,
+     0.1
+    ],
+    [
+     0.1,
+     7.0,
+     43.75,
+     8.6,
+     2.4
+    ],
+    [
+     2.5,
+     7.0,
+     43.75,
+     8.95,
+     4.393706293706293
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.22,
+     "text": "NIZZA",
+     "lonlat": [
+      7.268333,
+      43.701944
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 1.23,
+     "text": "MARSIGLIA",
+     "lonlat": [
+      5.377223,
+      43.2975
+     ],
+     "dy": -60,
+     "size": 44
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      7.268333,
+      43.701944
+     ],
+     "size": 70
+    },
+    {
+     "at": 0.9,
+     "emoji": "📍",
+     "lonlat": [
+      5.377223,
+      43.2975
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      7.268333,
+      43.701944
+     ],
+     "r": 40,
+     "pulse": true
+    },
+    {
+     "at": 1.1,
+     "lonlat": [
+      5.377223,
+      43.2975
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Qui siamo sulla Promenade des Anglais, il lungomare di Nizza.",
+   "tts": "Qui siamo sulla Promenad dez Anglé, il lungomare di Nizza.",
+   "style": "photo",
+   "photo": "foto/nizza/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Uhooep / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Nizza"
+  },
+  {
+   "text": "Anche qui il turismo parla soprattutto francese: due notti su tre sono di turisti del posto.",
+   "tts": "Anche qui il turismo parla soprattutto francese: due notti su tre sono di turisti del posto.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     7.0,
+     43.75,
+     8.4,
+     0.1
+    ],
+    [
+     0.1,
+     6.2,
+     43.95,
+     7.3,
+     2.4
+    ],
+    [
+     2.5,
+     6.2,
+     43.95,
+     7.6499999999999995,
+     4.813286713286713
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "paca",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.58,
+     "text": "67% FRANCESI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "E Nizza, una volta, era dei Savoia. Con il Trattato di Torino del 1860 la contea di Nizza passò alla Francia.",
+   "tts": "E Nizza, una volta, era dei Savoia. Con il Trattato di Torino del milleottocentosessanta la contea di Nizza passò alla Francia.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_italy",
+    "v_france"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "1860",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     7.36,
+     44.2,
+     6.6,
+     0.6
+    ],
+    [
+     0.6,
+     7.4,
+     44.2,
+     7.0,
+     8.211188811188812
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "CONTEA DI NIZZA",
+     "lonlat": [
+      7.27,
+      43.85
+     ],
+     "dy": -50,
+     "size": 52,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "text": "E proprio a Nizza, nel 1807, era nato Giuseppe Garibaldi.",
+   "tts": "E proprio a Nizza, nel milleottocentosette, era nato Giuseppe Garibaldi.",
+   "style": "street",
+   "camera": [
+    [
+     0,
+     7.3,
+     43.8,
+     9.0,
+     0.1
+    ],
+    [
+     0.1,
+     7.27,
+     43.7,
+     12.4,
+     2.097902097902098
+    ],
+    [
+     2.197902097902098,
+     7.27,
+     43.7,
+     12.65,
+     2.597902097902098
+    ]
+   ],
+   "labels": [
+    {
+     "at": 3.61,
+     "text": "NIZZA · GARIBALDI 1807",
+     "lonlat": [
+      7.268333,
+      43.701944
+     ],
+     "dy": -60,
+     "size": 42
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      7.268333,
+      43.701944
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      7.268333,
+      43.701944
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Settimo posto. Ed eccoci in Italia: il Veneto, con 73,5 milioni di notti. È la prima regione italiana della classifica.",
+   "tts": "Settimo posto. Ed eccoci in Italia: il Veneto, con settantatré virgola cinque milioni di notti. È la prima regione italiana della classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     7.3,
+     43.8,
+     5.6,
+     0.1
+    ],
+    [
+     0.1,
+     12.0,
+     45.65,
+     7.4,
+     2.4
+    ],
+    [
+     2.5,
+     12.0,
+     45.65,
+     7.75,
+     7.330769230769231
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "paca",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "veneto",
+     "color": "blue",
+     "at": 2.0,
+     "alpha": 0.75
+    }
+   ],
+   "chapter": "Posizione 7",
+   "chapter_sub": "Veneto",
+   "labels": [
+    {
+     "at": 3.34,
+     "text": "73,5 MILIONI DI NOTTI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1295,
+      350
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      12.331944,
+      45.439722
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      12.331944,
+      45.439722
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.34,
+     "boom",
+     -7
+    ]
+   ]
+  },
+  {
+   "text": "È la regione che, da sola, supera la Svizzera intera: 73,5 milioni di notti contro 60,1.",
+   "tts": "È la regione che, da sola, supera la Svizzera intera: settantatré virgola cinque milioni di notti contro sessanta virgola uno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.0,
+     45.65,
+     7.0,
+     0.1
+    ],
+    [
+     0.1,
+     10.5,
+     46.3,
+     6.3,
+     2.4
+    ],
+    [
+     2.5,
+     10.5,
+     46.3,
+     6.6499999999999995,
+     6.491608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "veneto",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.75
+    },
+    {
+     "geom": "switzerland",
+     "color": "red",
+     "at": 0.6,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.99,
+     "text": "SVIZZERA 60,1",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "E sette notti su dieci sono di turisti stranieri.",
+   "tts": "E sette notti su dieci sono di turisti stranieri.",
+   "style": "photo",
+   "photo": "foto/garda/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Zairon / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Lago di Garda",
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "70% STRANIERI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Una volta erano meno: nel 2014 le notti in Veneto erano 61,9 milioni. Oggi, invece, sono quasi dodici milioni in più.",
+   "tts": "Una volta erano meno: nel duemilaquattordici le notti in Veneto erano sessantuno virgola nove milioni. Oggi, invece, sono quasi dodici milioni in più.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_italy"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2014",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     11.96,
+     45.65,
+     6.6,
+     0.6
+    ],
+    [
+     0.6,
+     12.0,
+     45.65,
+     7.0,
+     9.05034965034965
+    ]
+   ],
+   "labels": [
+    {
+     "at": 4.5,
+     "text": "VENETO 2014: 61,9 MILIONI",
+     "lonlat": [
+      11.9,
+      45.75
+     ],
+     "dy": 0,
+     "size": 50,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Secondo l'Istat, Venezia è il terzo comune d'Italia per presenze, dopo Roma e Milano: 13,3 milioni di notti in un anno.",
+   "tts": "Secondo l'Istat, Venezia è il terzo comune d'Italia per presenze, dopo Roma e Milano: tredici virgola tre milioni di notti in un anno.",
+   "style": "street",
+   "camera": [
+    [
+     0,
+     12.2,
+     45.5,
+     9.4,
+     0.1
+    ],
+    [
+     0.1,
+     12.33,
+     45.44,
+     12.2,
+     2.4
+    ],
+    [
+     2.5,
+     12.33,
+     45.44,
+     12.45,
+     7.75034965034965
+    ]
+   ],
+   "labels": [
+    {
+     "at": 1.22,
+     "text": "VENEZIA",
+     "lonlat": [
+      12.331944,
+      45.439722
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 6.19,
+     "text": "13,3 MILIONI DI NOTTI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1351,
+      220
+     ],
+     "size": 72
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      12.331944,
+      45.439722
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      12.331944,
+      45.439722
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Venezia e la sua laguna sono patrimonio dell'umanità Unesco.",
+   "tts": "Venezia e la sua laguna sono patrimonio dell'umanità Unesco.",
+   "style": "photo",
+   "photo": "foto/venezia/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Marc Ryckaert (MJJR) / Wikimedia Commons, CC BY 3.0",
+   "tag": "Venezia"
+  },
+  {
+   "text": "Ma la sorpresa è poco più in alto, sulla costa. Tra i primi dieci comuni d'Italia per presenze, cinque sono veneti.",
+   "tts": "Ma la sorpresa è poco più in alto, sulla costa. Tra i primi dieci comuni d'Italia per presenze, cinque sono veneti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.33,
+     45.44,
+     11.0,
+     0.1
+    ],
+    [
+     0.1,
+     12.75,
+     45.55,
+     9.2,
+     2.4
+    ],
+    [
+     2.5,
+     12.75,
+     45.55,
+     9.549999999999999,
+     6.911188811188811
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "veneto",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 7.36,
+     "text": "5 NELLA TOP 10 D'ITALIA",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1318,
+      220
+     ],
+     "size": 70
+    }
+   ],
+   "icons": [
+    {
+     "at": 3.14,
+     "emoji": "🏖️",
+     "lonlat": [
+      12.9,
+      45.45
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Oltre a Venezia, ci sono Cavallino-Treporti, San Michele al Tagliamento, cioè Bibione, Jesolo e Caorle.",
+   "tts": "Oltre a Venezia, ci sono Cavallino-Treporti, San Michele al Tagliamento, cioè Bibione, Jesolo e Caorle.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.75,
+     45.55,
+     9.549999999999999
+    ],
+    [
+     0.1,
+     12.75,
+     45.55,
+     9.6,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     12.75,
+     45.55,
+     9.95,
+     4.993706293706293
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "veneto",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.53,
+     "text": "CAVALLINO-TREPORTI",
+     "lonlat": [
+      12.453845,
+      45.453673
+     ],
+     "dy": 50,
+     "size": 34
+    },
+    {
+     "at": 4.77,
+     "text": "BIBIONE",
+     "lonlat": [
+      13.053889,
+      45.635833
+     ],
+     "dy": -50,
+     "size": 36
+    },
+    {
+     "at": 5.32,
+     "text": "JESOLO",
+     "lonlat": [
+      12.640833,
+      45.533889
+     ],
+     "dy": -50,
+     "size": 36
+    },
+    {
+     "at": 5.87,
+     "text": "CAORLE",
+     "lonlat": [
+      12.887575,
+      45.600261
+     ],
+     "dy": -50,
+     "size": 34
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      12.453845,
+      45.453673
+     ],
+     "size": 70
+    },
+    {
+     "at": 0.9,
+     "emoji": "📍",
+     "lonlat": [
+      13.053889,
+      45.635833
+     ],
+     "size": 70
+    },
+    {
+     "at": 1.3,
+     "emoji": "📍",
+     "lonlat": [
+      12.640833,
+      45.533889
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      12.453845,
+      45.453673
+     ],
+     "r": 40,
+     "pulse": true
+    },
+    {
+     "at": 1.1,
+     "lonlat": [
+      13.053889,
+      45.635833
+     ],
+     "r": 40,
+     "pulse": true
+    },
+    {
+     "at": 1.5,
+     "lonlat": [
+      12.640833,
+      45.533889
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Spiagge lunghe, campeggi e villaggi sul mare: a Cavallino-Treporti, per esempio, sulla costa ci sono soprattutto campeggi.",
+   "tts": "Spiagge lunghe, campeggi e villaggi sul mare: a Cavallino-Treporti, per esempio, sulla costa ci sono soprattutto campeggi.",
+   "style": "photo",
+   "photo": "foto/jesolo/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Jon & Alison / Wikimedia Commons, CC BY 2.0",
+   "tag": "Jesolo"
+  },
+  {
+   "text": "Sesto posto, nel Mediterraneo: le isole Baleari, con 73,8 milioni di notti.",
+   "tts": "Sesto posto, nel Mediterraneo: le isole Baleari, con settantatré virgola otto milioni di notti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.0,
+     45.0,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     2.9,
+     39.5,
+     7.4,
+     2.4
+    ],
+    [
+     2.5,
+     2.9,
+     39.5,
+     7.75,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "veneto",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "baleari",
+     "color": "red",
+     "at": 2.0,
+     "alpha": 0.6
+    }
+   ],
+   "chapter": "Posizione 6",
+   "chapter_sub": "Isole Baleari",
+   "labels": [
+    {
+     "at": 3.28,
+     "text": "73,8 MILIONI DI NOTTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1323,
+      350
+     ],
+     "size": 76
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      2.65,
+      39.566667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      2.65,
+      39.566667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.28,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Il Veneto è rimasto dietro per appena 370 mila notti. Una differenza piccolissima.",
+   "tts": "Il Veneto è rimasto dietro per appena trecentosettanta mila notti. Una differenza piccolissima.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.9,
+     39.5,
+     6.6,
+     0.1
+    ],
+    [
+     0.1,
+     7.5,
+     42.5,
+     5.6,
+     2.4
+    ],
+    [
+     2.5,
+     7.5,
+     42.5,
+     5.949999999999999,
+     3.554545454545455
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "baleari",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "veneto",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.7
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.18,
+     "text": "DIFFERENZA: 0,37 MILIONI",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1327,
+      220
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Le isole principali sono quattro: Maiorca, Minorca, Ibiza e Formentera.",
+   "tts": "Le isole principali sono quattro: Maiorca, Minorca, Ibiza e Formentera.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     7.5,
+     42.5,
+     5.949999999999999
+    ],
+    [
+     0.1,
+     2.9,
+     39.5,
+     7.6,
+     1.6783216783216783
+    ],
+    [
+     1.7783216783216784,
+     2.9,
+     39.5,
+     7.949999999999999,
+     3.0174825174825175
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "baleari",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.01,
+     "text": "MAIORCA",
+     "lonlat": [
+      2.95,
+      39.62
+     ],
+     "dy": -50,
+     "size": 40
+    },
+    {
+     "at": 2.54,
+     "text": "MINORCA",
+     "lonlat": [
+      4.1,
+      39.95
+     ],
+     "dy": -50,
+     "size": 38
+    },
+    {
+     "at": 3.07,
+     "text": "IBIZA",
+     "lonlat": [
+      1.43,
+      38.98
+     ],
+     "dy": -50,
+     "size": 38
+    },
+    {
+     "at": 3.55,
+     "text": "FORMENTERA",
+     "lonlat": [
+      1.45,
+      38.7
+     ],
+     "dy": 50,
+     "size": 34
+    }
+   ]
+  },
+  {
+   "text": "Il capoluogo è Palma di Maiorca, con la sua cattedrale sul mare.",
+   "tts": "Il capoluogo è Palma di Maiorca, con la sua cattedrale sul mare.",
+   "style": "photo",
+   "photo": "foto/palma/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Heuschrecke (Dmitry Tonkonog and Ksenia Fedosova) / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Palma di Maiorca"
+  },
+  {
+   "text": "Qui le notti dei turisti sono sessanta per ogni abitante. In Veneto sono quindici.",
+   "tts": "Qui le notti dei turisti sono sessanta per ogni abitante. In Veneto sono quindici.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.9,
+     39.5,
+     7.6,
+     0.1
+    ],
+    [
+     0.1,
+     2.9,
+     39.6,
+     7.9,
+     2.4
+    ],
+    [
+     2.5,
+     2.9,
+     39.6,
+     8.25,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "baleari",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.15,
+     "text": "60 NOTTI PER ABITANTE",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1351,
+      220
+     ],
+     "size": 72
+    },
+    {
+     "at": 5.23,
+     "text": "VENETO: 15",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      340
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "E nove notti su dieci, alle Baleari, sono di turisti stranieri.",
+   "tts": "E nove notti su dieci, alle Baleari, sono di turisti stranieri.",
+   "style": "photo",
+   "photo": "foto/ibiza/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Vicenç Salvador Torres Guerola / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Ibiza",
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "90% STRANIERI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Quinto posto, nel sud della Spagna: l'Andalusia, con 77,3 milioni di notti.",
+   "tts": "Quinto posto, nel sud della Spagna: l'Andalusia, con settantasette virgola tre milioni di notti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.9,
+     39.5,
+     5.6,
+     0.1
+    ],
+    [
+     0.1,
+     -4.6,
+     37.4,
+     6.6,
+     2.4
+    ],
+    [
+     2.5,
+     -4.6,
+     37.4,
+     6.949999999999999,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "baleari",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "andalusia",
+     "color": "red",
+     "at": 2.0,
+     "alpha": 0.55
+    }
+   ],
+   "chapter": "Posizione 5",
+   "chapter_sub": "Andalusia",
+   "labels": [
+    {
+     "at": 3.24,
+     "text": "77,3 MILIONI DI NOTTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1323,
+      350
+     ],
+     "size": 76
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -3.6,
+      37.183333
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      -3.6,
+      37.183333
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.24,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Qui il turismo si divide quasi a metà: quarantadue milioni di notti sono di stranieri, trentacinque di spagnoli.",
+   "tts": "Qui il turismo si divide quasi a metà: quarantadue milioni di notti sono di stranieri, trentacinque di spagnoli.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -4.6,
+     37.4,
+     6.949999999999999
+    ],
+    [
+     0.1,
+     -4.6,
+     37.5,
+     6.9,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -4.6,
+     37.5,
+     7.25,
+     6.252447552447553
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "andalusia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.63,
+     "text": "STRANIERI 42 MILIONI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1414,
+      220
+     ],
+     "size": 66
+    },
+    {
+     "at": 5.87,
+     "text": "SPAGNOLI 35 MILIONI",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1436,
+      340
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Sulla cartina, poco più a est, c'è Granada.",
+   "tts": "Sulla cartina, poco più a est, c'è Granada.",
+   "style": "street",
+   "camera": [
+    [
+     0,
+     -4.0,
+     37.3,
+     8.0,
+     0.1
+    ],
+    [
+     0.1,
+     -3.59,
+     37.18,
+     12.0,
+     1.6783216783216783
+    ],
+    [
+     1.7783216783216784,
+     -3.59,
+     37.18,
+     12.25,
+     2.1783216783216783
+    ]
+   ],
+   "labels": [
+    {
+     "at": 2.73,
+     "text": "GRANADA",
+     "lonlat": [
+      -3.6,
+      37.183333
+     ],
+     "dy": -60,
+     "size": 46
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -3.6,
+      37.183333
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -3.6,
+      37.183333
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "E a Granada c'è l'Alhambra, l'antica reggia dei sovrani arabi di Granada, patrimonio dell'umanità Unesco dal 1984.",
+   "tts": "E a Granada c'è l'Alhambra, l'antica reggia dei sovrani arabi di Granada, patrimonio dell'umanità Unesco dal millenovecentottantaquattro.",
+   "style": "photo",
+   "photo": "foto/alhambra/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Jebulon / Wikimedia Commons, Public domain",
+   "tag": "Alhambra",
+   "labels": [
+    {
+     "at": 5.68,
+     "text": "UNESCO 1984",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "E poi c'è la costa, con Malaga e le spiagge della Costa del Sol.",
+   "tts": "E poi c'è la costa, con Malaga e le spiagge della Costa del Sol.",
+   "style": "photo",
+   "photo": "foto/malaga/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Tyk / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Malaga"
+  },
+  {
+   "text": "Quarto posto, e qui cambia tutto: niente mare, ma una capitale. È l'Île-de-France, la regione di Parigi, con 83,7 milioni di notti.",
+   "tts": "Quarto posto, e qui cambia tutto: niente mare, ma una capitale. È l'Il de Frans, la regione di Parigi, con ottantatré virgola sette milioni di notti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -4.0,
+     40.0,
+     4.8,
+     0.1
+    ],
+    [
+     0.1,
+     2.45,
+     48.75,
+     8.0,
+     2.4
+    ],
+    [
+     2.5,
+     2.45,
+     48.75,
+     8.35,
+     8.16993006993007
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "andalusia",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "idf",
+     "color": "red",
+     "at": 2.2,
+     "alpha": 0.55
+    }
+   ],
+   "chapter": "Posizione 4",
+   "chapter_sub": "Île-de-France",
+   "labels": [
+    {
+     "at": 7.27,
+     "text": "83,7 MILIONI DI NOTTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1323,
+      350
+     ],
+     "size": 76
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     7.27,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Tra le prime dieci è l'unica regione senza una spiaggia.",
+   "tts": "Tra le prime dieci è l'unica regione senza una spiaggia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.45,
+     48.75,
+     7.4,
+     0.1
+    ],
+    [
+     0.1,
+     2.4,
+     47.5,
+     5.4,
+     2.097902097902098
+    ],
+    [
+     2.197902097902098,
+     2.4,
+     47.5,
+     5.75,
+     2.597902097902098
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "idf",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "icons": [
+    {
+     "at": 3.52,
+     "emoji": "🏙️",
+     "lonlat": [
+      2.35,
+      48.86
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "text": "Il simbolo è la Torre Eiffel, completata nel 1889 per l'Esposizione universale.",
+   "tts": "Il simbolo è la Torre Eiffel, completata nel milleottocentottantanove per l'Esposizione universale.",
+   "style": "photo",
+   "photo": "foto/eiffel/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Getfunky Paris / Wikimedia Commons, CC BY 2.0",
+   "tag": "Parigi",
+   "labels": [
+    {
+     "at": 2.29,
+     "text": "TORRE EIFFEL · 1889",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1386,
+      220
+     ],
+     "size": 74
+    }
+   ]
+  },
+  {
+   "text": "E poco fuori Parigi, sulla cartina, c'è la reggia di Versailles.",
+   "tts": "E poco fuori Parigi, sulla cartina, c'è la reggia di Versailles.",
+   "style": "street",
+   "camera": [
+    [
+     0,
+     2.35,
+     48.86,
+     12.0,
+     0.1
+    ],
+    [
+     0.1,
+     2.2,
+     48.83,
+     11.0,
+     2.307692307692308
+    ],
+    [
+     2.407692307692308,
+     2.2,
+     48.83,
+     11.35,
+     2.807692307692308
+    ]
+   ],
+   "labels": [
+    {
+     "at": 3.82,
+     "text": "VERSAILLES",
+     "lonlat": [
+      2.120278,
+      48.804722
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 0.94,
+     "text": "PARIGI",
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "dy": -60,
+     "size": 44
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      2.120278,
+      48.804722
+     ],
+     "size": 70
+    },
+    {
+     "at": 0.9,
+     "emoji": "📍",
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      2.120278,
+      48.804722
+     ],
+     "r": 40,
+     "pulse": true
+    },
+    {
+     "at": 1.1,
+     "lonlat": [
+      2.351944,
+      48.856667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "La reggia dei re di Francia, con i suoi giardini.",
+   "tts": "La reggia dei re di Francia, con i suoi giardini.",
+   "style": "photo",
+   "photo": "foto/versailles/06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: King of Hearts / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Versailles"
+  },
+  {
+   "text": "Nel 2024 qui si sono svolte le Olimpiadi. E metà delle notti, più o meno, sono di turisti francesi.",
+   "tts": "Nel duemilaventiquattro qui si sono svolte le Olimpiadi. E metà delle notti, più o meno, sono di turisti francesi.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.2,
+     48.83,
+     10.6,
+     0.1
+    ],
+    [
+     0.1,
+     2.35,
+     48.86,
+     9.4,
+     2.4
+    ],
+    [
+     2.5,
+     2.35,
+     48.86,
+     9.75,
+     6.072027972027971
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "idf",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "icons": [
+    {
+     "at": 3.22,
+     "emoji": "🏅",
+     "lonlat": [
+      2.36,
+      48.92
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "text": "E siamo al podio. Terzo posto, sull'altra sponda dell'Adriatico: la Croazia adriatica, con 88,4 milioni di notti.",
+   "tts": "E siamo al podio. Terzo posto, sull'altra sponda dell'Adriatico: la Croazia adriatica, con ottantotto virgola quattro milioni di notti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.35,
+     48.86,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     16.0,
+     44.0,
+     6.6,
+     2.4
+    ],
+    [
+     2.5,
+     16.0,
+     44.0,
+     6.949999999999999,
+     6.072027972027971
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "idf",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "hr_adriatica",
+     "color": "red",
+     "at": 2.2,
+     "alpha": 0.6
+    }
+   ],
+   "chapter": "Posizione 3",
+   "chapter_sub": "Croazia adriatica",
+   "labels": [
+    {
+     "at": 5.37,
+     "text": "88,4 MILIONI DI NOTTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1323,
+      350
+     ],
+     "size": 76
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      16.433333,
+      43.5
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      16.433333,
+      43.5
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     5.37,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "È tutta la costa croata, dall'Istria fino a Dubrovnik, con le sue isole.",
+   "tts": "È tutta la costa croata, dall'Istria fino a Dubrovnik, con le sue isole.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.0,
+     44.0,
+     6.949999999999999
+    ],
+    [
+     0.1,
+     16.2,
+     44.1,
+     6.9,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     16.2,
+     44.1,
+     7.25,
+     4.154545454545454
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "hr_adriatica",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.27,
+     "text": "ISTRIA",
+     "lonlat": [
+      13.85,
+      45.25
+     ],
+     "dy": -40,
+     "size": 40
+    },
+    {
+     "at": 3.33,
+     "text": "DUBROVNIK",
+     "lonlat": [
+      18.108333,
+      42.640278
+     ],
+     "dy": -60,
+     "size": 42
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      18.108333,
+      42.640278
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      18.108333,
+      42.640278
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Quasi tutto il turismo croato è qui: 88,4 milioni di notti su 93,6 di tutto il Paese.",
+   "tts": "Quasi tutto il turismo croato è qui: ottantotto virgola quattro milioni di notti su novantatré virgola sei di tutto il Paese.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.2,
+     44.1,
+     6.9,
+     0.1
+    ],
+    [
+     0.1,
+     16.4,
+     44.6,
+     6.4,
+     2.4
+    ],
+    [
+     2.5,
+     16.4,
+     44.6,
+     6.75,
+     6.911188811188811
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "croatia",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "hr_adriatica",
+     "color": "red",
+     "at": 0.4,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.92,
+     "text": "94% DEL TURISMO CROATO",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1341,
+      220
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Qui vive poco più di un milione e trecentomila persone. E le notti dei turisti sono sessantotto per ogni abitante.",
+   "tts": "Qui vive poco più di un milione e trecentomila persone. E le notti dei turisti sono sessantotto per ogni abitante.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.4,
+     44.6,
+     6.75
+    ],
+    [
+     0.1,
+     16.0,
+     44.0,
+     6.9,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     16.0,
+     44.0,
+     7.25,
+     7.091608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "hr_adriatica",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.18,
+     "text": "68 NOTTI PER ABITANTE",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1351,
+      220
+     ],
+     "size": 72
+    }
+   ]
+  },
+  {
+   "text": "Una volta erano molte meno: nel 2014 erano 63 milioni. In dieci anni sono cresciute del 40 per cento.",
+   "tts": "Una volta erano molte meno: nel duemilaquattordici erano sessantatré milioni. In dieci anni sono cresciute del quaranta per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.0,
+     44.0,
+     6.9,
+     0.1
+    ],
+    [
+     0.1,
+     16.0,
+     44.0,
+     6.6,
+     2.4
+    ],
+    [
+     2.5,
+     16.0,
+     44.0,
+     6.949999999999999,
+     6.072027972027971
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "hr_adriatica",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.5,
+     "text": "2014: 63,3 MILIONI",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1434,
+      220
+     ],
+     "size": 70
+    },
+    {
+     "at": 6.81,
+     "text": "+40% IN 10 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      340
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "E qui l'Italia è di casa. Spalato, per quasi quattro secoli, fu della Repubblica di Venezia, fino al 1797.",
+   "tts": "E qui l'Italia è di casa. Spalato, per quasi quattro secoli, fu della Repubblica di Venezia, fino al millesettecentonovantasette.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_italy",
+    "v_croatia",
+    "v_slovenia",
+    "v_bosnia",
+    "v_austria",
+    "v_switzerland",
+    "v_france"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "1797",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     15.439371337339583,
+     44.2,
+     6.0,
+     0.6
+    ],
+    [
+     0.6,
+     15.5,
+     44.2,
+     6.4,
+     7.372027972027972
+    ]
+   ],
+   "labels": [
+    {
+     "at": 1.61,
+     "text": "SPALATO",
+     "lonlat": [
+      16.43,
+      43.5
+     ],
+     "dy": -50,
+     "size": 52,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 5.19,
+     "text": "VENEZIA",
+     "lonlat": [
+      12.33,
+      45.44
+     ],
+     "dy": -50,
+     "size": 52,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "text": "E il suo cuore è il Palazzo di Diocleziano, costruito dall'imperatore romano tra il 293 e il 305.",
+   "tts": "E il suo cuore è il Palazzo di Diocleziano, costruito dall'imperatore romano tra il duecentonovantatré e il trecentocinque.",
+   "style": "photo",
+   "photo": "foto/spalato/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Sumitsurai / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Spalato"
+  },
+  {
+   "text": "Più a sud, Dubrovnik, l'antica Ragusa, è patrimonio dell'umanità Unesco dal 1979.",
+   "tts": "Più a sud, Dubrovnik, l'antica Ragusa, è patrimonio dell'umanità Unesco dal millenovecentosettantanove.",
+   "style": "photo",
+   "photo": "foto/dubrovnik/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Diego Delso / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Dubrovnik",
+   "labels": [
+    {
+     "at": 3.72,
+     "text": "UNESCO 1979",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "Secondo posto: la Catalogna, con 88,7 milioni di notti.",
+   "tts": "Secondo posto: la Catalogna, con ottantotto virgola sette milioni di notti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.0,
+     43.5,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     1.6,
+     41.8,
+     7.0,
+     2.307692307692308
+    ],
+    [
+     2.407692307692308,
+     1.6,
+     41.8,
+     7.35,
+     2.807692307692308
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "hr_adriatica",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "catalogna",
+     "color": "red",
+     "at": 2.0,
+     "alpha": 0.55
+    }
+   ],
+   "chapter": "Posizione 2",
+   "chapter_sub": "Catalogna",
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "88,7 MILIONI DI NOTTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1323,
+      350
+     ],
+     "size": 76
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      2.176944,
+      41.3825
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      2.176944,
+      41.3825
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.03,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Alla Croazia mancano meno di trecentomila notti per superarla: un testa a testa.",
+   "tts": "Alla Croazia mancano meno di trecentomila notti per superarla: un testa a testa.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     1.6,
+     41.8,
+     6.4,
+     0.1
+    ],
+    [
+     0.1,
+     9.0,
+     43.0,
+     5.2,
+     2.4
+    ],
+    [
+     2.5,
+     9.0,
+     43.0,
+     5.55,
+     3.554545454545455
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "catalogna",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "hr_adriatica",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.98,
+     "text": "DIFFERENZA: 0,29 MILIONI",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1327,
+      220
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "Il cuore è Barcellona. E il suo simbolo è la Sagrada Família di Gaudí, cominciata nel 1882.",
+   "tts": "Il cuore è Barcellona. E il suo simbolo è la Sagrada Família di Gaudí, cominciata nel milleottocentottantadue.",
+   "style": "street",
+   "camera": [
+    [
+     0,
+     2.17,
+     41.39,
+     11.0,
+     0.1
+    ],
+    [
+     0.1,
+     2.174,
+     41.404,
+     13.2,
+     2.4
+    ],
+    [
+     2.5,
+     2.174,
+     41.404,
+     13.45,
+     5.232867132867132
+    ]
+   ],
+   "labels": [
+    {
+     "at": 2.92,
+     "text": "SAGRADA FAMÍLIA",
+     "lonlat": [
+      2.17433,
+      41.40369
+     ],
+     "dy": -60,
+     "size": 42
+    },
+    {
+     "at": 5.58,
+     "text": "INIZIO LAVORI 1882",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1434,
+      220
+     ],
+     "size": 70
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      2.17433,
+      41.40369
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      2.17433,
+      41.40369
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Una basilica che si costruisce da più di centoquarant'anni.",
+   "tts": "Una basilica che si costruisce da più di centoquarant'anni.",
+   "style": "photo",
+   "photo": "foto/sagrada2/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Richard Mortel from Riyadh, Saudi Arabia / Wikimedia Commons, CC BY 2.0",
+   "tag": "Sagrada Família"
+  },
+  {
+   "text": "E poco più in alto, sulla cartina, verso la Francia, c'è la Costa Brava.",
+   "tts": "E poco più in alto, sulla cartina, verso la Francia, c'è la Costa Brava.",
+   "style": "photo",
+   "photo": "foto/costabrava/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Txllxt TxllxT / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Tossa de Mar"
+  },
+  {
+   "text": "Qui due notti su tre sono di turisti stranieri: 58,5 milioni su 88,7.",
+   "tts": "Qui due notti su tre sono di turisti stranieri: cinquantotto virgola cinque milioni su ottantotto virgola sette.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     2.4,
+     41.6,
+     8.4,
+     0.1
+    ],
+    [
+     0.1,
+     1.6,
+     41.8,
+     7.2,
+     2.4
+    ],
+    [
+     2.5,
+     1.6,
+     41.8,
+     7.55,
+     5.232867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "catalogna",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.06,
+     "text": "STRANIERI 58,5 MILIONI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1341,
+      220
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "E siamo al primo posto. Per trovarlo dobbiamo lasciare il Mediterraneo e scendere nell'oceano Atlantico, davanti alle coste dell'Africa.",
+   "tts": "E siamo al primo posto. Per trovarlo dobbiamo lasciare il Mediterraneo e scendere nell'oceano Atlantico, davanti alle coste dell'Africa.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     1.6,
+     41.8,
+     5.4,
+     0.1
+    ],
+    [
+     0.1,
+     -12.0,
+     31.0,
+     5.2,
+     2.4
+    ],
+    [
+     2.5,
+     -12.0,
+     31.0,
+     5.55,
+     6.072027972027971
+    ]
+   ],
+   "icons": [
+    {
+     "at": 0.64,
+     "emoji": "❓",
+     "lonlat": [
+      -15.5,
+      28.3
+     ],
+     "size": 110
+    }
+   ],
+   "sfx": [
+    [
+     0.3,
+     "riser",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Primo posto: le isole Canarie, con 99,5 milioni di notti. Quasi cento milioni.",
+   "tts": "Primo posto: le isole Canarie, con novantanove virgola cinque milioni di notti. Quasi cento milioni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -12.0,
+     31.0,
+     5.4,
+     0.1
+    ],
+    [
+     0.1,
+     -15.6,
+     28.4,
+     7.3,
+     2.4
+    ],
+    [
+     2.5,
+     -15.6,
+     28.4,
+     7.6499999999999995,
+     4.393706293706293
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "catalogna",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    },
+    {
+     "geom": "canarie",
+     "color": "red",
+     "at": 2.0,
+     "alpha": 0.65
+    }
+   ],
+   "chapter": "Posizione 1",
+   "chapter_sub": "Isole Canarie",
+   "labels": [
+    {
+     "at": 2.6,
+     "text": "99,5 MILIONI DI NOTTI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1267,
+      350
+     ],
+     "size": 84
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -15.4167,
+      28.15
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      -15.4167,
+      28.15
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     2.2,
+     "boom",
+     -6
+    ],
+    [
+     5.41,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "È l'arcipelago di cui parlavamo all'inizio: da solo ospita più notti di turisti del Portogallo intero, che si ferma a 88,1 milioni.",
+   "tts": "È l'arcipelago di cui parlavamo all'inizio: da solo ospita più notti di turisti del Portogallo intero, che si ferma a ottantotto virgola uno milioni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -15.6,
+     28.4,
+     6.8,
+     0.1
+    ],
+    [
+     0.1,
+     -12.0,
+     34.0,
+     4.8,
+     2.4
+    ],
+    [
+     2.5,
+     -12.0,
+     34.0,
+     5.1499999999999995,
+     8.16993006993007
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "canarie",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.65
+    },
+    {
+     "geom": "portugal",
+     "color": "orange",
+     "at": 5.68,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 7.97,
+     "text": "PORTOGALLO 88,1",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1493,
+      220
+     ],
+     "size": 72
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -9.183333,
+      38.7
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -9.183333,
+      38.7
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Sono sette isole maggiori, tutte di origine vulcanica. La più vicina all'Africa, Fuerteventura, è a circa novantacinque chilometri dalla costa.",
+   "tts": "Sono sette isole maggiori, tutte di origine vulcanica. La più vicina all'Africa, Fuerteventura, è a circa novantacinque chilometri dalla costa.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -15.6,
+     28.4,
+     7.6,
+     0.1
+    ],
+    [
+     0.1,
+     -15.5,
+     28.5,
+     7.2,
+     2.4
+    ],
+    [
+     2.5,
+     -15.5,
+     28.5,
+     7.55,
+     6.491608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "canarie",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.75,
+     "text": "FUERTEVENTURA",
+     "lonlat": [
+      -14.0,
+      28.4
+     ],
+     "dy": -50,
+     "size": 38
+    },
+    {
+     "at": 6.22,
+     "text": "≈ 95 KM DALL'AFRICA",
+     "lonlat": [
+      -13.2,
+      28.0
+     ],
+     "dy": 50,
+     "size": 36,
+     "tag": true,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "text": "E su Tenerife c'è il Teide, 3.715 metri: è la vetta più alta della Spagna.",
+   "tts": "E su Tenerife c'è il Teide, tremilasettecentoquindici metri: è la vetta più alta della Spagna.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -16.3,
+     28.3,
+     8.6,
+     0.1
+    ],
+    [
+     0.1,
+     -16.64,
+     28.27,
+     10.4,
+     2.4
+    ],
+    [
+     2.5,
+     -16.64,
+     28.27,
+     10.75,
+     4.393706293706293
+    ]
+   ],
+   "labels": [
+    {
+     "at": 1.41,
+     "text": "TEIDE 3.715 M",
+     "lonlat": [
+      -16.643611,
+      28.272639
+     ],
+     "dy": -60,
+     "size": 44
+    }
+   ],
+   "icons": [
+    {
+     "at": 1.41,
+     "emoji": "🌋",
+     "lonlat": [
+      -16.643611,
+      28.272639
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Un vulcano che si vede da quasi tutta l'isola.",
+   "tts": "Un vulcano che si vede da quasi tutta l'isola.",
+   "style": "photo",
+   "photo": "foto/teide/06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 de",
+   "tag": "Teide"
+  },
+  {
+   "text": "La forza delle Canarie è il clima: sono più o meno alla latitudine della Florida, e qui si va in vacanza tutto l'anno, anche d'inverno.",
+   "tts": "La forza delle Canarie è il clima: sono più o meno alla latitudine della Florida, e qui si va in vacanza tutto l'anno, anche d'inverno.",
+   "style": "photo",
+   "photo": "foto/laspalmas/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Ximonic (Simo Räsänen) / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Las Palmas"
+  },
+  {
+   "text": "I capoluoghi sono due. Uno è Santa Cruz, su Tenerife. L'altro è Las Palmas, sull'isola di Gran Canaria.",
+   "tts": "I capoluoghi sono due. Uno è Santa Cruz, su Tenerife. L'altro è Las Palmas, sull'isola di Gran Canaria.",
+   "style": "street",
+   "camera": [
+    [
+     0,
+     -15.5,
+     28.0,
+     9.0,
+     0.1
+    ],
+    [
+     0.1,
+     -15.43,
+     28.12,
+     11.6,
+     2.4
+    ],
+    [
+     2.5,
+     -15.43,
+     28.12,
+     11.95,
+     5.652447552447553
+    ]
+   ],
+   "labels": [
+    {
+     "at": 4.69,
+     "text": "LAS PALMAS",
+     "lonlat": [
+      -15.4167,
+      28.15
+     ],
+     "dy": -60,
+     "size": 46
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -15.4167,
+      28.15
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -15.4167,
+      28.15
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "E nove notti su dieci, anche qui, sono di turisti stranieri: 87 milioni su 99,5.",
+   "tts": "E nove notti su dieci, anche qui, sono di turisti stranieri: ottantasette milioni su novantanove virgola cinque.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -15.43,
+     28.12,
+     9.0,
+     0.1
+    ],
+    [
+     0.1,
+     -15.6,
+     28.4,
+     7.4,
+     2.4
+    ],
+    [
+     2.5,
+     -15.6,
+     28.4,
+     7.75,
+     5.232867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "canarie",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.88,
+     "text": "STRANIERI 87 MILIONI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1374,
+      220
+     ],
+     "size": 72
+    }
+   ]
+  },
+  {
+   "text": "E non è una novità: già nel 2014 le Canarie erano al primo posto, con 94,3 milioni di notti.",
+   "tts": "E non è una novità: già nel duemilaquattordici le Canarie erano al primo posto, con novantaquattro virgola tre milioni di notti.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -15.6,
+     28.4,
+     7.4,
+     0.1
+    ],
+    [
+     0.1,
+     -15.6,
+     28.4,
+     7.0,
+     2.4
+    ],
+    [
+     2.5,
+     -15.6,
+     28.4,
+     7.35,
+     6.911188811188811
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "canarie",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.93,
+     "text": "2014: 94,3 MILIONI",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1422,
+      220
+     ],
+     "size": 72
+    }
+   ],
+   "icons": [
+    {
+     "at": 4.61,
+     "emoji": "🏆",
+     "lonlat": [
+      -16.6,
+      28.9
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "C'è un solo posto, nei dati Eurostat, con ancora più notti: la zona di Antalya, in Turchia, con 101,4 milioni. Ma è fuori dall'Unione europea, e sulla sponda asiatica.",
+   "tts": "C'è un solo posto, nei dati Eurostat, con ancora più notti: la zona di Antalya, in Turchia, con centouno virgola quattro milioni. Ma è fuori dall'Unione europea, e sulla sponda asiatica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -15.6,
+     28.4,
+     4.2,
+     0.1
+    ],
+    [
+     0.1,
+     18.0,
+     38.0,
+     3.9,
+     2.4
+    ],
+    [
+     2.5,
+     18.0,
+     38.0,
+     4.25,
+     11.106993006993006
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "turkey",
+     "color": "tan",
+     "at": 0.5,
+     "alpha": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.97,
+     "text": "ANTALYA 101,4",
+     "lonlat": [
+      30.69556,
+      36.90812
+     ],
+     "dy": -50,
+     "size": 40,
+     "tag": true,
+     "bg": "red"
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      30.69556,
+      36.90812
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      30.69556,
+      36.90812
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Numeri alla mano, la Spagna mette cinque regioni tra le prime dieci, la Francia tre, la Croazia una. E l'Italia una sola: il Veneto.",
+   "tts": "Numeri alla mano, la Spagna mette cinque regioni tra le prime dieci, la Francia tre, la Croazia una. E l'Italia una sola: il Veneto.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     18.0,
+     38.0,
+     3.9,
+     0.1
+    ],
+    [
+     0.1,
+     4,
+     42,
+     4.3,
+     2.4
+    ],
+    [
+     2.5,
+     4,
+     42,
+     4.6499999999999995,
+     8.16993006993007
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "canarie",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "catalogna",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "andalusia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "baleari",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "valenciana",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.55
+    },
+    {
+     "geom": "idf",
+     "color": "orange",
+     "at": 0.5,
+     "alpha": 0.55
+    },
+    {
+     "geom": "paca",
+     "color": "orange",
+     "at": 0.5,
+     "alpha": 0.55
+    },
+    {
+     "geom": "rhonealpes",
+     "color": "orange",
+     "at": 0.5,
+     "alpha": 0.55
+    },
+    {
+     "geom": "hr_adriatica",
+     "color": "orange",
+     "at": 0.5,
+     "alpha": 0.55
+    },
+    {
+     "geom": "veneto",
+     "color": "blue",
+     "at": 9.54,
+     "alpha": 0.8
+    }
+   ],
+   "labels": [
+    {
+     "at": 9.54,
+     "text": "ITALIA: 1 SU 10",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1473,
+      220
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "Ma il nostro Paese, tutto insieme, è secondo nell'Unione: 466 milioni di notti, dietro la Spagna e davanti alla Francia.",
+   "tts": "Ma il nostro Paese, tutto insieme, è secondo nell'Unione: quattrocentosessantasei milioni di notti, dietro la Spagna e davanti alla Francia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     4,
+     42,
+     4.3,
+     0.1
+    ],
+    [
+     0.1,
+     6,
+     44,
+     4.5,
+     2.4
+    ],
+    [
+     2.5,
+     6,
+     44,
+     4.85,
+     6.491608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.75
+    },
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 6.59,
+     "alpha": 0.5
+    },
+    {
+     "geom": "france",
+     "color": "orange",
+     "at": 7.91,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.48,
+     "text": "ITALIA 466 MILIONI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1422,
+      220
+     ],
+     "size": 72
+    }
+   ],
+   "sfx": [
+    [
+     3.48,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Da noi i turisti si dividono tra tante regioni, da Nord a Sud. E la provincia di Bolzano, con sessantanove notti per abitante, è la terza regione dell'Unione europea per turisti in rapporto agli abitanti.",
+   "tts": "Da noi i turisti si dividono tra tante regioni, da Nord a Sud. E la provincia di Bolzano, con sessantanove notti per abitante, è la terza regione dell'Unione europea per turisti in rapporto agli abitanti.",
+   "style": "photo",
+   "photo": "foto/dolomiti/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: NorbertNagel / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Dolomiti",
+   "labels": [
+    {
+     "at": 6.77,
+     "text": "BOLZANO: 69 PER ABITANTE",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1358,
+      220
+     ],
+     "size": 62
+    }
+   ]
+  },
+  {
+   "text": "E tu, quale regione italiana pensi che entrerà presto tra le prime dieci? Scrivilo nei commenti. E se ti piace scoprire l'Italia e il mondo mappa per mappa, iscriviti al canale.",
+   "tts": "E tu, quale regione italiana pensi che entrerà presto tra le prime dieci? Scrivilo nei commenti. E se ti piace scoprire l'Italia e il mondo mappa per mappa, iscriviti al canale.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/venezia/04.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Marc Ryckaert (MJJR) / Wikimedia Commons, CC BY 3.0",
+     "tag": "Venezia"
+    },
+    {
+     "photo": "foto/firenze/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: PROPOLI87 / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Firenze"
+    },
+    {
+     "photo": "foto/roma/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: NikonZ7II / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Roma"
+    },
+    {
+     "photo": "foto/garda/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Zairon / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Lago di Garda"
+    }
+   ]
+  },
+  {
+   "text": "Ci vediamo alla prossima classifica.",
+   "tts": "Ci vediamo alla prossima classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     6,
+     44,
+     4.85
+    ],
+    [
+     0.1,
+     12.4,
+     42.2,
+     5.6,
+     0.8391608391608392
+    ],
+    [
+     0.9391608391608391,
+     12.4,
+     42.2,
+     5.949999999999999,
+     1.7587412587412588
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "IL BEL PAESE",
+     "xy": [
+      960,
+      170
+     ],
+     "size": 92
+    },
+    {
+     "at": 0.8,
+     "text": "L'Italia e il mondo, mappa per mappa",
+     "xy": [
+      960,
+      270
+     ],
+     "size": 46,
+     "serif": true
+    }
+   ]
+  }
+ ]
+}
