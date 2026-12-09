@@ -1,0 +1,9 @@
+{"intro1": ["zagabria2","02","Zagabria"], "intro2": ["atene","01","Atene"], "intro3": ["madrid","02","Madrid"], "intro4": ["napoli","02","Napoli"],
+ "lubiana": ["lubiana","01","Lubiana"], "lisbona": ["lisbona","04","Lisbona"], "lisbona2": ["lisbona","05","Lisbona"],
+ "sarajevo": ["sarajevo","05","Baščaršija, Sarajevo"], "sarajevo2": ["sarajevo","02","Sarajevo"], "belgrado": ["belgrado","06","Belgrado"],
+ "madrid": ["madrid","04","Gran Vía, Madrid"], "roma": ["roma","04","Trastevere, Roma"], "milano": ["milano","01","Milano"], "bologna": ["bologna","01","Bologna"],
+ "napoli": ["napoli","02","Napoli"], "skopje": ["skopje","05","Skopje"], "skopje2": ["skopje","01","Skopje"],
+ "atene": ["atene","02","Acropoli, Atene"], "bratislava": ["bratislava","03","Bratislava"], "bratislava2": ["bratislava","06","Castello di Bratislava"],
+ "zagabria": ["zagabria","03","Piazza Jelačić, Zagabria"], "zagabria2": ["zagabria2","01","Zagabria"], "spalato": ["spalato","01","Spalato"],
+ "helsinki": ["helsinki","06","Helsinki"], "copenaghen": ["copenaghen","03","Nyhavn, Copenaghen"],
+ "chiusura1": ["bologna","05","Bologna"], "chiusura2": ["lisbona","05","Lisbona"], "chiusura3": ["milano","02","Milano"], "chiusura4": ["copenaghen","05","Copenaghen"]}

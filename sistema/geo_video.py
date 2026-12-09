@@ -223,6 +223,7 @@ def timeline(sb, adir):
             sc["audio"] = None
             sc["dur"] = (sc_[i + 1]["start"] if i + 1 < len(sc_) else tot) - sc["start"]
         sc_[0]["audio"] = sb["audio_file"]
+        fine_percorsi(sb)
         return tot + sb.get("tail", 0.6)
     t = 0.0
     for i, sc in enumerate(sb["scenes"], 1):
@@ -233,7 +234,17 @@ def timeline(sb, adir):
             # senza voce: stima con la velocità di Tiziana (circa 143 parole al minuto, misurata il 29/11)
             sc["audio"] = None; sc["dur"] = len(sc.get("tts", sc["text"]).split()) / (143 / 60) + sb.get("gap", 0.05)
         sc["start"] = t; t += sc["dur"]
+    fine_percorsi(sb)
     return t + sb.get("tail", 0.6)
+
+
+def fine_percorsi(sb):
+    """Un percorso deve finire dentro la sua scena: se parte troppo tardi lo si anticipa (9/12: le linee
+    Trieste-Zagabria e Vienna-Bratislava si fermavano a metà perché partivano sull'ultima parola della frase)."""
+    for sc in sb["scenes"]:
+        for r in sc.get("routes", []):
+            r["dur"] = min(r["dur"], max(0.8, sc["dur"] - 0.6))
+            r["at"] = round(max(0.0, min(r["at"], sc["dur"] - r["dur"] - 0.4)), 2)
 
 
 def ease(x):

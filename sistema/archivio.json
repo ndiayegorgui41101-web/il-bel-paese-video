@@ -4,19 +4,19 @@
   {
    "titolo": "I 10 Paesi Che Evadono Più Tasse in Europa.",
    "link": "https://www.youtube.com/watch?v=4QCNWgrjJjs",
-   "views": 151,
+   "views": 152,
    "durata": 694
   },
   {
    "titolo": "45.000 anni di storia italiana in 33 minuti",
    "link": "https://www.youtube.com/watch?v=FovF7EQlsJs",
-   "views": 6,
+   "views": 7,
    "durata": 1995
   },
   {
    "titolo": "20 città italiane che erano comandate dalla mafia",
    "link": "https://www.youtube.com/watch?v=nVUBeb9R8to",
-   "views": 62,
+   "views": 63,
    "durata": 1242
   },
   {
@@ -28,25 +28,25 @@
   {
    "titolo": "I 15 comuni più ricchi d’Italia (il primo è un paesino)",
    "link": "https://www.youtube.com/watch?v=3GYvrd51y4g",
-   "views": 244,
+   "views": 268,
    "durata": 688
   },
   {
    "titolo": "Le 15 Province Più Ricche D'Italia",
    "link": "https://www.youtube.com/watch?v=H4Yl7lhlIDI",
-   "views": 1500,
+   "views": 1600,
    "durata": 964
   },
   {
    "titolo": "I 10 Fiumi Più Lunghi d'Italia",
    "link": "https://www.youtube.com/watch?v=xM_-AijO37A",
-   "views": 145,
+   "views": 146,
    "durata": 647
   },
   {
    "titolo": "I 15 Paesi Che Amano di Più Visitare L'Italia",
    "link": "https://www.youtube.com/watch?v=ALE6ONJ9cUk",
-   "views": 170,
+   "views": 171,
    "durata": 991
   },
   {
@@ -58,7 +58,7 @@
   {
    "titolo": "La Sicilia nasconde qualcosa di cui nessuno parla",
    "link": "https://www.youtube.com/watch?v=H9wcufemOIg",
-   "views": 152,
+   "views": 154,
    "durata": 768
   },
   {
@@ -76,7 +76,7 @@
   {
    "titolo": "30 Fatti Incredibili Che Rendono L'Italia Straordinaria 🇮🇹",
    "link": "https://www.youtube.com/watch?v=-dqrwRrD46A",
-   "views": 471,
+   "views": 472,
    "durata": 1059
   },
   {
@@ -118,7 +118,7 @@
   {
    "titolo": "Le 10 Destinazioni Più Economiche d’Europa - Classifica",
    "link": "https://www.youtube.com/watch?v=d_zfY_uVvb0",
-   "views": 358,
+   "views": 360,
    "durata": 988
   },
   {
@@ -226,7 +226,7 @@
   {
    "titolo": "Le 5 Migliori Regioni in cui Vivere Con la Pensione Minima",
    "link": "https://www.youtube.com/watch?v=A_3v1HsBlJM",
-   "views": 326,
+   "views": 327,
    "durata": 917
   },
   {
@@ -238,7 +238,7 @@
   {
    "titolo": "10 Castelli Medievali Italiani Ancora Abitati",
    "link": "https://www.youtube.com/watch?v=a3p-B1Us0LU",
-   "views": 324,
+   "views": 325,
    "durata": 1264
   },
   {
@@ -586,6 +586,29 @@
    ],
    "views": null,
    "pubblicato": null
+  },
+  {
+   "data": "2026-12-09",
+   "formato": "Classifica",
+   "argomento": "I 10 Paesi d'Europa dove i giovani lasciano la casa dei genitori più tardi (Eurostat yth_demo_030, 2025): Croazia 31,5; Grecia e Slovacchia 30,9; Macedonia del Nord 30,7; Spagna e Italia 30,2; Serbia 30,1; Bosnia ed Erzegovina 29,5; Portogallo e Slovenia 28,8 (classifica a pari merito, 7 capitoli); Italia: 50,7% dei 25-34enni con i genitori (ilc_lvps08), media UE 26,3 anni; all'altro capo Finlandia 21,3 e Danimarca 21,8",
+   "titolo": "A Che Età si Lascia Casa in Europa? Italia contro Europa",
+   "titoli_scartati": [
+    "I 10 Paesi d'Europa Dove si Lascia Casa più Tardi (Classifica 2026)",
+    "Metà degli Italiani tra 25 e 34 Anni Vive con i Genitori"
+   ],
+   "leva": "domanda diretta allo spettatore + Italia (come 'Quali Regioni Attraggono Più Turisti?', 34.000 views)",
+   "esperimento": "leva del titolo: domanda invece di affermazione o lista",
+   "durata": 623,
+   "durata_nota": "stima a 143 parole/min (1.473 parole di voce): voce non ancora generata",
+   "stato": "copione, foto, storyboard, anteprime e miniature pronti; manca la voce (LUMENON_API_KEY assente nell'ambiente cloud il 9/12, decimo giorno)",
+   "fonti": [
+    "Eurostat yth_demo_030 (aggiornata il 16/4/2026, dati 2014-2025)",
+    "Eurostat ilc_lvps08 (aggiornata il 20/10/2026)",
+    "Wikipedia: Tommaso Padoa-Schioppa, Belgrado, Skopje"
+   ],
+   "miniatura": "CHI RESTA A CASA? (A/B mappa 5 blu 5 rossi, C Piazza Jelačić Zagabria)",
+   "cartella": "esempi/eta-casa-2026",
+   "views": null
   }
  ],
  "idee_usate": [
@@ -703,6 +726,16 @@
    "data": "2026-12-08",
    "link": "nostro canale",
    "nota": "'Quali Regioni Attraggono Più Turisti?' (34.000 views) e 'Quali Regioni Attirano più Turisti Stranieri?' (17.000): tema turismo, qui allargato all'Europa"
+  },
+  {
+   "data": "2026-12-09",
+   "link": "nostro canale",
+   "nota": "titoli-domanda dello storico ('Quali Regioni Attraggono Più Turisti?' 34.000, 'Quali Regioni Generano più Ricchezza in Europa?' 27.000) e tema famiglia per il pubblico 55+; dati Eurostat yth_demo_030 2025"
+  },
+  {
+   "data": "2026-12-09",
+   "link": "https://www.youtube.com/watch?v=GozdwrYe17o",
+   "nota": "TheGeoExplorer, '5 cose di cui hai BISOGNO per iniziare a vivere in un nuovo Paese', 460.000 views, x63 (ricerca del 9/12): il tema 'andare a vivere per conto proprio' tira"
   }
  ],
  "esperimenti": [
@@ -784,6 +817,14 @@
    "variabile": "tipo di intro: apertura con due confronti a sorpresa (Veneto più della Svizzera, Canarie più del Portogallo) senza svelare le regioni, ripresi quando arrivano in classifica",
    "ipotesi": "un paragone concreto con un Paese intero incuriosisce più di una domanda generica: più retention nei primi 30 secondi e più durata media",
    "misura": "views 7g vs mediana delle nostre classifiche; retention a 30 s se Khadim la condivide",
+   "esito": null
+  },
+  {
+   "data": "2026-12-09",
+   "video": "A Che Età si Lascia Casa in Europa? Italia contro Europa",
+   "variabile": "leva del titolo: domanda diretta ('A che età...?') invece di affermazione o lista 'I 10 Paesi...'",
+   "ipotesi": "nello storico del canale i titoli-domanda vanno bene ('Quali Regioni Attraggono Più Turisti?' 34.000, 'Quali Regioni Generano più Ricchezza in Europa?' 27.000); su un tema familiare (figli e nipoti che escono di casa) la domanda porta più clic e più commenti della lista neutra, anche contro il consiglio della skill titoli (affermazioni)",
+   "misura": "views 7g vs mediana delle nostre classifiche; numero di commenti",
    "esito": null
   }
  ],

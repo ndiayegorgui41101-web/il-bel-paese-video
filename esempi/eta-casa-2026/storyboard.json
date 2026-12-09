@@ -1,0 +1,4771 @@
+{
+ "format": "16:9",
+ "crf": 21,
+ "maxrate": "4500k",
+ "gap": 0.05,
+ "tail": 1.2,
+ "crossfade": 0.4,
+ "fonti": "Eurostat yth_demo_030 (aprile 2026), ilc_lvps08 (ottobre 2026); Wikipedia",
+ "geoms": {
+  "v_greece": {
+   "country": "Greece"
+  },
+  "v_portugal": {
+   "country": "Portugal"
+  },
+  "v_france": {
+   "country": "France",
+   "bbox": [
+    -6,
+    41,
+    10,
+    52
+   ]
+  },
+  "uk": {
+   "country": "United Kingdom"
+  },
+  "macedonia": {
+   "country": "North Macedonia"
+  },
+  "slovakia": {
+   "country": "Slovakia"
+  },
+  "montenegro": {
+   "country": "Montenegro"
+  },
+  "sweden": {
+   "country": "Sweden"
+  },
+  "v_slovenia": {
+   "country": "Slovenia"
+  },
+  "v_switzerland": {
+   "country": "Switzerland"
+  },
+  "italy": {
+   "country": "Italy"
+  },
+  "serbia": {
+   "country": "Republic of Serbia"
+  },
+  "v_macedonia": {
+   "country": "North Macedonia"
+  },
+  "greece": {
+   "country": "Greece"
+  },
+  "denmark": {
+   "country": "Denmark"
+  },
+  "germany": {
+   "country": "Germany"
+  },
+  "finland": {
+   "country": "Finland"
+  },
+  "v_turkey": {
+   "country": "Turkey"
+  },
+  "bosnia": {
+   "country": "Bosnia and Herzegovina"
+  },
+  "austria": {
+   "country": "Austria"
+  },
+  "france": {
+   "country": "France",
+   "bbox": [
+    -6,
+    41,
+    10,
+    52
+   ]
+  },
+  "croatia": {
+   "country": "Croatia"
+  },
+  "v_italy": {
+   "country": "Italy"
+  },
+  "v_romania": {
+   "country": "Romania"
+  },
+  "v_bosnia": {
+   "country": "Bosnia and Herzegovina"
+  },
+  "malta": {
+   "country": "Malta"
+  },
+  "spain": {
+   "country": "Spain"
+  },
+  "v_serbia": {
+   "country": "Republic of Serbia"
+  },
+  "v_hungary": {
+   "country": "Hungary"
+  },
+  "v_bulgaria": {
+   "country": "Bulgaria"
+  },
+  "slovenia": {
+   "country": "Slovenia"
+  },
+  "v_albania": {
+   "country": "Albania"
+  },
+  "v_spain": {
+   "country": "Spain"
+  },
+  "lithuania": {
+   "country": "Lithuania"
+  },
+  "v_croatia": {
+   "country": "Croatia"
+  },
+  "v_austria": {
+   "country": "Austria"
+  },
+  "portugal": {
+   "country": "Portugal"
+  }
+ },
+ "scenes": [
+  {
+   "text": "C'è un momento che in ogni famiglia si ricorda: il giorno in cui un figlio prende le valigie e va a vivere per conto suo.",
+   "tts": "C'è un momento che in ogni famiglia si ricorda: il giorno in cui un figlio prende le valigie e va a vivere per conto suo.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/zagabria2/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Nikolai Karaneschev / Wikimedia Commons, CC BY 3.0",
+     "tag": "Zagabria"
+    },
+    {
+     "photo": "foto/atene/01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: A.Savin / Wikimedia Commons, CC BY-SA 3.0",
+     "tag": "Atene"
+    },
+    {
+     "photo": "foto/madrid/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Felipe Gabaldón / Wikimedia Commons, CC BY 2.0",
+     "tag": "Madrid"
+    },
+    {
+     "photo": "foto/napoli/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: pietro scerrato / Wikimedia Commons, CC BY 3.0",
+     "tag": "Napoli"
+    }
+   ]
+  },
+  {
+   "text": "In Finlandia succede, in media, a ventun anni. Ma in una parte d'Europa si arriva ben oltre i trenta.",
+   "tts": "In Finlandia succede, in media, a ventun anni. Ma in una parte d'Europa si arriva ben oltre i trenta.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     20,
+     30,
+     2.4,
+     0.1
+    ],
+    [
+     0.1,
+     14,
+     50,
+     4.0,
+     2.4
+    ],
+    [
+     2.5,
+     14,
+     50,
+     4.35,
+     6.072027972027971
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0.6,
+     "alpha": 0.6
+    },
+    {
+     "geom": "finland",
+     "color": "red",
+     "at": 0.24,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.68,
+     "text": "FINLANDIA: 21 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1374,
+      220
+     ],
+     "size": 80
+    },
+    {
+     "at": 7.42,
+     "text": "OLTRE I 30?",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      340
+     ],
+     "size": 90
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.24,
+     "emoji": "🧳",
+     "lonlat": [
+      25.5,
+      63.5
+     ],
+     "size": 90
+    }
+   ],
+   "sfx": [
+    [
+     0.05,
+     "riser",
+     -8
+    ],
+    [
+     7.42,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Oggi vediamo i dieci Paesi d'Europa dove i giovani lasciano la casa dei genitori più tardi, dal decimo al primo.",
+   "tts": "Oggi vediamo i dieci Paesi d'Europa dove i giovani lasciano la casa dei genitori più tardi, dal decimo al primo.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14,
+     50,
+     4.35
+    ],
+    [
+     0.1,
+     16,
+     47,
+     4.4,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     16,
+     47,
+     4.75,
+     7.091608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.12,
+     "text": "TOP 10",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1560,
+      220
+     ],
+     "size": 110
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.8,
+     "emoji": "📍",
+     "lonlat": [
+      14.5083,
+      46.0555
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.02,
+     "emoji": "📍",
+     "lonlat": [
+      -9.139016,
+      38.708042
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.24,
+     "emoji": "📍",
+     "lonlat": [
+      18.413056,
+      43.856389
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.46,
+     "emoji": "📍",
+     "lonlat": [
+      20.456944,
+      44.817778
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.68,
+     "emoji": "📍",
+     "lonlat": [
+      -3.7033,
+      40.4169
+     ],
+     "size": 54
+    },
+    {
+     "at": 1.9,
+     "emoji": "📍",
+     "lonlat": [
+      12.482778,
+      41.893056
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.12,
+     "emoji": "📍",
+     "lonlat": [
+      21.431667,
+      41.996111
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.34,
+     "emoji": "📍",
+     "lonlat": [
+      23.728056,
+      37.984167
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.56,
+     "emoji": "📍",
+     "lonlat": [
+      17.109722,
+      48.143889
+     ],
+     "size": 54
+    },
+    {
+     "at": 2.78,
+     "emoji": "📍",
+     "lonlat": [
+      15.9775,
+      45.813056
+     ],
+     "size": 54
+    }
+   ],
+   "sfx": [
+    [
+     1.12,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "I numeri sono quelli di Eurostat, aggiornati ad aprile 2026, e riguardano il 2025. Mancano il Regno Unito e il Montenegro, che da qualche anno non comunicano il dato.",
+   "tts": "I numeri sono quelli di Eurostat, aggiornati ad aprile duemilaventisei, e riguardano il duemilaventicinque. Mancano il Regno Unito e il Montenegro, che da qualche anno non comunicano il dato.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16,
+     47,
+     4.75
+    ],
+    [
+     0.1,
+     6,
+     50,
+     4.4,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     6,
+     50,
+     4.75,
+     10.867832167832166
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "uk",
+     "color": "tan",
+     "at": 7.58,
+     "alpha": 0.6
+    },
+    {
+     "geom": "montenegro",
+     "color": "tan",
+     "at": 8.66,
+     "alpha": 0.8
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.53,
+     "text": "EUROSTAT 2025",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "E l'Italia? In questa classifica c'è. Vediamo a che punto.",
+   "tts": "E l'Italia? In questa classifica c'è. Vediamo a che punto.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12,
+     47,
+     4.4,
+     0.1
+    ],
+    [
+     0.1,
+     12.5,
+     42.6,
+     5.6,
+     2.097902097902098
+    ],
+    [
+     2.197902097902098,
+     12.5,
+     42.6,
+     5.949999999999999,
+     2.597902097902098
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.65
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.29,
+     "emoji": "❓",
+     "lonlat": [
+      12.5,
+      42.6
+     ],
+     "size": 110
+    }
+   ]
+  },
+  {
+   "text": "Decimo posto, a pari merito, due Paesi lontanissimi tra loro. Il primo è appena oltre il confine di Trieste: la Slovenia.",
+   "tts": "Decimo posto, a pari merito, due Paesi lontanissimi tra loro. Il primo è appena oltre il confine di Trieste: la Slovenia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14,
+     48,
+     4.3,
+     0.1
+    ],
+    [
+     0.1,
+     14.8,
+     46.1,
+     7.4,
+     2.4
+    ],
+    [
+     2.5,
+     14.8,
+     46.1,
+     7.75,
+     6.911188811188811
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "slovenia",
+     "color": "red",
+     "at": 8.16,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 10",
+   "chapter_sub": "Slovenia e Portogallo",
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      14.5083,
+      46.0555
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      14.5083,
+      46.0555
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     8.16,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Qui i giovani escono di casa in media a 28,8 anni. I ragazzi a trenta anni, le ragazze a 27,5.",
+   "tts": "Qui i giovani escono di casa in media a ventotto virgola otto anni. I ragazzi a trenta anni, le ragazze a ventisette virgola cinque.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.8,
+     46.1,
+     7.75
+    ],
+    [
+     0.1,
+     14.9,
+     46.1,
+     7.8,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     14.9,
+     46.1,
+     8.15,
+     8.76993006993007
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "slovenia",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.05,
+     "text": "28,8 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 96
+    },
+    {
+     "at": 5.34,
+     "text": "UOMINI 30,0",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      340
+     ],
+     "size": 64
+    },
+    {
+     "at": 7.32,
+     "text": "DONNE 27,5",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      440
+     ],
+     "size": 64
+    }
+   ],
+   "icons": [
+    {
+     "at": 1.83,
+     "emoji": "🏠",
+     "lonlat": [
+      14.6,
+      46.3
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Lubiana, la capitale, è a circa settantatré chilometri da Trieste in linea d'aria.",
+   "tts": "Lubiana, la capitale, è a circa settantatré chilometri da Trieste in linea d'aria.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.5,
+     46.05,
+     10.0,
+     0.1
+    ],
+    [
+     0.1,
+     14.15,
+     45.85,
+     8.6,
+     2.4
+    ],
+    [
+     2.5,
+     14.15,
+     45.85,
+     8.95,
+     3.554545454545455
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "slovenia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.4
+    }
+   ],
+   "routes": [
+    {
+     "id": "ts",
+     "at": 0.2,
+     "dur": 2.0,
+     "pts": [
+      [
+       13.770278,
+       45.650278
+      ],
+      [
+       14.5083,
+       46.0555
+      ]
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.86,
+     "text": "TRIESTE",
+     "lonlat": [
+      13.770278,
+      45.650278
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 0.2,
+     "text": "LUBIANA",
+     "lonlat": [
+      14.5083,
+      46.0555
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 2.13,
+     "text": "≈ 73 KM",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 90
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      13.770278,
+      45.650278
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      13.770278,
+      45.650278
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "E secondo Eurostat, in Slovenia quattro giovani su dieci tra i venticinque e i trentaquattro anni vivono ancora con mamma e papà.",
+   "tts": "E secondo Eurostat, in Slovenia quattro giovani su dieci tra i venticinque e i trentaquattro anni vivono ancora con mamma e papà.",
+   "style": "photo",
+   "photo": "foto/lubiana/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Valerio2468 / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Lubiana",
+   "labels": [
+    {
+     "at": 2.29,
+     "text": "25-34 ANNI: 39,9% A CASA",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1374,
+      220
+     ],
+     "size": 60
+    }
+   ]
+  },
+  {
+   "text": "E qui l'età è cresciuta: nel 2020 era di 27,5 anni. In cinque anni è salita di oltre un anno.",
+   "tts": "E qui l'età è cresciuta: nel duemilaventi era di ventisette virgola cinque anni. In cinque anni è salita di oltre un anno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.9,
+     46.1,
+     8.0,
+     0.1
+    ],
+    [
+     0.1,
+     14.9,
+     46.1,
+     7.6,
+     2.4
+    ],
+    [
+     2.5,
+     14.9,
+     46.1,
+     7.949999999999999,
+     7.330769230769231
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "slovenia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.71,
+     "text": "2020: 27,5 ANNI",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1493,
+      220
+     ],
+     "size": 72
+    }
+   ],
+   "icons": [
+    {
+     "at": 7.41,
+     "emoji": "📈",
+     "lonlat": [
+      15.3,
+      46.4
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Spostandoci all'altro capo del continente, stesso risultato per il Portogallo: 28,8 anni.",
+   "tts": "Spostandoci all'altro capo del continente, stesso risultato per il Portogallo: ventotto virgola otto anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     4,
+     44,
+     4.6,
+     0.1
+    ],
+    [
+     0.1,
+     -8.2,
+     39.6,
+     6.4,
+     2.4
+    ],
+    [
+     2.5,
+     -8.2,
+     39.6,
+     6.75,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "slovenia",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.35
+    },
+    {
+     "geom": "portugal",
+     "color": "red",
+     "at": 3.71,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.38,
+     "text": "28,8 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -9.139016,
+      38.708042
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -9.139016,
+      38.708042
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.38,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Qui la differenza tra uomini e donne è più piccola: 29,6 anni per i ragazzi, 28,1 per le ragazze.",
+   "tts": "Qui la differenza tra uomini e donne è più piccola: ventinove virgola sei anni per i ragazzi, ventotto virgola uno per le ragazze.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -8.2,
+     39.6,
+     6.75
+    ],
+    [
+     0.1,
+     -8.0,
+     39.6,
+     6.7,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -8.0,
+     39.6,
+     7.05,
+     8.35034965034965
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "portugal",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.86,
+     "text": "UOMINI 29,6",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 70
+    },
+    {
+     "at": 6.98,
+     "text": "DONNE 28,1",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Nel 2021, anno di pandemia, l'età media in Portogallo era salita fino a 33,3 anni. Oggi è tornata al livello del 2014.",
+   "tts": "Nel duemilaventuno, anno di pandemia, l'età media in Portogallo era salita fino a trentatré virgola tre anni. Oggi è tornata al livello del duemilaquattordici.",
+   "style": "photo",
+   "photo": "foto/lisbona/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Ingo Mehling / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Lisbona",
+   "labels": [
+    {
+     "at": 5.19,
+     "text": "2021: 33,3 ANNI",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1473,
+      220
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "E in Portogallo oltre quattro giovani su dieci tra i venticinque e i trentaquattro anni abitano con i genitori.",
+   "tts": "E in Portogallo oltre quattro giovani su dieci tra i venticinque e i trentaquattro anni abitano con i genitori.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -8.6,
+     39.2,
+     7.0,
+     0.1
+    ],
+    [
+     0.1,
+     -9.139,
+     38.708,
+     11.0,
+     2.4
+    ],
+    [
+     2.5,
+     -9.139,
+     38.708,
+     11.35,
+     6.072027972027971
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.36,
+     "text": "LISBONA",
+     "lonlat": [
+      -9.139016,
+      38.708042
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 1.58,
+     "text": "25-34 ANNI: 42,1%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1479,
+      220
+     ],
+     "size": 66
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      -9.139016,
+      38.708042
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      -9.139016,
+      38.708042
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "E se contiamo tutti i giovani tra i diciotto e i trentaquattro anni, in Portogallo vive con i genitori il sessantuno per cento.",
+   "tts": "E se contiamo tutti i giovani tra i diciotto e i trentaquattro anni, in Portogallo vive con i genitori il sessantuno per cento.",
+   "style": "photo",
+   "photo": "foto/lisbona/05.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Jakub Hałun / Wikimedia Commons, CC BY 4.0",
+   "tag": "Lisbona",
+   "labels": [
+    {
+     "at": 8.05,
+     "text": "18-34 ANNI: 61%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1473,
+      220
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "Torniamo nei Balcani. Ottavo posto: la Bosnia ed Erzegovina, con 29,5 anni.",
+   "tts": "Torniamo nei Balcani. Ottavo posto: la Bosnia ed Erzegovina, con ventinove virgola cinque anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -5,
+     42,
+     4.4,
+     0.1
+    ],
+    [
+     0.1,
+     17.8,
+     44.2,
+     7.2,
+     2.4
+    ],
+    [
+     2.5,
+     17.8,
+     44.2,
+     7.55,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "portugal",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "slovenia",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "bosnia",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 8",
+   "chapter_sub": "Bosnia ed Erzegovina",
+   "labels": [
+    {
+     "at": 4.02,
+     "text": "29,5 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      18.413056,
+      43.856389
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      18.413056,
+      43.856389
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.02,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Qui la distanza tra ragazzi e ragazze è di quattro anni: gli uomini escono di casa a 31,4 anni, le donne a 27,4.",
+   "tts": "Qui la distanza tra ragazzi e ragazze è di quattro anni: gli uomini escono di casa a trentuno virgola quattro anni, le donne a ventisette virgola quattro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     17.8,
+     44.2,
+     7.55
+    ],
+    [
+     0.1,
+     17.9,
+     44.1,
+     7.5,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     17.9,
+     44.1,
+     7.85,
+     10.028671328671328
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "bosnia",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 6.25,
+     "text": "UOMINI 31,4",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 70
+    },
+    {
+     "at": 9.34,
+     "text": "DONNE 27,4",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 70
+    }
+   ],
+   "icons": [
+    {
+     "at": 1.47,
+     "emoji": "👨‍👩‍👦",
+     "lonlat": [
+      17.0,
+      44.8
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "La Bosnia comunica questo dato a Eurostat solo dal 2021, e da allora l'età è rimasta quasi ferma, sempre intorno ai ventinove anni e mezzo.",
+   "tts": "La Bosnia comunica questo dato a Eurostat solo dal duemilaventuno, e da allora l'età è rimasta quasi ferma, sempre intorno ai ventinove anni e mezzo.",
+   "style": "photo",
+   "photo": "foto/sarajevo/05.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Yukof / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Baščaršija, Sarajevo",
+   "labels": [
+    {
+     "at": 3.59,
+     "text": "DATI DAL 2021",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "E Sarajevo, la capitale, è a circa quattrocento chilometri da Ancona, dall'altra parte dell'Adriatico.",
+   "tts": "E Sarajevo, la capitale, è a circa quattrocento chilometri da Ancona, dall'altra parte dell'Adriatico.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     18.4,
+     43.86,
+     8.5,
+     0.1
+    ],
+    [
+     0.1,
+     15.9,
+     43.8,
+     6.6,
+     2.4
+    ],
+    [
+     2.5,
+     15.9,
+     43.8,
+     6.949999999999999,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "bosnia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "routes": [
+    {
+     "id": "sa",
+     "at": 0.2,
+     "dur": 2.0,
+     "pts": [
+      [
+       13.5167,
+       43.6167
+      ],
+      [
+       18.413056,
+       43.856389
+      ]
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.57,
+     "text": "ANCONA",
+     "lonlat": [
+      13.516667,
+      43.616667
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 0.2,
+     "text": "SARAJEVO",
+     "lonlat": [
+      18.413056,
+      43.856389
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 2.02,
+     "text": "≈ 400 KM",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 90
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      13.516667,
+      43.616667
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      13.516667,
+      43.616667
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Poco più a est, settimo posto: la Serbia, con 30,1 anni.",
+   "tts": "Poco più a est, settimo posto: la Serbia, con trenta virgola uno anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     18.4,
+     44.0,
+     7.0,
+     0.1
+    ],
+    [
+     0.1,
+     20.8,
+     44.1,
+     6.9,
+     2.4
+    ],
+    [
+     2.5,
+     20.8,
+     44.1,
+     7.25,
+     3.554545454545455
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "bosnia",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "serbia",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 7",
+   "chapter_sub": "Serbia",
+   "labels": [
+    {
+     "at": 3.58,
+     "text": "30,1 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      20.456944,
+      44.817778
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      20.456944,
+      44.817778
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     3.58,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "I ragazzi serbi lasciano casa a trentadue anni, le ragazze a 28,2.",
+   "tts": "I ragazzi serbi lasciano casa a trentadue anni, le ragazze a ventotto virgola due.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     20.8,
+     44.1,
+     7.25
+    ],
+    [
+     0.1,
+     20.9,
+     44.0,
+     7.2,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     20.9,
+     44.0,
+     7.55,
+     4.5741258741258735
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "serbia",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.29,
+     "text": "UOMINI 32,0",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 70
+    },
+    {
+     "at": 4.37,
+     "text": "DONNE 28,2",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Ma in Serbia la tendenza va al contrario: nel 2018 l'età media era di 31,3 anni. In sette anni è scesa di oltre un anno.",
+   "tts": "Ma in Serbia la tendenza va al contrario: nel duemiladiciotto l'età media era di trentuno virgola tre anni. In sette anni è scesa di oltre un anno.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_serbia",
+    "v_bosnia",
+    "v_croatia",
+    "v_hungary",
+    "v_romania"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2018",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     20.747219683569085,
+     44.1,
+     6.199999999999999,
+     0.6
+    ],
+    [
+     0.6,
+     20.8,
+     44.1,
+     6.6,
+     10.728671328671329
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.46,
+     "text": "SERBIA",
+     "lonlat": [
+      20.8,
+      44.3
+     ],
+     "dy": 0,
+     "size": 60,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 6.24,
+     "text": "2018: 31,3 ANNI",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Oggi in Serbia vive con i genitori il 52,5 per cento dei giovani tra i venticinque e i trentaquattro anni: più della metà. E tra i diciotto e i trentaquattro anni, il 67,3 per cento.",
+   "tts": "Oggi in Serbia vive con i genitori il cinquantadue virgola cinque per cento dei giovani tra i venticinque e i trentaquattro anni: più della metà. E tra i diciotto e i trentaquattro anni, il sessantasette virgola tre per cento.",
+   "style": "photo",
+   "photo": "foto/belgrado/06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Bestalex / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Belgrado",
+   "labels": [
+    {
+     "at": 2.75,
+     "text": "25-34 ANNI: 52,5%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1446,
+      220
+     ],
+     "size": 72
+    }
+   ]
+  },
+  {
+   "text": "E Belgrado, la capitale, sorge dove la Sava si getta nel Danubio.",
+   "tts": "E Belgrado, la capitale, sorge dove la Sava si getta nel Danubio.",
+   "style": "street",
+   "camera": [
+    [
+     0,
+     20.7,
+     44.3,
+     7.4,
+     0.1
+    ],
+    [
+     0.1,
+     20.4569,
+     44.8178,
+     11.6,
+     2.4
+    ],
+    [
+     2.5,
+     20.4569,
+     44.8178,
+     11.95,
+     3.134965034965035
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "BELGRADO",
+     "lonlat": [
+      20.456944,
+      44.817778
+     ],
+     "dy": -70,
+     "size": 46
+    },
+    {
+     "at": 4.42,
+     "text": "DANUBIO",
+     "lonlat": [
+      20.47,
+      44.835
+     ],
+     "dy": 40,
+     "size": 36
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      20.456944,
+      44.817778
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      20.456944,
+      44.817778
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "E adesso, quinto posto a pari merito. Il primo dei due Paesi è la Spagna, con 30,2 anni.",
+   "tts": "E adesso, quinto posto a pari merito. Il primo dei due Paesi è la Spagna, con trenta virgola due anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     18,
+     44,
+     4.6,
+     0.1
+    ],
+    [
+     0.1,
+     -3.7,
+     40.2,
+     5.9,
+     2.4
+    ],
+    [
+     2.5,
+     -3.7,
+     40.2,
+     6.25,
+     6.491608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "serbia",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 5",
+   "chapter_sub": "Spagna e...",
+   "labels": [
+    {
+     "at": 6.42,
+     "text": "30,2 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      -3.7033,
+      40.4169
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      -3.7033,
+      40.4169
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     6.42,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "In Spagna i ragazzi escono di casa a 30,8 anni, le ragazze a 29,6.",
+   "tts": "In Spagna i ragazzi escono di casa a trenta virgola otto anni, le ragazze a ventinove virgola sei.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.7,
+     40.2,
+     6.25
+    ],
+    [
+     0.1,
+     -3.5,
+     40.2,
+     6.2,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     -3.5,
+     40.2,
+     6.55,
+     6.252447552447553
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.85,
+     "text": "UOMINI 30,8",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 70
+    },
+    {
+     "at": 5.86,
+     "text": "DONNE 29,6",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Una volta i numeri erano diversi: nel 2014 in Spagna viveva con i genitori il 39,6 per cento dei giovani tra i venticinque e i trentaquattro anni.",
+   "tts": "Una volta i numeri erano diversi: nel duemilaquattordici in Spagna viveva con i genitori il trentanove virgola sei per cento dei giovani tra i venticinque e i trentaquattro anni.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_spain",
+    "v_portugal",
+    "v_france"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2014",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     -3.791895868399763,
+     40.2,
+     5.3999999999999995,
+     0.6
+    ],
+    [
+     0.6,
+     -3.7,
+     40.2,
+     5.8,
+     11.567832167832167
+    ]
+   ],
+   "labels": [
+    {
+     "at": 4.1,
+     "text": "SPAGNA",
+     "lonlat": [
+      -3.7,
+      40.4
+     ],
+     "dy": 0,
+     "size": 60,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 6.29,
+     "text": "2014: 39,6%",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "Nel 2025 sono diventati il 50,2 per cento: uno su due.",
+   "tts": "Nel duemilaventicinque sono diventati il cinquanta virgola due per cento: uno su due.",
+   "style": "photo",
+   "photo": "foto/madrid/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: ajay_suresh / Wikimedia Commons, CC BY 2.0",
+   "tag": "Gran Vía, Madrid",
+   "labels": [
+    {
+     "at": 2.63,
+     "text": "2025: 50,2%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "sfx": [
+    [
+     4.75,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "E anche l'età di uscita è salita: da 29,1 anni nel 2014 a 30,2 oggi.",
+   "tts": "E anche l'età di uscita è salita: da ventinove virgola uno anni nel duemilaquattordici a trenta virgola due oggi.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -3.6,
+     40.3,
+     6.4,
+     0.1
+    ],
+    [
+     0.1,
+     -3.6,
+     40.3,
+     6.0,
+     2.4
+    ],
+    [
+     2.5,
+     -3.6,
+     40.3,
+     6.35,
+     6.072027972027971
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.61,
+     "text": "2014: 29,1",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 72
+    },
+    {
+     "at": 7.62,
+     "text": "2025: 30,2",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 72
+    }
+   ]
+  },
+  {
+   "text": "E con la Spagna, alla stessa età, c'è il nostro Paese: l'Italia, con 30,2 anni.",
+   "tts": "E con la Spagna, alla stessa età, c'è il nostro Paese: l'Italia, con trenta virgola due anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     -2,
+     41,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     12.5,
+     42.4,
+     5.7,
+     2.4
+    ],
+    [
+     2.5,
+     12.5,
+     42.4,
+     6.05,
+     5.232867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "spain",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.35
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 4.37,
+     "alpha": 0.7
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.29,
+     "text": "ITALIA: 30,2 ANNI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1367,
+      220
+     ],
+     "size": 86
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      12.482778,
+      41.893056
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      12.482778,
+      41.893056
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     5.29,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Quindi, numeri alla mano, un giovane italiano lascia la casa dei genitori quasi quattro anni dopo la media dell'Unione europea, che è di 26,3 anni.",
+   "tts": "Quindi, numeri alla mano, un giovane italiano lascia la casa dei genitori quasi quattro anni dopo la media dell'Unione europea, che è di ventisei virgola tre anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.4,
+     5.7,
+     0.1
+    ],
+    [
+     0.1,
+     12.0,
+     45.0,
+     4.8,
+     2.4
+    ],
+    [
+     2.5,
+     12.0,
+     45.0,
+     5.1499999999999995,
+     9.428671328671328
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.65
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.56,
+     "text": "+3,9 ANNI",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 96
+    },
+    {
+     "at": 9.52,
+     "text": "MEDIA UE: 26,3",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      340
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "E i nostri vicini escono molto prima: in Francia a 23,8 anni, in Germania a 24,1, in Austria a 25,2.",
+   "tts": "E i nostri vicini escono molto prima: in Francia a ventitré virgola otto anni, in Germania a ventiquattro virgola uno, in Austria a venticinque virgola due.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.0,
+     45.0,
+     4.8,
+     0.1
+    ],
+    [
+     0.1,
+     8.5,
+     47.0,
+     5.0,
+     2.4
+    ],
+    [
+     2.5,
+     8.5,
+     47.0,
+     5.35,
+     9.00909090909091
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.65
+    },
+    {
+     "geom": "france",
+     "color": "red",
+     "at": 2.87,
+     "alpha": 0.45
+    },
+    {
+     "geom": "germany",
+     "color": "red",
+     "at": 5.73,
+     "alpha": 0.45
+    },
+    {
+     "geom": "austria",
+     "color": "red",
+     "at": 8.53,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.87,
+     "text": "23,8",
+     "lonlat": [
+      2.4,
+      46.8
+     ],
+     "dy": -40,
+     "size": 46,
+     "tag": true,
+     "bg": "red"
+    },
+    {
+     "at": 5.73,
+     "text": "24,1",
+     "lonlat": [
+      10.4,
+      51.0
+     ],
+     "dy": -40,
+     "size": 46,
+     "tag": true,
+     "bg": "red"
+    },
+    {
+     "at": 8.53,
+     "text": "25,2",
+     "lonlat": [
+      14.5,
+      47.5
+     ],
+     "dy": -40,
+     "size": 46,
+     "tag": true,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "text": "Anche da noi c'è differenza tra uomini e donne: i ragazzi escono a 30,9 anni, le ragazze a 29,3.",
+   "tts": "Anche da noi c'è differenza tra uomini e donne: i ragazzi escono a trenta virgola nove anni, le ragazze a ventinove virgola tre.",
+   "style": "photo",
+   "photo": "foto/roma/04.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Acediscovery / Wikimedia Commons, CC BY 4.0",
+   "tag": "Trastevere, Roma",
+   "labels": [
+    {
+     "at": 5.05,
+     "text": "UOMINI 30,9",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 70
+    },
+    {
+     "at": 7.99,
+     "text": "DONNE 29,3",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "In Italia, poi, questa età non si muove da più di dieci anni.",
+   "tts": "In Italia, poi, questa età non si muove da più di dieci anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.4,
+     5.9,
+     0.1
+    ],
+    [
+     0.1,
+     12.5,
+     42.4,
+     5.5,
+     2.4
+    ],
+    [
+     2.5,
+     12.5,
+     42.4,
+     5.85,
+     3.554545454545455
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    }
+   ],
+   "icons": [
+    {
+     "at": 3.04,
+     "emoji": "⏸️",
+     "lonlat": [
+      13.2,
+      41.8
+     ],
+     "size": 100
+    }
+   ]
+  },
+  {
+   "text": "Nel 2014 era di 30,1 anni. Undici anni dopo, 30,2: un solo decimo in più.",
+   "tts": "Nel duemilaquattordici era di trenta virgola uno anni. Undici anni dopo, trenta virgola due: un solo decimo in più.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_italy",
+    "v_france",
+    "v_switzerland",
+    "v_austria",
+    "v_slovenia",
+    "v_croatia"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2014",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     12.408104131600238,
+     42.4,
+     5.3999999999999995,
+     0.6
+    ],
+    [
+     0.6,
+     12.5,
+     42.4,
+     5.8,
+     7.372027972027972
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.28,
+     "text": "ITALIA",
+     "lonlat": [
+      12.5,
+      42.8
+     ],
+     "dy": 0,
+     "size": 60,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 2.08,
+     "text": "2014: 30,1",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "Secondo Eurostat, nel 2025 viveva ancora con i genitori il 50,7 per cento degli italiani tra i venticinque e i trentaquattro anni: più di uno su due.",
+   "tts": "Secondo Eurostat, nel duemilaventicinque viveva ancora con i genitori il cinquanta virgola sette per cento degli italiani tra i venticinque e i trentaquattro anni: più di uno su due.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.4,
+     5.9,
+     0.1
+    ],
+    [
+     0.1,
+     12.5,
+     42.4,
+     5.6,
+     2.4
+    ],
+    [
+     2.5,
+     12.5,
+     42.4,
+     5.949999999999999,
+     10.267832167832166
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.65
+    }
+   ],
+   "labels": [
+    {
+     "at": 4.88,
+     "text": "25-34 ANNI: 50,7%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1401,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "icons": [
+    {
+     "at": 4.08,
+     "emoji": "🏠",
+     "lonlat": [
+      12.0,
+      43.5
+     ],
+     "size": 100
+    }
+   ],
+   "sfx": [
+    [
+     4.88,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Nel 2014 erano il 48,4 per cento: in undici anni la quota è cresciuta ancora. Nella media dell'Unione, invece, oggi sono il 30,1 per cento.",
+   "tts": "Nel duemilaquattordici erano il quarantotto virgola quattro per cento: in undici anni la quota è cresciuta ancora. Nella media dell'Unione, invece, oggi sono il trenta virgola uno per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.4,
+     5.4,
+     0.1
+    ],
+    [
+     0.1,
+     12.0,
+     46.0,
+     4.6,
+     2.4
+    ],
+    [
+     2.5,
+     12.0,
+     46.0,
+     4.949999999999999,
+     10.267832167832166
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.65
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.05,
+     "text": "ITALIA 2014: 48,4%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1457,
+      220
+     ],
+     "size": 66
+    },
+    {
+     "at": 10.31,
+     "text": "MEDIA UE: 30,1%",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 66
+    }
+   ]
+  },
+  {
+   "text": "E se allarghiamo lo sguardo dai diciotto ai trentaquattro anni, la quota sale al 69,1 per cento: quasi sette giovani su dieci.",
+   "tts": "E se allarghiamo lo sguardo dai diciotto ai trentaquattro anni, la quota sale al sessantanove virgola uno per cento: quasi sette giovani su dieci.",
+   "style": "photo",
+   "photo": "foto/bologna/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Ingo Mehling / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Bologna",
+   "labels": [
+    {
+     "at": 5.59,
+     "text": "18-34 ANNI: 69,1%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1423,
+      220
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "Una volta questo tema fece molto discutere. Quando era ministro dell'Economia, tra il 2006 e il 2008, Tommaso Padoa-Schioppa usò una parola rimasta famosa: bamboccioni.",
+   "tts": "Una volta questo tema fece molto discutere. Quando era ministro dell'Economia, tra il duemilasei e il duemilaotto, Tommaso Padoa-Schioppa usò una parola rimasta famosa: bamboccioni.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_italy"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2006-2008",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     12.4564,
+     41.9028,
+     6.6,
+     0.6
+    ],
+    [
+     0.6,
+     12.4964,
+     41.9028,
+     7.0,
+     9.889510489510489
+    ]
+   ],
+   "labels": [
+    {
+     "at": 9.79,
+     "text": "«BAMBOCCIONI»",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1481,
+      350
+     ],
+     "size": 86
+    }
+   ]
+  },
+  {
+   "text": "Da allora sono passati quasi vent'anni. E dal 2014 a oggi, in Italia, l'età di uscita da casa non è mai scesa sotto i 29,9 anni.",
+   "tts": "Da allora sono passati quasi vent'anni. E dal duemilaquattordici a oggi, in Italia, l'età di uscita da casa non è mai scesa sotto i ventinove virgola nove anni.",
+   "style": "photo",
+   "photo": "foto/milano/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Steffen Schmitz / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Milano"
+  },
+  {
+   "text": "Torniamo nei Balcani per il quarto posto: la Macedonia del Nord, con 30,7 anni.",
+   "tts": "Torniamo nei Balcani per il quarto posto: la Macedonia del Nord, con trenta virgola sette anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12.5,
+     42.4,
+     5.0,
+     0.1
+    ],
+    [
+     0.1,
+     21.7,
+     41.6,
+     7.4,
+     2.4
+    ],
+    [
+     2.5,
+     21.7,
+     41.6,
+     7.75,
+     4.813286713286713
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "spain",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "macedonia",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 4",
+   "chapter_sub": "Macedonia del Nord",
+   "labels": [
+    {
+     "at": 4.88,
+     "text": "30,7 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      21.431667,
+      41.996111
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      21.431667,
+      41.996111
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     4.88,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Ma se guardiamo solo i ragazzi, qui c'è il record d'Europa: gli uomini lasciano casa in media a 33,6 anni.",
+   "tts": "Ma se guardiamo solo i ragazzi, qui c'è il record d'Europa: gli uomini lasciano casa in media a trentatré virgola sei anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     21.7,
+     41.6,
+     7.75
+    ],
+    [
+     0.1,
+     21.7,
+     41.6,
+     7.8,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     21.7,
+     41.6,
+     8.15,
+     7.930769230769231
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "macedonia",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 7.2,
+     "text": "UOMINI 33,6: RECORD",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1398,
+      220
+     ],
+     "size": 72
+    }
+   ],
+   "icons": [
+    {
+     "at": 3.23,
+     "emoji": "🏆",
+     "lonlat": [
+      21.0,
+      42.0
+     ],
+     "size": 90
+    }
+   ],
+   "sfx": [
+    [
+     3.23,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Le ragazze, invece, a 27,6. Sei anni di differenza: la più grande di tutta la classifica.",
+   "tts": "Le ragazze, invece, a ventisette virgola sei. Sei anni di differenza: la più grande di tutta la classifica.",
+   "style": "photo",
+   "photo": "foto/skopje/05.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Prince Roy / Wikimedia Commons, CC BY 2.0",
+   "tag": "Skopje",
+   "labels": [
+    {
+     "at": 1.55,
+     "text": "DONNE 27,6",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 72
+    },
+    {
+     "at": 3.25,
+     "text": "6 ANNI DI DIFFERENZA",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1440,
+      330
+     ],
+     "size": 62
+    }
+   ]
+  },
+  {
+   "text": "Eppure anche qui l'età sta scendendo: nel 2020 era di 32,1 anni.",
+   "tts": "Eppure anche qui l'età sta scendendo: nel duemilaventi era di trentadue virgola uno anni.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_macedonia",
+    "v_serbia",
+    "v_greece",
+    "v_albania",
+    "v_bulgaria"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2020",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     21.665177977468154,
+     41.6,
+     6.8,
+     0.6
+    ],
+    [
+     0.6,
+     21.7,
+     41.6,
+     7.2,
+     5.2741258741258745
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.46,
+     "text": "MACEDONIA",
+     "lonlat": [
+      21.7,
+      41.75
+     ],
+     "dy": 0,
+     "size": 56,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 4.09,
+     "text": "2020: 32,1 ANNI",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "E Skopje, la capitale, sorge sul fiume Vardar, attraversato dal vecchio ponte di pietra.",
+   "tts": "E Skopje, la capitale, sorge sul fiume Vardar, attraversato dal vecchio ponte di pietra.",
+   "style": "street",
+   "camera": [
+    [
+     0,
+     21.6,
+     41.8,
+     8.0,
+     0.1
+    ],
+    [
+     0.1,
+     21.4317,
+     41.9961,
+     12.6,
+     2.4
+    ],
+    [
+     2.5,
+     21.4317,
+     41.9961,
+     12.85,
+     3.9741258741258743
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "SKOPJE",
+     "lonlat": [
+      21.431667,
+      41.996111
+     ],
+     "dy": -70,
+     "size": 46
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      21.431667,
+      41.996111
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      21.431667,
+      41.996111
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Secondo Eurostat, nel 2024 in Macedonia del Nord viveva con i genitori il 71,5 per cento dei giovani tra i diciotto e i trentaquattro anni.",
+   "tts": "Secondo Eurostat, nel duemilaventiquattro in Macedonia del Nord viveva con i genitori il settantuno virgola cinque per cento dei giovani tra i diciotto e i trentaquattro anni.",
+   "style": "photo",
+   "photo": "foto/skopje/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: kallerna / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Skopje",
+   "labels": [
+    {
+     "at": 5.76,
+     "text": "18-34 ANNI: 71,5%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1423,
+      220
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "E arriviamo al podio. Secondo posto, ancora a pari merito. Il primo è la Grecia, con 30,9 anni.",
+   "tts": "E arriviamo al podio. Secondo posto, ancora a pari merito. Il primo è la Grecia, con trenta virgola nove anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     21.5,
+     41.8,
+     6.0,
+     0.1
+    ],
+    [
+     0.1,
+     22.5,
+     39.0,
+     6.2,
+     2.4
+    ],
+    [
+     2.5,
+     22.5,
+     39.0,
+     6.55,
+     6.491608391608391
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "macedonia",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "greece",
+     "color": "red",
+     "at": 5.57,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 2",
+   "chapter_sub": "Grecia e Slovacchia",
+   "labels": [
+    {
+     "at": 6.48,
+     "text": "30,9 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      23.728056,
+      37.984167
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      23.728056,
+      37.984167
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     6.48,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "In Grecia i ragazzi escono di casa a 32,2 anni, le ragazze a 29,4.",
+   "tts": "In Grecia i ragazzi escono di casa a trentadue virgola due anni, le ragazze a ventinove virgola quattro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     22.5,
+     39.0,
+     6.55
+    ],
+    [
+     0.1,
+     22.8,
+     39.0,
+     6.5,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     22.8,
+     39.0,
+     6.85,
+     6.252447552447553
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "greece",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.69,
+     "text": "UOMINI 32,2",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 70
+    },
+    {
+     "at": 5.66,
+     "text": "DONNE 29,4",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "E in Grecia l'età è salita: nel 2014 era di 29,3 anni.",
+   "tts": "E in Grecia l'età è salita: nel duemilaquattordici era di ventinove virgola tre anni.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_greece",
+    "v_turkey",
+    "v_albania",
+    "v_macedonia",
+    "v_bulgaria"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2014",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     22.425357360677054,
+     39.0,
+     5.699999999999999,
+     0.6
+    ],
+    [
+     0.6,
+     22.5,
+     39.0,
+     6.1,
+     5.2741258741258745
+    ]
+   ],
+   "labels": [
+    {
+     "at": 0.35,
+     "text": "GRECIA",
+     "lonlat": [
+      22.0,
+      39.4
+     ],
+     "dy": 0,
+     "size": 60,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 4.01,
+     "text": "2014: 29,3 ANNI",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "Oggi oltre metà dei greci tra i venticinque e i trentaquattro anni vive con i genitori: il 56,3 per cento.",
+   "tts": "Oggi oltre metà dei greci tra i venticinque e i trentaquattro anni vive con i genitori: il cinquantasei virgola tre per cento.",
+   "style": "photo",
+   "photo": "foto/atene/02.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Giles Laurent / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Acropoli, Atene",
+   "labels": [
+    {
+     "at": 6.67,
+     "text": "25-34 ANNI: 56,3%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1423,
+      220
+     ],
+     "size": 76
+    }
+   ]
+  },
+  {
+   "text": "E tra i diciotto e i trentaquattro anni la quota arriva al sessantotto per cento.",
+   "tts": "E tra i diciotto e i trentaquattro anni la quota arriva al sessantotto per cento.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     22.8,
+     38.6,
+     7.0,
+     0.1
+    ],
+    [
+     0.1,
+     23.728,
+     37.984,
+     11.2,
+     2.4
+    ],
+    [
+     2.5,
+     23.728,
+     37.984,
+     11.549999999999999,
+     4.393706293706293
+    ]
+   ],
+   "labels": [
+    {
+     "at": 2.72,
+     "text": "ATENE",
+     "lonlat": [
+      23.728056,
+      37.984167
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 4.58,
+     "text": "18-34 ANNI: 68%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1473,
+      220
+     ],
+     "size": 76
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      23.728056,
+      37.984167
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      23.728056,
+      37.984167
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Poco più in alto sulla cartina, a pari merito, c'è la Slovacchia: anche qui 30,9 anni.",
+   "tts": "Poco più in alto sulla cartina, a pari merito, c'è la Slovacchia: anche qui trenta virgola nove anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     22,
+     41,
+     5.4,
+     0.1
+    ],
+    [
+     0.1,
+     19.5,
+     48.7,
+     6.9,
+     2.4
+    ],
+    [
+     2.5,
+     19.5,
+     48.7,
+     7.25,
+     5.652447552447553
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "greece",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.35
+    },
+    {
+     "geom": "slovakia",
+     "color": "red",
+     "at": 4.04,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 5.68,
+     "text": "30,9 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      17.109722,
+      48.143889
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      17.109722,
+      48.143889
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     5.68,
+     "coin",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Anche in Slovacchia i ragazzi escono a 32,2 anni, e le ragazze a 29,5, quasi come in Grecia.",
+   "tts": "Anche in Slovacchia i ragazzi escono a trentadue virgola due anni, e le ragazze a ventinove virgola cinque, quasi come in Grecia.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     19.5,
+     48.7,
+     7.25
+    ],
+    [
+     0.1,
+     19.6,
+     48.7,
+     7.2,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     19.6,
+     48.7,
+     7.55,
+     7.930769230769231
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "slovakia",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.79,
+     "text": "UOMINI 32,2",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 70
+    },
+    {
+     "at": 5.87,
+     "text": "DONNE 29,5",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 70
+    }
+   ]
+  },
+  {
+   "text": "E qui vive con i genitori il 54,3 per cento dei giovani tra i venticinque e i trentaquattro anni: anche in Slovacchia, più di uno su due.",
+   "tts": "E qui vive con i genitori il cinquantaquattro virgola tre per cento dei giovani tra i venticinque e i trentaquattro anni: anche in Slovacchia, più di uno su due.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     19.6,
+     48.7,
+     7.3,
+     0.1
+    ],
+    [
+     0.1,
+     19.4,
+     48.7,
+     7.0,
+     2.4
+    ],
+    [
+     2.5,
+     19.4,
+     48.7,
+     7.35,
+     10.267832167832166
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "slovakia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.19,
+     "text": "25-34 ANNI: 54,3%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1423,
+      220
+     ],
+     "size": 76
+    }
+   ],
+   "icons": [
+    {
+     "at": 1.28,
+     "emoji": "🏠",
+     "lonlat": [
+      19.0,
+      49.0
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "La Slovacchia è il Paese più costante di tutta la classifica: dal 2014 a oggi l'età media è sempre rimasta tra i 30,8 e i trentuno anni.",
+   "tts": "La Slovacchia è il Paese più costante di tutta la classifica: dal duemilaquattordici a oggi l'età media è sempre rimasta tra i trenta virgola otto e i trentuno anni.",
+   "style": "photo",
+   "photo": "foto/bratislava/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: Ingo Mehling / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Bratislava",
+   "labels": [
+    {
+     "at": 9.37,
+     "text": "DAL 2014: 30,8 - 31,0",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1406,
+      220
+     ],
+     "size": 64
+    }
+   ]
+  },
+  {
+   "text": "E Bratislava, la capitale, è a circa cinquantacinque chilometri da Vienna, in linea d'aria: due capitali vicinissime.",
+   "tts": "E Bratislava, la capitale, è a circa cinquantacinque chilometri da Vienna, in linea d'aria: due capitali vicinissime.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     17.1,
+     48.14,
+     10.5,
+     0.1
+    ],
+    [
+     0.1,
+     16.75,
+     48.2,
+     8.8,
+     2.4
+    ],
+    [
+     2.5,
+     16.75,
+     48.2,
+     9.15,
+     5.232867132867132
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "slovakia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    },
+    {
+     "geom": "austria",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.4
+    }
+   ],
+   "routes": [
+    {
+     "id": "bv",
+     "at": 0.2,
+     "dur": 2.0,
+     "pts": [
+      [
+       16.3725,
+       48.208333
+      ],
+      [
+       17.109722,
+       48.143889
+      ]
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "BRATISLAVA",
+     "lonlat": [
+      17.109722,
+      48.143889
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 4.08,
+     "text": "VIENNA",
+     "lonlat": [
+      16.3725,
+      48.208333
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 2.26,
+     "text": "≈ 55 KM",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 90
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      16.3725,
+      48.208333
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      16.3725,
+      48.208333
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Primo posto: la Croazia. Qui si lascia la casa dei genitori in media a 31,5 anni.",
+   "tts": "Primo posto: la Croazia. Qui si lascia la casa dei genitori in media a trentuno virgola cinque anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     17.5,
+     48.0,
+     6.0,
+     0.1
+    ],
+    [
+     0.1,
+     16.2,
+     44.9,
+     6.8,
+     2.4
+    ],
+    [
+     2.5,
+     16.2,
+     44.9,
+     7.1499999999999995,
+     5.652447552447553
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "greece",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "slovakia",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "croatia",
+     "color": "red",
+     "at": 1.8,
+     "alpha": 0.5
+    }
+   ],
+   "chapter": "Posizione 1",
+   "chapter_sub": "Croazia",
+   "labels": [
+    {
+     "at": 5.36,
+     "text": "31,5 ANNI",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 110
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      15.9775,
+      45.813056
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      15.9775,
+      45.813056
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     5.36,
+     "boom",
+     -6
+    ]
+   ]
+  },
+  {
+   "text": "I ragazzi croati escono di casa a 32,8 anni. E anche le ragazze arrivano a trenta: sono le più tarde d'Europa.",
+   "tts": "I ragazzi croati escono di casa a trentadue virgola otto anni. E anche le ragazze arrivano a trenta: sono le più tarde d'Europa.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.2,
+     44.9,
+     7.1499999999999995
+    ],
+    [
+     0.1,
+     16.3,
+     44.8,
+     7.1,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     16.3,
+     44.8,
+     7.449999999999999,
+     8.35034965034965
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "croatia",
+     "color": "red",
+     "at": 0.0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 2.56,
+     "text": "UOMINI 32,8",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 70
+    },
+    {
+     "at": 7.01,
+     "text": "DONNE 30,0",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 70
+    }
+   ],
+   "icons": [
+    {
+     "at": 8.52,
+     "emoji": "🏆",
+     "lonlat": [
+      17.5,
+      45.6
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "E la quota di giovani che vivono con i genitori è la più alta tra i Paesi della classifica: il 62,3 per cento, tra i venticinque e i trentaquattro anni.",
+   "tts": "E la quota di giovani che vivono con i genitori è la più alta tra i Paesi della classifica: il sessantadue virgola tre per cento, tra i venticinque e i trentaquattro anni.",
+   "style": "photo",
+   "photo": "foto/zagabria/03.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: Isiwal / Wikimedia Commons, CC BY-SA 3.0",
+   "tag": "Piazza Jelačić, Zagabria",
+   "labels": [
+    {
+     "at": 7.46,
+     "text": "25-34 ANNI: 62,3%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1401,
+      220
+     ],
+     "size": 80
+    }
+   ],
+   "sfx": [
+    [
+     7.46,
+     "coin",
+     -6
+    ]
+   ]
+  },
+  {
+   "text": "Se allarghiamo ai giovani tra i diciotto e i trentaquattro anni, sono il 75,3 per cento: tre su quattro.",
+   "tts": "Se allarghiamo ai giovani tra i diciotto e i trentaquattro anni, sono il settantacinque virgola tre per cento: tre su quattro.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16.2,
+     45.3,
+     7.4,
+     0.1
+    ],
+    [
+     0.1,
+     15.98,
+     45.81,
+     10.8,
+     2.4
+    ],
+    [
+     2.5,
+     15.98,
+     45.81,
+     11.15,
+     6.911188811188811
+    ]
+   ],
+   "labels": [
+    {
+     "at": 1.26,
+     "text": "ZAGABRIA",
+     "lonlat": [
+      15.9775,
+      45.813056
+     ],
+     "dy": -60,
+     "size": 46
+    },
+    {
+     "at": 5.1,
+     "text": "18-34 ANNI: 75,3%",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1423,
+      220
+     ],
+     "size": 76
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      15.9775,
+      45.813056
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      15.9775,
+      45.813056
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     7.76,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Nel 2022 l'età media in Croazia era ancora più alta: 33,4 anni.",
+   "tts": "Nel duemilaventidue l'età media in Croazia era ancora più alta: trentatré virgola quattro anni.",
+   "style": "vintage",
+   "vintage_land": [
+    "v_croatia",
+    "v_slovenia",
+    "v_bosnia",
+    "v_hungary",
+    "v_serbia",
+    "v_italy"
+   ],
+   "year": {
+    "at": 0.1,
+    "text": "2022",
+    "y": 170,
+    "size": 130
+   },
+   "camera": [
+    [
+     0,
+     16.147219683569084,
+     44.9,
+     6.199999999999999,
+     0.6
+    ],
+    [
+     0.6,
+     16.2,
+     44.9,
+     6.6,
+     5.2741258741258745
+    ]
+   ],
+   "labels": [
+    {
+     "at": 2.16,
+     "text": "CROAZIA",
+     "lonlat": [
+      15.6,
+      45.4
+     ],
+     "dy": 0,
+     "size": 60,
+     "serif": true,
+     "shadow": false,
+     "color": [
+      60,
+      40,
+      25
+     ]
+    },
+    {
+     "at": 3.96,
+     "text": "2022: 33,4 ANNI",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1493,
+      350
+     ],
+     "size": 72
+    }
+   ]
+  },
+  {
+   "text": "E Zagabria, la capitale, è a circa centosettanta chilometri da Trieste.",
+   "tts": "E Zagabria, la capitale, è a circa centosettanta chilometri da Trieste.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     15.98,
+     45.81,
+     10.0,
+     0.1
+    ],
+    [
+     0.1,
+     14.9,
+     45.75,
+     8.0,
+     2.307692307692308
+    ],
+    [
+     2.407692307692308,
+     14.9,
+     45.75,
+     8.35,
+     2.807692307692308
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "slovenia",
+     "color": "tan",
+     "at": 0,
+     "alpha": 0.3
+    },
+    {
+     "geom": "croatia",
+     "color": "red",
+     "at": 0,
+     "alpha": 0.45
+    }
+   ],
+   "routes": [
+    {
+     "id": "zt",
+     "at": 0.2,
+     "dur": 2.0,
+     "pts": [
+      [
+       13.770278,
+       45.650278
+      ],
+      [
+       15.9775,
+       45.813056
+      ]
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "ZAGABRIA",
+     "lonlat": [
+      15.9775,
+      45.813056
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 4.1,
+     "text": "TRIESTE",
+     "lonlat": [
+      13.770278,
+      45.650278
+     ],
+     "dy": -60,
+     "size": 44
+    },
+    {
+     "at": 2.28,
+     "text": "≈ 170 KM",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 90
+    }
+   ],
+   "icons": [
+    {
+     "at": 0.5,
+     "emoji": "📍",
+     "lonlat": [
+      13.770278,
+      45.650278
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 0.7,
+     "lonlat": [
+      13.770278,
+      45.650278
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "text": "Ed è un Paese che gli italiani conoscono bene, dall'Istria alla Dalmazia.",
+   "tts": "Ed è un Paese che gli italiani conoscono bene, dall'Istria alla Dalmazia.",
+   "style": "photo",
+   "photo": "foto/spalato/01.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "out",
+   "credit": "Foto: dronepicr / Wikimedia Commons, CC BY 2.0",
+   "tag": "Spalato"
+  },
+  {
+   "text": "E dall'altra parte della classifica? Il Paese dove si esce di casa prima è la Finlandia, con 21,3 anni.",
+   "tts": "E dall'altra parte della classifica? Il Paese dove si esce di casa prima è la Finlandia, con ventuno virgola tre anni.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     16,
+     45,
+     4.6,
+     0.1
+    ],
+    [
+     0.1,
+     25.5,
+     63.5,
+     4.9,
+     2.4
+    ],
+    [
+     2.5,
+     25.5,
+     63.5,
+     5.25,
+     6.911188811188811
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "finland",
+     "color": "green",
+     "at": 1.8,
+     "alpha": 0.55
+    }
+   ],
+   "chapter": "All'altro capo",
+   "chapter_sub": "Finlandia e Danimarca",
+   "labels": [
+    {
+     "at": 6.94,
+     "text": "21,3 ANNI",
+     "tag": true,
+     "bg": "green",
+     "xy": [
+      1500,
+      350
+     ],
+     "size": 96
+    }
+   ],
+   "icons": [
+    {
+     "at": 2.2,
+     "emoji": "📍",
+     "lonlat": [
+      24.9375,
+      60.170833
+     ],
+     "size": 70
+    }
+   ],
+   "rings": [
+    {
+     "at": 2.4000000000000004,
+     "lonlat": [
+      24.9375,
+      60.170833
+     ],
+     "r": 40,
+     "pulse": true
+    }
+   ],
+   "sfx": [
+    [
+     6.94,
+     "ding",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Seguono la Danimarca, con 21,8, e la Svezia, con 23,1.",
+   "tts": "Seguono la Danimarca, con ventuno virgola otto, e la Svezia, con ventitré virgola uno.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     25.5,
+     63.5,
+     4.9,
+     0.1
+    ],
+    [
+     0.1,
+     17,
+     60,
+     4.5,
+     2.4
+    ],
+    [
+     2.5,
+     17,
+     60,
+     4.85,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "finland",
+     "color": "green",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "denmark",
+     "color": "green",
+     "at": 0.75,
+     "alpha": 0.55
+    },
+    {
+     "geom": "sweden",
+     "color": "green",
+     "at": 3.62,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.75,
+     "text": "21,8",
+     "lonlat": [
+      9.3,
+      56.1
+     ],
+     "dy": -40,
+     "size": 46,
+     "tag": true,
+     "bg": "red"
+    },
+    {
+     "at": 3.62,
+     "text": "23,1",
+     "lonlat": [
+      15.5,
+      62.0
+     ],
+     "dy": -40,
+     "size": 46,
+     "tag": true,
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "text": "In Finlandia vive con i genitori solo il quattro per cento dei giovani tra i venticinque e i trentaquattro anni.",
+   "tts": "In Finlandia vive con i genitori solo il quattro per cento dei giovani tra i venticinque e i trentaquattro anni.",
+   "style": "photo",
+   "photo": "foto/helsinki/06.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "motion": "in",
+   "credit": "Foto: JIP / Wikimedia Commons, CC BY-SA 4.0",
+   "tag": "Helsinki",
+   "labels": [
+    {
+     "at": 3.07,
+     "text": "25-34 ANNI: 4%",
+     "tag": true,
+     "bg": "green",
+     "xy": [
+      1480,
+      220
+     ],
+     "size": 80
+    }
+   ]
+  },
+  {
+   "text": "In Danimarca il 3,9 per cento. In Italia, ricordiamolo, più del 50.",
+   "tts": "In Danimarca il tre virgola nove per cento. In Italia, ricordiamolo, più del cinquanta.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     12,
+     55.5,
+     6.0,
+     0.1
+    ],
+    [
+     0.1,
+     11,
+     50,
+     4.4,
+     2.4
+    ],
+    [
+     2.5,
+     11,
+     50,
+     4.75,
+     3.9741258741258743
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "denmark",
+     "color": "green",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.65
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.08,
+     "text": "DANIMARCA 3,9%",
+     "tag": true,
+     "bg": "green",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 70
+    },
+    {
+     "at": 5.2,
+     "text": "ITALIA 50,7%",
+     "tag": true,
+     "bg": "blue",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 70
+    }
+   ],
+   "sfx": [
+    [
+     5.2,
+     "boom",
+     -8
+    ]
+   ]
+  },
+  {
+   "text": "Malta, a sud della Sicilia, nel 2017 era a trentuno anni. Oggi è a 27,5, fuori dai primi dieci.",
+   "tts": "Malta, a sud della Sicilia, nel duemiladiciassette era a trentuno anni. Oggi è a ventisette virgola cinque, fuori dai primi dieci.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.0,
+     37.5,
+     6.8,
+     0.1
+    ],
+    [
+     0.1,
+     14.4,
+     36.5,
+     7.7,
+     2.4
+    ],
+    [
+     2.5,
+     14.4,
+     36.5,
+     8.05,
+     6.911188811188811
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    },
+    {
+     "geom": "malta",
+     "color": "red",
+     "at": 0.2,
+     "alpha": 0.7
+    }
+   ],
+   "labels": [
+    {
+     "at": 3.86,
+     "text": "2017: 31,0",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 72
+    },
+    {
+     "at": 5.49,
+     "text": "2025: 27,5",
+     "tag": true,
+     "bg": "red",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 72
+    }
+   ]
+  },
+  {
+   "text": "E la Lituania è scesa da 26,1 anni nel 2014 a 22,7 oggi: il calo più forte d'Europa.",
+   "tts": "E la Lituania è scesa da ventisei virgola uno anni nel duemilaquattordici a ventidue virgola sette oggi: il calo più forte d'Europa.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14.4,
+     40,
+     4.4,
+     0.1
+    ],
+    [
+     0.1,
+     23.9,
+     55.3,
+     6.2,
+     2.4
+    ],
+    [
+     2.5,
+     23.9,
+     55.3,
+     6.55,
+     7.330769230769231
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "lithuania",
+     "color": "green",
+     "at": 0.35,
+     "alpha": 0.55
+    }
+   ],
+   "labels": [
+    {
+     "at": 1.75,
+     "text": "2014: 26,1",
+     "tag": true,
+     "bg": "orange",
+     "xy": [
+      1500,
+      220
+     ],
+     "size": 72
+    },
+    {
+     "at": 5.31,
+     "text": "2025: 22,7",
+     "tag": true,
+     "bg": "green",
+     "xy": [
+      1500,
+      330
+     ],
+     "size": 72
+    }
+   ],
+   "icons": [
+    {
+     "at": 7.55,
+     "emoji": "📉",
+     "lonlat": [
+      24.5,
+      55.0
+     ],
+     "size": 90
+    }
+   ]
+  },
+  {
+   "text": "Insomma, da Nord a Sud, l'Europa si divide quasi in due: chi esce di casa poco dopo i vent'anni, e chi intorno ai trenta.",
+   "tts": "Insomma, da Nord a Sud, l'Europa si divide quasi in due: chi esce di casa poco dopo i vent'anni, e chi intorno ai trenta.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     11,
+     50,
+     4.4,
+     0.1
+    ],
+    [
+     0.1,
+     14,
+     50,
+     4.0,
+     2.4
+    ],
+    [
+     2.5,
+     14,
+     50,
+     4.35,
+     8.16993006993007
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.6
+    },
+    {
+     "geom": "croatia",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "greece",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "slovakia",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "macedonia",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "spain",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "serbia",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "bosnia",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "portugal",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "slovenia",
+     "color": "red",
+     "at": 0.3,
+     "alpha": 0.45
+    },
+    {
+     "geom": "finland",
+     "color": "green",
+     "at": 1.2,
+     "alpha": 0.45
+    },
+    {
+     "geom": "denmark",
+     "color": "green",
+     "at": 1.2,
+     "alpha": 0.45
+    },
+    {
+     "geom": "sweden",
+     "color": "green",
+     "at": 1.2,
+     "alpha": 0.45
+    }
+   ]
+  },
+  {
+   "text": "E tu, a che età sei uscito di casa? E i tuoi figli o i tuoi nipoti? Raccontacelo nei commenti.",
+   "tts": "E tu, a che età sei uscito di casa? E i tuoi figli o i tuoi nipoti? Raccontacelo nei commenti.",
+   "style": "photo",
+   "photos": [
+    {
+     "photo": "foto/bologna/05.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: Vanni Lazzari / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Bologna"
+    },
+    {
+     "photo": "foto/lisbona/05.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Jakub Hałun / Wikimedia Commons, CC BY 4.0",
+     "tag": "Lisbona"
+    },
+    {
+     "photo": "foto/milano/02.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "in",
+     "credit": "Foto: C messier / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Milano"
+    },
+    {
+     "photo": "foto/copenaghen/05.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "motion": "out",
+     "credit": "Foto: Jakub Hałun / Wikimedia Commons, CC BY-SA 4.0",
+     "tag": "Copenaghen"
+    }
+   ]
+  },
+  {
+   "text": "Se ti piace scoprire l'Italia e il mondo mappa per mappa, iscriviti al canale. Ci vediamo alla prossima classifica.",
+   "tts": "Se ti piace scoprire l'Italia e il mondo mappa per mappa, iscriviti al canale. Ci vediamo alla prossima classifica.",
+   "style": "satellite",
+   "camera": [
+    [
+     0,
+     14,
+     50,
+     4.35
+    ],
+    [
+     0.1,
+     12.4,
+     42.2,
+     5.6,
+     1.8
+    ],
+    [
+     1.9000000000000001,
+     12.4,
+     42.2,
+     5.949999999999999,
+     6.672027972027971
+    ]
+   ],
+   "fills": [
+    {
+     "geom": "italy",
+     "color": "blue",
+     "at": 0,
+     "alpha": 0.5
+    }
+   ],
+   "labels": [
+    {
+     "at": 0.3,
+     "text": "IL BEL PAESE",
+     "xy": [
+      960,
+      170
+     ],
+     "size": 92
+    },
+    {
+     "at": 0.8,
+     "text": "L'Italia e il mondo, mappa per mappa",
+     "xy": [
+      960,
+      270
+     ],
+     "size": 46,
+     "serif": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+zagabria|Zagreb Ban Jelacic Square
+zagabria2|Zagreb Upper Town
+atene|Acropolis of Athens
+bratislava|Bratislava Castle
+skopje|Skopje Stone Bridge
+madrid|Gran Via Madrid
+roma|Rome Trastevere
+belgrado|Belgrade Fortress
+sarajevo|Sarajevo Bascarsija
+lisbona|Lisbon Alfama
+lubiana|Ljubljana Triple Bridge
+helsinki|Helsinki Senate Square
+copenaghen|Nyhavn Copenhagen
+napoli|Napoli lungomare
+milano|Milan Cathedral
+bologna|Bologna Piazza Maggiore
+spalato|Split Croatia Riva
