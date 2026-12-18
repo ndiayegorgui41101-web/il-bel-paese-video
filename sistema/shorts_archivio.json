@@ -60,6 +60,29 @@
     "facebook"
    ],
    "stato": "programmato"
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "17:00",
+   "argomento": "Classifica: i 3 Paesi con più siti Unesco (Francia 56, Cina 61, Italia 62) + teatri storici dell'Italia centrale (2026)",
+   "formato": "classifica (prova)",
+   "titolo": "L'Italia batte la Cina per un solo sito Unesco",
+   "fonti": [
+    "it.wikipedia Patrimonio dell'umanità",
+    "en.wikipedia List of World Heritage Sites in Italy/China/France"
+   ],
+   "file": "https://raw.githubusercontent.com/ndiayegorgui41101-web/il-bel-paese-media/main/shorts/2026-12-19_1700_unesco-classifica.mp4",
+   "voce": "Tiziana (Lumenon): Vsub senza crediti",
+   "metricool": {
+    "id": 475249980,
+    "uuid": "-2540711936454213463"
+   },
+   "reti": [
+    "youtube",
+    "tiktok",
+    "facebook"
+   ],
+   "stato": "programmato"
   }
  ],
  "argomenti_gia_fatti_prima": [
