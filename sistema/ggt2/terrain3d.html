@@ -1,0 +1,29 @@
+<!doctype html><html><head><link rel="stylesheet" href="/lib/maplibre-gl.css">
+<style>html,body,#map{margin:0;width:100%;height:100%;background:#000}</style></head>
+<body><div id="map"></div>
+<script type="module">
+import * as maplibregl from '/lib/maplibre-gl.mjs';
+window.start = (opts) => new Promise((res) => {
+  const sources = {
+    dem: { type: 'raster-dem', tiles: ['https://t.local/dem/{z}/{x}/{y}.png'], tileSize: 256, encoding: 'terrarium', maxzoom: 12 },
+    sat: { type: 'raster', tiles: ['https://t.local/sat/{z}/{x}/{y}.jpg'], tileSize: 256, maxzoom: 14 },
+    dem2: { type: 'raster-dem', tiles: ['https://t.local/dem2/{z}/{x}/{y}.png'], tileSize: 256, encoding: 'terrarium', maxzoom: 12 },
+    rel: { type: 'raster', tiles: ['https://t.local/rel/{z}/{x}/{y}.png'], tileSize: 256, maxzoom: 10 },
+  };
+  const layers = [{ id: 'bg', type: 'background', paint: { 'background-color': '#0b2233' } }];
+  if (opts.mode === 'sat') layers.push({ id: 'sat', type: 'raster', source: 'sat', paint: { 'raster-saturation': -0.25, 'raster-contrast': 0.1, 'raster-brightness-max': 0.9 } });
+  else layers.push({ id: 'rel', type: 'raster', source: 'rel' });
+  layers.push({ id: 'hs', type: 'hillshade', source: 'dem2', paint: { 'hillshade-exaggeration': opts.mode === 'sat' ? 0.25 : 0.6, 'hillshade-shadow-color': '#000', 'hillshade-highlight-color': '#fff' } });
+  const map = new maplibregl.Map({
+    container: 'map', interactive: false, fadeDuration: 0, attributionControl: false, canvasContextAttributes: { preserveDrawingBuffer: true }, pixelRatio: 1,
+    style: { version: 8, sources, layers, terrain: { source: 'dem', exaggeration: opts.exag }, sky: { 'sky-color': '#7fb3d9', 'horizon-color': '#cfe3f0', 'fog-color': '#cfe3f0', 'sky-horizon-blend': 0.6, 'horizon-fog-blend': 0.6, 'fog-ground-blend': 0.85 } },
+    center: opts.cam.center, zoom: opts.cam.zoom, pitch: opts.cam.pitch, bearing: opts.cam.bearing, maxPitch: 85,
+  });
+  window.map = map;
+  map.on('load', () => res(true));
+});
+window.go = (cam) => new Promise((res) => {
+  map.jumpTo(cam); let done = false; const fin = () => { if (!done) { done = true; res(true); } };
+  map.once('idle', fin); setTimeout(() => { const chk = () => { if (map.areTilesLoaded() || Date.now() - t0 > 20000) { map.triggerRepaint(); requestAnimationFrame(() => requestAnimationFrame(fin)); } else setTimeout(chk, 100); }; const t0 = Date.now(); chk(); }, 50);
+  map.triggerRepaint(); });
+</script></body></html>

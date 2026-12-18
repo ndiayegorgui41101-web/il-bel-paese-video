@@ -1,5 +1,7 @@
 # Il Bel Paese — Shorts: ricetta base (motore attuale su GitHub)
 
+> **Dal 18/12/2026 il MONTAGGIO degli Shorts si fa con sistema/ggt2 (vedi sistema/ggt2/STILE.md), scelto da Khadim.** Di questo file valgono ancora argomenti, voce, pubblicazione e orari; la "Ricetta minima" con geo_video.py è sostituita.
+
 Nota: il sistema automatico degli Shorts (attività programmata "Shorts mappe") usa sistema/stile_shorts.md, che arriva con l'aggiornamento "qualità GeoGlobeTales" (look ggt, lente, personaggi 3D). Questo file vale solo per il comando /short con il motore attuale.
 
 Formato e regole degli Shorts (9:16, 40–60 secondi) che il sistema fa e pubblica da solo 5 volte al giorno.

@@ -1,0 +1,53 @@
+{
+  "titolo": "Il vulcano nascosto sotto il Tirreno (Marsili)",
+  "lingua": "it",
+  "captions": true,
+  "subs_fix": {"martirreno": "mar Tirreno", "e olie,": "Eolie,", "d 'Europa": "d'Europa", "2 .000": "2.000", "3 .000": "3.000", "anni 20": "anni '20", "del 900": "del Novecento", "900 e porta": "Novecento e porta"},
+  "parts": [
+    {"id": "A", "type": "globe", "dur": 4.6, "fill": 0.62, "fill_at": 2.4,
+     "highlights": [{"country": "Italy", "label": "Italia", "labelAnim": "pop"}],
+     "elements": [
+       {"k": "title", "text": "VULCANO", "y": 380, "t": 0.15, "t1": 2.3},
+       {"k": "title", "text": "NASCOSTO", "y": 510, "t": 0.35, "t1": 2.3, "sfx": "box"},
+       {"k": "pin", "icon": "volcano", "at": [14.40, 39.27], "t": 3.9, "r": 26}
+     ]},
+    {"id": "B", "type": "map", "dur": 14.56,
+     "highlights": ["Italy"],
+     "cam": [[0, "prev"], [1.0, "prev"], [2.0, [11.9, 37.1, 17.7, 41.0]], [8.4, [12.2, 37.4, 17.4, 40.8]],
+             [9.6, [13.25, 38.3, 15.55, 40.25]], [14.56, [13.4, 38.45, 15.4, 40.1]]],
+     "elements": [
+       {"k": "pin", "icon": "volcano", "at": [14.40, 39.27], "t": 4.6, "t1": 18.2, "r": 28, "pulse": true, "sfx": false},
+       {"k": "lens", "at": [14.40, 39.27], "label": "Marsili", "side": -1, "t": 6.55, "t1": 13.4},
+       {"k": "flag", "code": "IT", "at": [16.05, 39.15], "dx": -60, "dy": -430, "w": 110, "t": 5.8},
+       {"k": "line", "from": [14.40, 39.27], "to": [14.95, 38.52], "t": 7.9, "t1": 13.4, "label": "75 km", "label_t": 8.0, "ldx": -140, "ldy": 10},
+       {"k": "name", "text": "Eolie", "at": [14.95, 38.52], "dx": 70, "dy": 55, "t": 10.2, "t1": 13.4},
+       {"k": "line", "from": [14.40, 39.27], "to": [16.05, 39.15], "t": 11.3, "t1": 13.4, "label": "150 km", "label_t": 11.35, "ldx": 10, "ldy": 70},
+       {"k": "name", "text": "Calabria", "at": [16.05, 39.15], "dx": -90, "dy": 110, "t": 12.5, "t1": 13.4},
+       {"k": "ellipse", "at": [14.40, 39.27], "len_km": 70, "wid_km": 30, "rot": 18, "t": 13.5, "t1": 19.1},
+       {"k": "box", "text": "70 km", "xy": [540, 380], "size": 62, "t": 13.96, "t1": 19.1},
+       {"k": "box", "text": "30 km", "xy": [540, 490], "size": 62, "t": 15.7, "t1": 19.1},
+       {"k": "title", "text": "2.000 km²", "y": 1150, "size": 110, "t": 17.04, "t1": 19.1, "impact": true}
+     ]},
+    {"id": "C", "type": "terrain3d", "dur": 7.1, "mode": "rel", "exag": 4, "fps": 15,
+     "keys": [{"t": 0, "center": [14.40, 39.05], "zoom": 7.4, "pitch": 20, "bearing": -25},
+              {"t": 7.1, "center": [14.40, 39.15], "zoom": 8.6, "pitch": 62, "bearing": 15}],
+     "elements": [
+       {"k": "title", "text": "Marsili", "y": 330, "t": 19.26},
+       {"k": "box", "text": "3.000 m", "xy": [864, 806], "size": 54, "t": 19.91},
+       {"k": "box", "text": "-450 m", "xy": [540, 520], "color": "red", "size": 54, "t": 23.4, "impact": true}
+     ]},
+    {"id": "D", "type": "cartoon", "dur": 3.9, "image": "marsili_nave.png", "zoom_to": [0.45, 0.42],
+     "elements": [
+       {"k": "say", "text": "Quanto è profondo qui?", "xy": [420, 450], "t": 26.6},
+       {"k": "say", "text": "C'è una MONTAGNA!", "hl": "MONTAGNA", "xy": [600, 310], "t": 28.45}
+     ]},
+    {"id": "E", "type": "paper", "dur": 2.74,
+     "highlights": [{"country": "Italy", "color": "orange"}],
+     "cam": [[0, [9.6, 36.1, 19.0, 43.6]], [2.74, [10.5, 36.6, 18.4, 42.6]]],
+     "elements": [
+       {"k": "ink", "text": "Anni '20", "xy": [540, 420], "size": 150, "weight": 400, "t": 30.26},
+       {"k": "glow", "at": [14.40, 39.27], "t": 30.3},
+       {"k": "ink", "text": "Luigi Ferdinando\nMarsili", "at": [14.40, 39.27], "dx": -40, "dy": -150, "size": 64, "t": 30.94}
+     ]}
+  ]
+}

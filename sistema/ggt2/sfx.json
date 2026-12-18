@@ -1,0 +1,23 @@
+{
+  "_nota": "Effetti della libreria gratuita di vidIQ (vidiq_sound_effect_search). Per ogni tipo di elemento: file e guadagno in dB prima della normalizzazione a -24 LUFS (voce a -14).",
+  "globe":    [["whoosh-cave-rush-transition-0144", -4]],
+  "map":      [["whoosh-breath-to-felt-whoosh-1022", -6]],
+  "zoom":     [["whoosh-descending-whistle-whoosh-1028", -8]],
+  "terrain3d":[["whoosh-cave-rush-transition-0144", -6], ["boom-earthquake-sustained-tremor-3881", -7, 0.2, 2.6]],
+  "cartoon":  [["whoosh-breath-to-felt-whoosh-1022", -6]],
+  "paper":    [["foley-page-turn-compact-01", -4]],
+  "title":    [["boom-hollow-cinematic-tom-hit-1178", -6]],
+  "box":      [["pop-comment-bubble-burst-0090", -6]],
+  "impact":   [["boom-deep-boom-with-granular-tail-1171", -5], ["click-checkbox-tick-0063", -8]],
+  "name":     [["click-title-shine-with-glass-tick-1050", -8]],
+  "pin":      [["pop-map-pin-bounce-0088", -6]],
+  "lens":     [["ding-quest-marker-ping-0976", -8], ["pop-subtitle-bubble-inflate-0082", -7, 0.05]],
+  "flag":     [["pop-message-send-bubble-0059", -7]],
+  "line":     [["whoosh-fast-swipe-with-tick-0106", -9]],
+  "ellipse":  [["whoosh-air-swish-compact-01", -8]],
+  "sonar":    [["ding-download-complete-ping-0073", -10]],
+  "ink":      [["click-title-shine-with-glass-tick-1050", -7]],
+  "glow":     [["pop-map-pin-bounce-0088", -8]],
+  "say":      [["pop-subtitle-bubble-inflate-0082", -6]],
+  "say_hl":   [["boom-hollow-cinematic-tom-hit-1178", -7], ["pop-comment-bubble-burst-0090", -5, 0.05]]
+}
