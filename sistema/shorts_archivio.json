@@ -16,6 +16,50 @@
    "tiktok": "https://www.tiktok.com/@il_bel_paese/video/7716624927410916647",
    "youtube": "Metricool, in pubblicazione",
    "stato": "pubblicato"
+  },
+  {
+   "data": "2026-12-18",
+   "ora": "19:00",
+   "argomento": "Lago di Lei: lago italiano, diga svizzera (scambio 1955), unico fiume italiano verso il Mare del Nord",
+   "titolo": "Il lago è italiano, ma la sua diga è in Svizzera",
+   "fonti": [
+    "it.wikipedia Val di Lei, Reno di Lei, Diga della Valle di Lei",
+    "Convenzione italo-svizzera 25/11/1955 (fedlex)"
+   ],
+   "file": "https://raw.githubusercontent.com/ndiayegorgui41101-web/il-bel-paese-media/main/shorts/2026-12-18_1900_lago-di-lei.mp4",
+   "voce": "Tiziana (Lumenon): Alex non disponibile su Lumenon, Vsub senza crediti",
+   "metricool": {
+    "id": 474768178,
+    "uuid": "-4822916904480977840"
+   },
+   "reti": [
+    "youtube",
+    "tiktok",
+    "facebook"
+   ],
+   "stato": "programmato"
+  },
+  {
+   "data": "2026-12-18",
+   "ora": "21:00",
+   "argomento": "Cascata delle Marmore: artificiale (271 a.C.), aperta a orario per l'energia idroelettrica",
+   "titolo": "La cascata artificiale più alta d'Europa si accende a orario",
+   "fonti": [
+    "it.wikipedia Cascata delle Marmore",
+    "cascatadellemarmore.info"
+   ],
+   "file": "https://raw.githubusercontent.com/ndiayegorgui41101-web/il-bel-paese-media/main/shorts/2026-12-18_2100_marmore.mp4",
+   "voce": "Tiziana (Lumenon)",
+   "metricool": {
+    "id": 474768213,
+    "uuid": "577137756463711814"
+   },
+   "reti": [
+    "youtube",
+    "tiktok",
+    "facebook"
+   ],
+   "stato": "programmato"
   }
  ],
  "argomenti_gia_fatti_prima": [
