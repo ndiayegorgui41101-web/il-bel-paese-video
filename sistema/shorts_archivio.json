@@ -119,7 +119,17 @@
    ],
    "voce": "Tiziana (Lumenon)",
    "motore": "geo_video",
-   "stato": "in preparazione"
+   "stato": "programmato",
+   "file": "https://raw.githubusercontent.com/ndiayegorgui41101-web/il-bel-paese-media/main/shorts/2026-12-19_2100_lago-baratz.mp4",
+   "metricool": {
+    "id": 476040192,
+    "uuid": "7693427357787835988"
+   },
+   "reti": [
+    "youtube",
+    "tiktok",
+    "facebook"
+   ]
   }
  ],
  "argomenti_gia_fatti_prima": [
