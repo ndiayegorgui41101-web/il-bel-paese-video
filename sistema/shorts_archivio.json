@@ -83,6 +83,43 @@
     "facebook"
    ],
    "stato": "programmato"
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "19:00",
+   "argomento": "Classifica: i 5 laghi più grandi d'Italia (Bolsena, Trasimeno 7 m, Como, Maggiore, Garda)",
+   "formato": "classifica",
+   "titolo": "Il 4° lago d'Italia è profondo appena 7 metri",
+   "fonti": [
+    "it.wikipedia Laghi d'Italia e voci dei 5 laghi"
+   ],
+   "file": "https://raw.githubusercontent.com/ndiayegorgui41101-web/il-bel-paese-media/main/shorts/2026-12-19_1900_laghi-classifica.mp4",
+   "voce": "Tiziana (Lumenon)",
+   "motore": "geo_video (ggt2 non gira: host bloccati)",
+   "metricool": {
+    "id": 476033324,
+    "uuid": "4414473516868125112"
+   },
+   "reti": [
+    "youtube",
+    "tiktok",
+    "facebook"
+   ],
+   "stato": "programmato"
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "21:00",
+   "argomento": "Lago di Baratz: l'unico lago naturale della Sardegna (duna, niente emissari, bombe tedesche)",
+   "formato": "curiosità",
+   "titolo": "In Sardegna c'è un solo lago naturale",
+   "fonti": [
+    "it.wikipedia Lago di Baratz, Lago Omodeo",
+    "en.wikipedia Lake Baratz"
+   ],
+   "voce": "Tiziana (Lumenon)",
+   "motore": "geo_video",
+   "stato": "in preparazione"
   }
  ],
  "argomenti_gia_fatti_prima": [
