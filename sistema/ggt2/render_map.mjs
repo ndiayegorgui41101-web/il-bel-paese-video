@@ -35,8 +35,8 @@ async function flags(els) {
   const out = {};
   for (const e of els.filter((e) => e.k === 'flag')) {
     const code = e.code.toLowerCase(); if (out[e.code]) continue;
-    const r = await fetch(`https://flagcdn.com/w320/${code}.png`);
-    if (r.ok) out[e.code] = 'data:image/png;base64,' + Buffer.from(await r.arrayBuffer()).toString('base64');
+    try { out[e.code] = 'data:image/png;base64,' + (await readFile(path.join(HERE, 'flags', `${code}.png`))).toString('base64'); continue; } catch {}
+    try { const r = await fetch(`https://flagcdn.com/w320/${code}.png`); if (r.ok) out[e.code] = 'data:image/png;base64,' + Buffer.from(await r.arrayBuffer()).toString('base64'); } catch {}
   }
   return out;
 }

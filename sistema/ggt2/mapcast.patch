@@ -99,3 +99,18 @@ index 05c06b6..fd4db54 100644
      W = canvas.width = S.width;
      H = canvas.height = S.height;
      camera = buildCamera();
+diff --git a/src/render.js b/src/render.js
+index c7af2e2..83a04c9 100644
+--- a/src/render.js
++++ b/src/render.js
+@@ -67,6 +67,10 @@ export async function prepare(sceneInput) {
+ // Launch headless Chromium, downloading it on first use so `npx mapcast` works with no setup step.
+ async function launchBrowser() {
+   const opts = { args: ['--disable-web-security'] };
++  // [Il Bel Paese] Chrome di sistema se c'è (o CHROME=percorso): niente download dove la rete è chiusa
++  const { existsSync } = await import('node:fs');
++  const sys = [process.env.CHROME, '/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser'].find((p) => p && existsSync(p));
++  if (sys) { try { return await chromium.launch({ ...opts, executablePath: sys }); } catch {} }
+   try {
+     return await chromium.launch(opts);
+   } catch (e) {

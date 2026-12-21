@@ -8,8 +8,11 @@ dello stile di `geo_video.py` per gli Shorts. I video lunghi restano come sono.
 1. `bash sistema/ggt2/setup.sh` (una volta per container; scarica mapcast, la patch, MapLibre, Chromium, effetti sonori).
 2. Copione e voce come sempre (voce: quella decisa nel prompt dell'attività; oggi Vsub "Alex - Clear, Friendly").
    Unisci le voci delle scene in un solo `voce.wav` (ffmpeg concat) — il motore lavora su un'unica traccia.
-3. Tempi delle parole: `python3 sistema/ggt2/parole.py voce.wav lavoro` scrive `lavoro/words.json` e stampa
-   ogni parola con il suo secondo (serve per scrivere lo storyboard; `finish.py` lo riusa).
+3. Tempi delle parole: `python3 sistema/ggt2/parole.py voce.wav lavoro --scene audio testi.txt` scrive `lavoro/words.json`
+   e stampa ogni parola con il suo secondo (serve per scrivere lo storyboard; `finish.py` lo riusa per i sottotitoli).
+   `testi.txt` = il campo "text" di ogni scena, una riga per scena, nello stesso ordine dei file `audio/s001.mp3...`.
+   Prova prima Whisper; se il modello non si scarica (rete chiusa) calcola i tempi dai file delle scene: le parole
+   sono quelle del copione, quindi anche i sottotitoli escono scritti giusti.
 4. Scrivi `storyboard.json` (formato sotto), con ogni elemento che entra SULLA PAROLA che lo nomina.
 5. Anteprima: `node sistema/ggt2/render_map.mjs storyboard.json lavoro --still 1,5,9,...` → guarda i fotogrammi con Read.
    Per il 3D: `node sistema/ggt2/terrain3d.mjs storyboard.json lavoro <id> --still 0,4`.
@@ -60,6 +63,18 @@ Elementi (campi comuni: `t`, `t1` facoltativo, posizione `at: [lon, lat]` con `d
 `pin {icon, r, pulse}` · `lens {label, side 1|-1, r}` · `flag {code ISO2, w, rot}` · `line {from, to, label, label_t, ldx, ldy, dur}` ·
 `ellipse {len_km, wid_km, rot}` · `sonar {r}` · `dim {a}` · `ink {text, size, weight}` (carta) · `glow` · `say {text, hl}` (cartoon).
 Coordinate SEMPRE da Wikipedia/GeoNames, mai a memoria; controlla nell'anteprima che i punti cadano giusti.
+
+## Dove funziona senza rete (ambiente automatico)
+`setup.sh` prende dall'archivio GitHub il-bel-paese-media le mappe già scaricate (`cache/`): satellite mondo fino a
+zoom 5 (il globo), Europa e Mediterraneo (lon -15…45, lat 25…62) fino a zoom 8, Italia e dintorni (lon 5…21, lat 35…48)
+fino a zoom 10; rilievo e fondali per il 3D `rel` in Europa-Mediterraneo (zoom ≤7) e Italia (zoom ≤9); bandiere in `flags/`.
+- Se il luogo è in Italia o vicino: zoom liberi fino al livello provincia (box di almeno ~0,6° di lato).
+- Fuori da queste zone, o per zoom da città, servono i siti delle mappe: se sono bloccati, tieni la camera larga
+  (box di almeno ~6° di lato) dentro l'area Europa-Mediterraneo, oppure scegli un altro argomento.
+- 3D `sat` (volo inclinato sulle foto satellitari) solo se la rete è aperta; il 3D `rel` (fondali, rilievo) funziona sempre
+  in Italia e nei mari intorno. L'illustrazione Canva serve la rete verso Canva: se non si scarica, niente cartoon.
+- Per aggiungere zone: `node sistema/ggt2/prefetch.mjs` (dove la rete è aperta) e copia `~/.cache/mapcast` e `cache3d`
+  in il-bel-paese-media/cache/.
 
 ## Fonti e crediti (nella descrizione, mai sul video)
 Mappe: NASA Blue Marble, Sentinel-2 cloudless 2016 (EOX, CC BY 4.0), Natural Earth; rilievo e fondali: AWS Terrain Tiles

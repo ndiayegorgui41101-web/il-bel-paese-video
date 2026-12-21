@@ -5,10 +5,10 @@
 import * as maplibregl from '/lib/maplibre-gl.mjs';
 window.start = (opts) => new Promise((res) => {
   const sources = {
-    dem: { type: 'raster-dem', tiles: ['https://t.local/dem/{z}/{x}/{y}.png'], tileSize: 256, encoding: 'terrarium', maxzoom: 12 },
+    dem: { type: 'raster-dem', tiles: ['https://t.local/dem/{z}/{x}/{y}.png'], tileSize: 256, encoding: 'terrarium', maxzoom: 9 },
     sat: { type: 'raster', tiles: ['https://t.local/sat/{z}/{x}/{y}.jpg'], tileSize: 256, maxzoom: 14 },
-    dem2: { type: 'raster-dem', tiles: ['https://t.local/dem2/{z}/{x}/{y}.png'], tileSize: 256, encoding: 'terrarium', maxzoom: 12 },
-    rel: { type: 'raster', tiles: ['https://t.local/rel/{z}/{x}/{y}.png'], tileSize: 256, maxzoom: 10 },
+    dem2: { type: 'raster-dem', tiles: ['https://t.local/dem2/{z}/{x}/{y}.png'], tileSize: 256, encoding: 'terrarium', maxzoom: 9 },
+    rel: { type: 'raster', tiles: ['https://t.local/rel/{z}/{x}/{y}.png'], tileSize: 256, maxzoom: 9 },
   };
   const layers = [{ id: 'bg', type: 'background', paint: { 'background-color': '#0b2233' } }];
   if (opts.mode === 'sat') layers.push({ id: 'sat', type: 'raster', source: 'sat', paint: { 'raster-saturation': -0.25, 'raster-contrast': 0.1, 'raster-brightness-max': 0.9 } });

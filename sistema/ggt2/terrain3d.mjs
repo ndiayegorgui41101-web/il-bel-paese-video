@@ -31,7 +31,10 @@ async function relief(z, x, y) {
   for (let i = 0; i < p.data.length; i += 4) { const h = p.data[i] * 256 + p.data[i + 1] + p.data[i + 2] / 256 - 32768; const c = col(h); p.data[i] = c[0]; p.data[i + 1] = c[1]; p.data[i + 2] = c[2]; p.data[i + 3] = 255; }
   return PNG.sync.write(p);
 }
-const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+import { existsSync } from 'node:fs';
+const GLARGS = { args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] };
+const SYS = [process.env.CHROME, '/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser'].find((p) => p && existsSync(p));
+let browser; try { browser = await chromium.launch(SYS ? { ...GLARGS, executablePath: SYS } : GLARGS); } catch { browser = await chromium.launch(GLARGS); }
 const page = await browser.newPage({ viewport: { width: W, height: H } });
 page.setDefaultTimeout(300000);
 await page.route('**/*', async (route) => {
