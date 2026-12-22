@@ -128,6 +128,19 @@ window.G = (() => {
           if (e.label && g >= (e.label_t ?? e.t + 0.1)) box(ctx, e.label, (A[0] + B[0]) / 2 + (e.ldx || 0), (A[1] + B[1]) / 2 + (e.ldy || 0), Math.min(p, clamp01((g - (e.label_t ?? e.t + 0.1)) / 0.28)), { size: e.size || 48 });
           break;
         }
+        case 'path': { // fiume o percorso vero: pts [[lon,lat],...] disegnato man mano in dur secondi
+          if (!flat || !e.pts) break;
+          const q = eo(clamp01((g - e.t) / (e.dur || 2.5))); const P2 = e.pts.map(v => at(v));
+          let L = 0; const seg = []; for (let i = 1; i < P2.length; i++) { const d = Math.hypot(P2[i][0] - P2[i - 1][0], P2[i][1] - P2[i - 1][1]); seg.push(d); L += d; }
+          let rest = L * q; ctx.save(); ctx.globalAlpha = p; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+          for (const [w, col, bl] of [[(e.width || 9) + 6, 'rgba(0,20,40,0.55)', 10], [e.width || 9, e.color || '#4fd2ff', 0]]) {
+            ctx.strokeStyle = col; ctx.lineWidth = w; ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = bl;
+            ctx.beginPath(); ctx.moveTo(P2[0][0], P2[0][1]); let r = rest;
+            for (let i = 1; i < P2.length && r > 0; i++) { const f = Math.min(1, r / (seg[i - 1] || 1)); ctx.lineTo(P2[i - 1][0] + (P2[i][0] - P2[i - 1][0]) * f, P2[i - 1][1] + (P2[i][1] - P2[i - 1][1]) * f); r -= seg[i - 1]; }
+            ctx.stroke();
+          }
+          ctx.restore(); break;
+        }
         case 'ellipse': if (P && flat) ellipseKm(ctx, P, kmPx((e.at || [0, 0])[1]), e, eo(clamp01((g - e.t) / (e.dur || 1.4))), p); break;
         case 'ink': { // testo su mappa antica
           ctx.save(); ctx.globalAlpha = p; ctx.font = `${e.weight || 700} ${e.size || 64}px "Times New Roman", serif`; ctx.textAlign = 'center'; ctx.fillStyle = e.color || '#2b2218';

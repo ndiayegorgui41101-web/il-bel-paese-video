@@ -6,7 +6,7 @@ dello stile di `geo_video.py` per gli Shorts. I video lunghi restano come sono.
 
 ## Come si fa uno Short (in ordine)
 1. `bash sistema/ggt2/setup.sh` (una volta per container; scarica mapcast, la patch, MapLibre, Chromium, effetti sonori).
-2. Copione e voce come sempre (voce: quella decisa nel prompt dell'attività; oggi Vsub "Alex - Clear, Friendly").
+2. Copione e voce come sempre (voce: dal 22/12/2026 Tiziana di Lumenon, `python3 sistema/voce.py`, Khadim: "Usa lumenon voce di Tiziana").
    Unisci le voci delle scene in un solo `voce.wav` (ffmpeg concat) — il motore lavora su un'unica traccia.
 3. Tempi delle parole: `python3 sistema/ggt2/parole.py voce.wav lavoro --scene audio testi.txt` scrive `lavoro/words.json`
    e stampa ogni parola con il suo secondo (serve per scrivere lo storyboard; `finish.py` lo riusa per i sottotitoli).
@@ -61,8 +61,9 @@ I tempi `t`/`t1` degli elementi sono secondi del VIDEO INTERO (gli stessi di `wo
 Elementi (campi comuni: `t`, `t1` facoltativo, posizione `at: [lon, lat]` con `dx`/`dy` in px oppure `xy: [x, y]`):
 `title {text, y, size}` · `box {text, color dark|red|blue|green|orange, size}` · `name {text, size, italic}` ·
 `pin {icon, r, pulse}` · `lens {label, side 1|-1, r}` · `flag {code ISO2, w, rot}` · `line {from, to, label, label_t, ldx, ldy, dur}` ·
-`ellipse {len_km, wid_km, rot}` · `sonar {r}` · `dim {a}` · `ink {text, size, weight}` (carta) · `glow` · `say {text, hl}` (cartoon).
-Coordinate SEMPRE da Wikipedia/GeoNames, mai a memoria; controlla nell'anteprima che i punti cadano giusti.
+`ellipse {len_km, wid_km, rot}` · `path {pts: [[lon,lat],...], dur, color, width}` (fiume o percorso vero, disegnato man mano; per l'effetto sonoro metti `"sfx": "line"`) · `sonar {r}` · `dim {a}` · `ink {text, size, weight}` (carta) · `glow` · `say {text, hl}` (cartoon).
+Coordinate SEMPRE da Wikipedia/GeoNames, mai a memoria (per i fiumi: Natural Earth `ne_10m_rivers_lake_centerlines.geojson` da raw.githubusercontent.com/nvkelso/natural-earth-vector; attenzione, lì il tratto finale della Drava si chiama "Mur");
+per i laghi piccoli usa `highlights: [{"country": "Italy", "opacity": 0.1}]`, altrimenti l'arancione copre l'acqua; controlla nell'anteprima che i punti cadano giusti.
 
 ## Dove funziona senza rete (ambiente automatico)
 `setup.sh` prende dall'archivio GitHub il-bel-paese-media le mappe già scaricate (`cache/`): satellite mondo fino a
