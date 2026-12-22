@@ -169,6 +169,43 @@
    "motore": "ggt2",
    "voce": "Tiziana (Lumenon)",
    "stato": "programmato"
+  },
+  {
+   "data": "2026-12-23",
+   "ora": "08:00",
+   "argomento": "Val di Chiana: il Clanis scorreva verso il Tevere, l'acqua girata verso l'Arno (Senato romano 15 d.C., diga XI secolo, canale 1338, argine di Chiusi 1780)",
+   "titolo": "Questo fiume andava verso Roma, l'hanno girato verso Firenze 💧🔄",
+   "fonti": "it.wikipedia Val di Chiana, Clanis, Canale maestro della Chiana; Tacito Annales I,79; IGM Atlante dei tipi geografici",
+   "file": "shorts/2026-12-23_0800_val-di-chiana-clanis.mp4",
+   "metricool": 480741555,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
+  },
+  {
+   "data": "2026-12-23",
+   "ora": "14:00",
+   "argomento": "Classifica: le 5 isole più grandi d'Italia (Pantelleria 83, Sant'Antioco 108,9, Elba 223, Sardegna 23.813, Sicilia ~25.400 km²)",
+   "titolo": "La 3ª isola d'Italia è 100 volte più piccola della 2ª 🏝️🇮🇹",
+   "fonti": "it.wikipedia Isole italiane per superficie e voci delle isole",
+   "file": "shorts/2026-12-23_1400_isole-classifica.mp4",
+   "metricool": 480717734,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato",
+   "formato": "classifica"
+  },
+  {
+   "data": "2026-12-23",
+   "ora": "20:00",
+   "argomento": "Jolanda di Savoia (Contane): il punto più basso d'Italia, -3,44 m; bonifica 1882, Le Venezie 1903, idrovore, riso",
+   "titolo": "Il punto più basso d'Italia è sotto il livello del mare 🌊📍🇮🇹",
+   "fonti": "it.wikipedia Jolanda di Savoia, Contane (IGM); Arpae Ecoscienza 6/2019; Regione Emilia-Romagna",
+   "file": "shorts/2026-12-23_2000_jolanda-di-savoia.mp4",
+   "metricool": 480732662,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
   }
  ],
  "argomenti_gia_fatti_prima": [
