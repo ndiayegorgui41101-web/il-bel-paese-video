@@ -139,6 +139,10 @@ window.G = (() => {
             for (let i = 1; i < P2.length && r > 0; i++) { const f = Math.min(1, r / (seg[i - 1] || 1)); ctx.lineTo(P2[i - 1][0] + (P2[i][0] - P2[i - 1][0]) * f, P2[i - 1][1] + (P2[i][1] - P2[i - 1][1]) * f); r -= seg[i - 1]; }
             ctx.stroke();
           }
+          if (e.fill) { // contorno chiuso (regione, isola): si riempie quando la linea è completa
+            ctx.globalAlpha = p * (e.fill_a ?? 0.45) * clamp01((g - e.t) / (e.dur || 2.5) * 1.6 - 0.6); ctx.fillStyle = e.fill;
+            ctx.beginPath(); P2.forEach((v, i) => (i ? ctx.lineTo(v[0], v[1]) : ctx.moveTo(v[0], v[1]))); ctx.closePath(); ctx.fill();
+          }
           ctx.restore(); break;
         }
         case 'ellipse': if (P && flat) ellipseKm(ctx, P, kmPx((e.at || [0, 0])[1]), e, eo(clamp01((g - e.t) / (e.dur || 1.4))), p); break;

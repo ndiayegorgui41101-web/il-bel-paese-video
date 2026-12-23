@@ -61,7 +61,7 @@ I tempi `t`/`t1` degli elementi sono secondi del VIDEO INTERO (gli stessi di `wo
 Elementi (campi comuni: `t`, `t1` facoltativo, posizione `at: [lon, lat]` con `dx`/`dy` in px oppure `xy: [x, y]`):
 `title {text, y, size}` · `box {text, color dark|red|blue|green|orange, size}` · `name {text, size, italic}` ·
 `pin {icon, r, pulse}` · `lens {label, side 1|-1, r}` · `flag {code ISO2, w, rot}` · `line {from, to, label, label_t, ldx, ldy, dur}` ·
-`ellipse {len_km, wid_km, rot}` · `path {pts: [[lon,lat],...], dur, color, width}` (fiume o percorso vero, disegnato man mano; per l'effetto sonoro metti `"sfx": "line"`) · `sonar {r}` · `dim {a}` · `ink {text, size, weight}` (carta) · `glow` · `say {text, hl}` (cartoon).
+`ellipse {len_km, wid_km, rot}` · `path {pts: [[lon,lat],...], dur, color, width}` (fiume o percorso vero, disegnato man mano; per l'effetto sonoro metti `"sfx": "line"`; per una regione o un'isola usa il contorno chiuso con `fill` "#E8833A" e `fill_a` 0.45: si riempie a linea finita) · `sonar {r}` · `dim {a}` · `ink {text, size, weight}` (carta) · `glow` · `say {text, hl}` (cartoon).
 Coordinate SEMPRE da Wikipedia/GeoNames, mai a memoria (per i fiumi: Natural Earth `ne_10m_rivers_lake_centerlines.geojson` da raw.githubusercontent.com/nvkelso/natural-earth-vector; attenzione, lì il tratto finale della Drava si chiama "Mur");
 per i laghi piccoli usa `highlights: [{"country": "Italy", "opacity": 0.1}]`, altrimenti l'arancione copre l'acqua; controlla nell'anteprima che i punti cadano giusti.
 

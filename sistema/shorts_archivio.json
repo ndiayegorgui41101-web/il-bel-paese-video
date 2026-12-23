@@ -206,6 +206,42 @@
    "motore": "ggt2",
    "voce": "Tiziana (Lumenon)",
    "stato": "programmato"
+  },
+  {
+   "data": "2026-12-24",
+   "ora": "08:00",
+   "argomento": "Isola Ferdinandea: nata nel 1831 da un vulcano sottomarino tra Sciacca e Pantelleria, ~60 m, contesa (Graham, Ferdinandea, Julia), sparita entro gennaio 1832, cima a meno di 10 m, tricolore 2002",
+   "titolo": "Quest'isola italiana è sparita dopo pochi mesi 🌋🏝️🇮🇹",
+   "fonti": "ferdinandea",
+   "file": "shorts/2026-12-24_0800_it./en.wikipedia Isola Ferdinandea; INGV.mp4",
+   "metricool": 482635073,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
+  },
+  {
+   "data": "2026-12-24",
+   "ora": "14:00",
+   "argomento": "Classifica: le 5 regioni più grandi d'Italia (Toscana ~22.985, Lombardia ~23.863, Sardegna ~24.100, Piemonte ~25.390, Sicilia ~25.832 km²); Valle d'Aosta 3.261",
+   "titolo": "La regione più grande d'Italia non è la Lombardia 🗺️🇮🇹",
+   "fonti": "regioni-classifica",
+   "file": "shorts/2026-12-24_1400_ISTAT; it.wikipedia Regioni d'Italia e voci delle regioni.mp4",
+   "metricool": 482649684,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
+  },
+  {
+   "data": "2026-12-24",
+   "ora": "20:00",
+   "argomento": "Mar Piccolo di Taranto: citri, sorgenti d'acqua dolce sul fondale; pioggia delle Murge, citro Galeso ~800 l/s, cozze",
+   "titolo": "Dal fondo di questo mare italiano esce acqua dolce 💧🌊🇮🇹",
+   "fonti": "mar-piccolo",
+   "file": "shorts/2026-12-24_2000_it.wikipedia Citro, Taranto; ISPRA Memorie descrittive vol. 92; CNR-IRPI.mp4",
+   "metricool": 482662582,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
   }
  ],
  "argomenti_gia_fatti_prima": [
