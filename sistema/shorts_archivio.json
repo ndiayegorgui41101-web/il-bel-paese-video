@@ -317,6 +317,43 @@
    "motore": "ggt2",
    "voce": "Tiziana (Lumenon)",
    "stato": "programmato"
+  },
+  {
+   "data": "2026-12-27",
+   "ora": "08:00",
+   "argomento": "Il Po passava da Ferrara: rami di Volano e Primaro, rotta di Ficarolo (1152 secondo la tradizione), ~20 anni fuori dal letto, nuovo corso più a nord",
+   "titolo": "Il Po passava da Ferrara, poi ha cambiato strada 🌊🗺️🇮🇹",
+   "fonti": "it.wikipedia Rotta di Ficarolo, Po di Volano, Po di Primaro, Ferrara; Italia.it",
+   "file": "shorts/2026-12-27_0800_po-ferrara.mp4",
+   "metricool": 486928939,
+   "metricool_youtube": 486928975,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
+  },
+  {
+   "data": "2026-12-27",
+   "ora": "14:00",
+   "argomento": "Classifica: i 5 capoluoghi di regione più alti (Perugia 490+, Aosta 580+, Campobasso ~700, L'Aquila 710+, Potenza ~820 m); Enna ~930 m, capoluogo di provincia più alto",
+   "titolo": "Il capoluogo più alto d'Italia non è sulle Alpi 🏔️🗺️🇮🇹",
+   "fonti": "it.wikipedia voci delle città; Tuttitalia (quote diverse di qualche metro, arrotondate)",
+   "file": "shorts/2026-12-27_1400_capoluoghi-alti.mp4",
+   "metricool": 486929549,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
+  },
+  {
+   "data": "2026-12-27",
+   "ora": "20:00",
+   "argomento": "Lago di Tovel rosso fino al 1964: alga Tovellia sanguinea, leggenda di Tresenga, meno nutrienti dai pascoli delle mucche (progetto SALTO), ultimi segnali 1983",
+   "titolo": "Questo lago italiano diventava rosso d'estate 🔴🏔️🇮🇹",
+   "fonti": "it.wikipedia Lago di Tovel; Fondazione Edmund Mach; Moestrup et al. 2006",
+   "file": "shorts/2026-12-27_2000_lago-tovel.mp4",
+   "metricool": 486937096,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
   }
  ],
  "argomenti_gia_fatti_prima": [
