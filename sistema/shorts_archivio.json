@@ -354,6 +354,43 @@
    "motore": "ggt2",
    "voce": "Tiziana (Lumenon)",
    "stato": "programmato"
+  },
+  {
+   "data": "2026-12-28",
+   "ora": "08:00",
+   "argomento": "La Botte sotto l'Arno (San Giovanni alla Vena): canale emissario sotto il fiume, due gallerie di 255 m, 1859, Alessandro Manetti; ha prosciugato il lago di Bientina, il più grande della Toscana; sbocco al mare vicino a Livorno",
+   "titolo": "Sotto l'Arno passa un canale che ha fatto sparire un lago 🌊🗺️🇮🇹",
+   "fonti": "it/en.wikipedia Lago di Bientina; FAI Luoghi del Cuore",
+   "file": "shorts/2026-12-28_0800_botte-arno.mp4",
+   "metricool": 488385466,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato",
+   "metricool_youtube": 488385501
+  },
+  {
+   "data": "2026-12-28",
+   "ora": "14:00",
+   "argomento": "Classifica: i 4 vulcani più alti d'Italia (Vesuvio 1.281, Vulture 1.320+, Amiata 1.738, Etna 3.300+ m)",
+   "titolo": "Il Vesuvio è solo il 4° vulcano più alto d'Italia 🌋🗺️🇮🇹",
+   "fonti": "it.wikipedia Vulcani d'Italia, Vesuvio, Vulture, Amiata, Etna; en.wikipedia List of volcanoes in Italy",
+   "file": "shorts/2026-12-28_1400_vulcani-alti.mp4",
+   "metricool": 488385545,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
+  },
+  {
+   "data": "2026-12-28",
+   "ora": "20:00",
+   "argomento": "Lago di Alleghe: nato dalla frana del monte Piz dell'11/1/1771 (tre villaggi, ~50 morti, ~200 sfollati), seconda frana a maggio con onda sulla chiesa, in origine ~4 km, accorciato dai detriti",
+   "titolo": "Questo lago delle Dolomiti è nato da una frana nel 1771 🏔️🌊🇮🇹",
+   "fonti": "it.wikipedia Lago di Alleghe, Alleghe; en.wikipedia Lake Alleghe; dolomiti.org",
+   "file": "shorts/2026-12-28_2000_lago-alleghe.mp4",
+   "metricool": 488385587,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
   }
  ],
  "argomenti_gia_fatti_prima": [
