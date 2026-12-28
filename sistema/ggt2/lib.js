@@ -9,8 +9,9 @@ window.G = (() => {
 
   // visibilità con entrata e uscita
   function vis(g, e) {
+    if (e.nofade) return e.t1 == null || g < e.t1 ? 1 : 0; // pezzi di un movimento: niente dissolvenza
     const a = clamp01((g - e.t) / 0.28);
-    const b = e.t1 == null ? 1 : clamp01((e.t1 - g) / 0.22);
+    const b = e.t1 == null ? 1 : e.hold ? (g < e.t1 ? 1 : 0) : clamp01((e.t1 - g) / 0.22); // hold: continua nella parte dopo, niente uscita
     return Math.min(a, b);
   }
 
@@ -130,7 +131,7 @@ window.G = (() => {
         }
         case 'path': { // fiume o percorso vero: pts [[lon,lat],...] disegnato man mano in dur secondi
           if (!flat || !e.pts) break;
-          const q = eo(clamp01((g - e.t) / (e.dur || 2.5))); const P2 = e.pts.map(v => at(v));
+          if (e.nofade) e.dur = 1e-6, e.t -= e.t0 ? 0 : (e.t0 = 1e-3); const q = eo(clamp01((g - e.t) / (e.dur || 2.5))); const P2 = e.pts.map(v => at(v));
           let L = 0; const seg = []; for (let i = 1; i < P2.length; i++) { const d = Math.hypot(P2[i][0] - P2[i - 1][0], P2[i][1] - P2[i - 1][1]); seg.push(d); L += d; }
           let rest = L * q; ctx.save(); ctx.globalAlpha = p; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
           for (const [w, col, bl] of [[(e.width || 9) + 6, 'rgba(0,20,40,0.55)', 10], [e.width || 9, e.color || '#4fd2ff', 0]]) {
