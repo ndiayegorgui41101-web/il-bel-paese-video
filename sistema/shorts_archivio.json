@@ -428,6 +428,43 @@
    "motore": "ggt2",
    "voce": "Tiziana (Lumenon)",
    "stato": "programmato"
+  },
+  {
+   "data": "2026-12-30",
+   "ora": "08:00",
+   "argomento": "Ostia antica e il Tevere: costa avanzata di ~3 km in 2.000 anni (4 km per il Parco archeologico), piena del 1557 che taglia la curva, castello di Giulio II senza fiume, dogana spostata, palude del Fiume Morto",
+   "titolo": "Era il porto di Roma, oggi il mare è a 3 km 🌊🏛️🇮🇹",
+   "fonti": "it.wikipedia Ostia antica, Castello di Giulio II; en.wikipedia Ostia Antica; cultura.gov.it e turismoroma.it Parco archeologico; Salomon et al. sul paleomeandro",
+   "file": "shorts/2026-12-30_0800_ostia-tevere.mp4",
+   "metricool": 492332837,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato",
+   "metricool_youtube": 492332880
+  },
+  {
+   "data": "2026-12-30",
+   "ora": "14:00",
+   "argomento": "Classifica: i 5 fiumi d'Italia con più acqua, portata media (Adda ~190, Adige ~235, Tevere ~240 o 324 secondo le fonti, Ticino ~350, Po ~1.500 m³/s)",
+   "titolo": "Il 2° fiume d'Italia per acqua nasce in Svizzera 🌊🏔️🇮🇹",
+   "fonti": "it.wikipedia Fiumi d'Italia, Po, Ticino, Tevere, Adige, Adda; en.wikipedia List of rivers of Italy; ilmeteo.net",
+   "file": "shorts/2026-12-30_1400_fiumi-acqua.mp4",
+   "metricool": 492348232,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
+  },
+  {
+   "data": "2026-12-30",
+   "ora": "20:00",
+   "argomento": "Il Mediterraneo quasi svuotato ~6 milioni di anni fa (crisi di salinità del Messiniano): passaggi con l'Atlantico chiusi, canyon del Nilo oltre 2.000 m, sale oltre 1 km, miniera di Realmonte, ritorno dell'acqua da Gibilterra",
+   "titolo": "Il Mediterraneo si è quasi svuotato: una prova è in Sicilia 🌊🧂🇮🇹",
+   "fonti": "it.wikipedia Crisi di salinità del Messiniano, Stretto di Gibilterra, Realmonte; en.wikipedia Messinian salinity crisis, Zanclean flood; balarm.it, isprambiente.gov.it Realmonte",
+   "file": "shorts/2026-12-30_2000_mediterraneo-vuoto.mp4",
+   "metricool": 492361449,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
   }
  ],
  "argomenti_gia_fatti_prima": [
