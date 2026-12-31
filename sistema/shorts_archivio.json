@@ -502,6 +502,43 @@
    "motore": "ggt2",
    "voce": "Tiziana (Lumenon)",
    "stato": "programmato"
+  },
+  {
+   "data": "2027-01-01",
+   "ora": "08:00",
+   "argomento": "Il porto di Bologna: chiusa di Casalecchio sul Reno, canale di Reno (~6 km), Navile (~36 km) verso Ferrara e Venezia, 10 chiuse, Vignola e il porto del 1550, seta nel Seicento, porto demolito in gran parte nel 1934, canali coperti",
+   "titolo": "Bologna aveva un porto: le barche andavano fino a Venezia ⚓🌊🇮🇹",
+   "fonti": "it.wikipedia Navile, Canali di Bologna, Canale di Reno, Chiusa di Casalecchio di Reno; Comune di Bologna (Lungo Navile, aspetti storici); bolognawelcome.com",
+   "file": "shorts/2027-01-01_0800_porto-bologna.mp4",
+   "metricool": 496384029,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato",
+   "metricool_youtube_0915": 496384084
+  },
+  {
+   "data": "2027-01-01",
+   "ora": "14:00",
+   "argomento": "Classifica: le 5 regioni con più costa (Toscana ~630, Calabria 700+, Puglia ~865, Sicilia ~1.500, Sardegna 1.800+ km); Molise ~36 km; 5 regioni senza mare",
+   "titolo": "La regione con più costa d'Italia non è la Sicilia 🏖️🌊🇮🇹",
+   "fonti": "it.wikipedia Coste italiane, Toscana, Puglia, Calabria; idealista.it, siviaggia.it, chimica-online.it, lightquiz.com",
+   "file": "shorts/2027-01-01_1400_regioni-costa.mp4",
+   "metricool": 496388723,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
+  },
+  {
+   "data": "2027-01-01",
+   "ora": "20:00",
+   "argomento": "La strada sommersa di Mozia (Stagnone di Marsala): Fenici, metà del VI secolo a.C., ~1,7 km per ~7 m fino a Birgi, cimitero, Dionisio 397 a.C., mare salito, carretti con l'uva fino al Novecento",
+   "titolo": "In Sicilia c'è una strada fenicia sotto il mare 🌊🏛️🇮🇹",
+   "fonti": "it.wikipedia Mozia, Assedio di Mozia, Stagnone (laguna); Diodoro Siculo XIV; Penn Museum (Expedition); Regione Siciliana (Soprintendenza del Mare); lasiciliainrete.it",
+   "file": "shorts/2027-01-01_2000_strada-mozia.mp4",
+   "metricool": 496384168,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
   }
  ],
  "argomenti_gia_fatti_prima": [
