@@ -539,6 +539,43 @@
    "motore": "ggt2",
    "voce": "Tiziana (Lumenon)",
    "stato": "programmato"
+  },
+  {
+   "data": "2027-01-02",
+   "ora": "08:00",
+   "argomento": "Il lago Gerundo (tra Lodi e Crema): lago della tradizione tra Adda e Serio, Isola Fulcheria, drago Tarantasio e biscione dei Visconti, documento del 1204, per gli studiosi lago forse preistorico poi paludi e piene, Muzza (1220, ~60 km), bonifica dei monaci",
+   "titolo": "In Lombardia c'era un lago con un drago. Oggi è sparito 🐉🌊🇮🇹",
+   "fonti": "it.wikipedia Lago Gerundo, Tarantasio, Isola Fulcheria (Valerio Ferrari), Canale Muzza; en.wikipedia Muzza Canal; Lombardia Beni Culturali",
+   "file": "shorts/2027-01-02_0800_lago-gerundo.mp4",
+   "metricool": 497936071,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato",
+   "metricool_youtube_0915": 497936096
+  },
+  {
+   "data": "2027-01-02",
+   "ora": "14:00",
+   "argomento": "Classifica: le 5 isole più alte d'Italia (Stromboli ~925, Salina 962, Elba 1.019, Sardegna 1.834, Sicilia 3.300+ m); Stromboli dal fondo del mare più di 2.700 m, due terzi sott'acqua",
+   "titolo": "Stromboli è alto più di 2.700 metri, ma ne vedi un terzo 🌋🌊🇮🇹",
+   "fonti": "it.wikipedia Isola di Stromboli, Isola di Salina, Monte Capanne, Punta La Marmora, Etna; en.wikipedia Stromboli; ESA Earth Watching; worldatlas.com; summitpost.org",
+   "file": "shorts/2027-01-02_1400_isole-alte.mp4",
+   "metricool": 497911955,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
+  },
+  {
+   "data": "2027-01-02",
+   "ora": "20:00",
+   "argomento": "Sibari e il fiume Crati: fondata verso il 720 a.C. tra Crati e Coscile, sibarita, guerra con Crotone 510 a.C., Crati deviato sulla città secondo gli antichi, magnetometri negli anni Sessanta, rovine a 4-6 m, alluvione del 2013",
+   "titolo": "In Calabria c'è una città greca sepolta da un fiume 🏛️🌊🇮🇹",
+   "fonti": "it.wikipedia Sibari, Parco archeologico di Sibari, Battaglia di Nika, Crati; Strabone VI, 1, 13; Ministero della Cultura; Penn Museum (Expedition); LSE",
+   "file": "shorts/2027-01-02_2000_sibari-crati.mp4",
+   "metricool": 497936178,
+   "motore": "ggt2",
+   "voce": "Tiziana (Lumenon)",
+   "stato": "programmato"
   }
  ],
  "argomenti_gia_fatti_prima": [

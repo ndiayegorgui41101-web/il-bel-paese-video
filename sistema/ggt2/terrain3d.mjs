@@ -23,7 +23,7 @@ async function get(url, key) {
   const b = Buffer.from(await r.arrayBuffer()); await writeFile(f, b); return b;
 }
 // colori del fondale per profondità (m): abissi blu scuro -> pendii azzurri -> cime arancioni
-const STOPS = [[-3600, [10, 26, 60]], [-2200, [22, 66, 125]], [-1200, [45, 125, 175]], [-650, [235, 140, 70]], [-350, [250, 190, 110]], [-150, [150, 200, 205]], [0, [175, 215, 215]], [1, [120, 110, 90]], [1500, [200, 190, 170]]];
+const STOPS = cfg.stops || [[-3600, [10, 26, 60]], [-2200, [22, 66, 125]], [-1200, [45, 125, 175]], [-650, [235, 140, 70]], [-350, [250, 190, 110]], [-150, [150, 200, 205]], [0, [175, 215, 215]], [1, [120, 110, 90]], [1500, [200, 190, 170]]];
 function col(h) { for (let i = 1; i < STOPS.length; i++) if (h <= STOPS[i][0]) { const [a, ca] = STOPS[i - 1], [b, cb] = STOPS[i]; const t = Math.max(0, Math.min(1, (h - a) / (b - a))); return ca.map((v, j) => v + (cb[j] - v) * t); } return STOPS.at(-1)[1]; }
 async function relief(z, x, y) {
   const buf = await get(`https://s3.amazonaws.com/elevation-tiles-prod/terrarium/${z}/${x}/${y}.png`, `dem_${z}_${x}_${y}.png`);
